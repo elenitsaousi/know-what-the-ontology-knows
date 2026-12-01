@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-10-16T08:57:45.904165+00:00",
+  "command": [
+    "docs/benchmark_v2_build_natural.py"
+  ],
+  "code_version": {
+    "commit": "41a9cc155ad4c3b7703ff9e6610906ca8f0ef16f",
+    "tag": "models-local-v1.1",
+    "dirty": true
+  },
+  "template_benchmark": "results/benchmark-v2-pilot.template.jsonl",
+  "template_benchmark_sha256": "20fa87c319af9f7656caf49fc5a54b56aacc490a37df40b3ed83d500cd4776ec",
+  "wordings_file": "docs/benchmark_v2_natural_wordings.json",
+  "wordings_sha256": "0c52b1781773811bdd25c01759d1403fec0012a2a907c565b81b943286ac1cf3",
+  "author": "Claude Opus 5.5 (claude-opus-5-5), not a model under test; written by hand in one session on 2026-10-15; scope names and paired wordings revised 2026-10-16",
+  "questions": 80,
+  "wording": "natural (hand-written), entity term(s) kept in quotes",
+  "amendments": [
+    {
+      "definition_fix": "results/benchmark_v2/definition-fix.json",
+      "applied_at": "2026-10-16T09:48:36.532540+00:00",
+      "changed_questions": 2,
+      "sha256_after": "cdcdae7eb94feb9c4806db3cb22868114fd00c9f24650b0c2ee03fd60f3d5bd0"
+    }
+  ]
+}

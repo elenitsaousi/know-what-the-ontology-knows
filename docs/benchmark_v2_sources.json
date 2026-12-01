@@ -1,0 +1,68 @@
+{
+  "note": "Benchmark v2 sources. FIBO: production files (reachable from AboutFIBOProd.rdf) of one domain per source, as offline-eval-v1 did for LOAN; release 20261001 repackaged without fibo/etc/. SAREF: every Turtle file of data/saref (core v4.1.1 + extensions). IOF: production files reachable from AboutIOFProd.rdf via owl:imports (version IRIs resolved by src.iof), cached BFO not loaded; data/iof is a shallow clone, git-ignored.",
+  "sources": [
+    {
+      "name": "saref",
+      "ontology": "SAREF",
+      "root": "data/saref",
+      "version": "core v4.1.1 + extensions"
+    },
+    {
+      "name": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "FBC",
+      "lobe": "FBC",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/"
+    },
+    {
+      "name": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "SEC",
+      "lobe": "SEC",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/"
+    },
+    {
+      "name": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "DER",
+      "lobe": "DER",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/"
+    },
+    {
+      "name": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "BE",
+      "lobe": "BE",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/"
+    },
+    {
+      "name": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "IND",
+      "lobe": "IND",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/"
+    },
+    {
+      "name": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "LOAN",
+      "lobe": "LOAN",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/"
+    },
+    {
+      "name": "iof-202603",
+      "ontology": "IOF",
+      "root": "data/iof",
+      "version": "Release_202603",
+      "repository": "https://github.com/iofoundry/ontology",
+      "commit": "0c5af080dba16489db1b5c7a432a34222524c6e9",
+      "version_iri": "https://spec.industrialontologies.org/ontology/202603/AboutIOFProd/"
+    }
+  ]
+}

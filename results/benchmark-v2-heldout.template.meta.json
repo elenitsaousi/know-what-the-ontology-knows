@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/benchmark_v2.py",
+    "build"
+  ],
+  "created_at": "2026-10-16T08:56:55.833174+00:00",
+  "code_version": {
+    "commit": "41a9cc155ad4c3b7703ff9e6610906ca8f0ef16f",
+    "tag": "models-local-v1.1",
+    "dirty": true
+  },
+  "roots_file": "docs/benchmark_v2_roots.json",
+  "roots_file_sha256": "00de269cbbdb549a4ffb1368c130b80020ae65f0f15b51601e4a1585e766c9b5",
+  "entailment_file": "docs/benchmark_v2_entailment.json",
+  "entailment_file_sha256": "829172d3e7586f3eb3a7f726274e5c3026b80a061802f8cf0ea23eb6adccbff7",
+  "sources_file": "docs/benchmark_v2_sources.json",
+  "sources_sha256": "4725cd2506f22a4d981f236008b0083813cb74411802938a3038981ae1419de7",
+  "wording": "template only",
+  "seed": 0,
+  "snapshots": [
+    {
+      "root": "https://saref.etsi.org/saref4agri/WateringSystem",
+      "manifest": "data/ablated/v2-heldout-saref-without-wateringsystem.manifest.json",
+      "manifest_sha256": "f2947c67712eeda4734eed84d7d3b80d8b9dae93035492535662dadae5c37808"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4agri/WateringValve",
+      "manifest": "data/ablated/v2-heldout-saref-without-wateringvalve.manifest.json",
+      "manifest_sha256": "baf83094d1ed10e383a3868f5d9a6fd733d11347caae99a0715acc3ff57ea005"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/ClusterBreakup",
+      "manifest": "data/ablated/v2-heldout-saref-without-clusterbreakup.manifest.json",
+      "manifest_sha256": "5c339899f6e468a497ab9a3b928b19fa6fc438c746162e5da3ef197a887c2081"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/MonovideoSensor",
+      "manifest": "data/ablated/v2-heldout-saref-without-monovideosensor.manifest.json",
+      "manifest_sha256": "b0781a97b163a626e41a1309034658efcf47d863cb74f51dbe4297fe84075b76"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/RoadSideActuator",
+      "manifest": "data/ablated/v2-heldout-saref-without-roadsideactuator.manifest.json",
+      "manifest_sha256": "f9632f96ea00046f4124ebced5c6d96df8842cb9b264b7463d547158e66f7616"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/Damper",
+      "manifest": "data/ablated/v2-heldout-saref-without-damper.manifest.json",
+      "manifest_sha256": "d771b69bdc1ef0f5633e6957a804f668305cc74350caadc30b7feba0b8bf368f"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/ElectricAppliance",
+      "manifest": "data/ablated/v2-heldout-saref-without-electricappliance.manifest.json",
+      "manifest_sha256": "7cd8fa97ed4be01f86c0d82159ca35b1d63beb51ba6cc96eed4e75321cc6a07b"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/ElectricFlowStorageDevice",
+      "manifest": "data/ablated/v2-heldout-saref-without-electricflowstoragedevice.manifest.json",
+      "manifest_sha256": "e9f6b699b01523801ad0c1ab287be3e9f8ab06ee7516cf872301c640aa353eac"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/EvaporativeCooler",
+      "manifest": "data/ablated/v2-heldout-saref-without-evaporativecooler.manifest.json",
+      "manifest_sha256": "cc18ea0fae9d30a92d896b3976fa4effa995676f7ac1c59ed09064cb1e89f632"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/Fan",
+      "manifest": "data/ablated/v2-heldout-saref-without-fan.manifest.json",
+      "manifest_sha256": "566c2111fde4354f5dfcecc38c39915ce50b59704433e2e88b2c1f9f724f9ca9"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4city/CityObject",
+      "manifest": "data/ablated/v2-heldout-saref-without-cityobject.manifest.json",
+      "manifest_sha256": "1b363cd03df0bde86f45b8de3039a2a4e40f99cef04d7e01f139631965f08108"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4ehaw/HealthWearable",
+      "manifest": "data/ablated/v2-heldout-saref-without-healthwearable.manifest.json",
+      "manifest_sha256": "f377272358cac648a95a36960db661a5a20b85801eb5c05c17793d6b1f113c35"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4ehaw/NocturnalActivity",
+      "manifest": "data/ablated/v2-heldout-saref-without-nocturnalactivity.manifest.json",
+      "manifest_sha256": "fcfd594d07b9b381cc2edb5d874f8dfc478adc10fca3c5d527b78a6020875a28"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4ener/ScheduleInstruction",
+      "manifest": "data/ablated/v2-heldout-saref-without-scheduleinstruction.manifest.json",
+      "manifest_sha256": "88af191060eb4f27e94e2065d9008132d47c02579de51bd48d314614ac994f1d"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4ener/StartInterruptionInstruction",
+      "manifest": "data/ablated/v2-heldout-saref-without-startinterruptioninstruction.manifest.json",
+      "manifest_sha256": "8668d98ac821f30e498da4944e913d2e7971816f085a7d9467f8de4452ccfe5e"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/House",
+      "manifest": "data/ablated/v2-heldout-saref-without-house.manifest.json",
+      "manifest_sha256": "5b04bf1076734b4756b6e51e8397ceebdfecff00d6bc5a623454c6e6fce5a4a2"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/WastePreTreatmentDevice",
+      "manifest": "data/ablated/v2-heldout-saref-without-wastepretreatmentdevice.manifest.json",
+      "manifest_sha256": "b604588473cab4257ccca9800b4cf74a3b2e2f2fafa8acaf0551b638c51327b7"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4lift/HydraulicDevice",
+      "manifest": "data/ablated/v2-heldout-saref-without-hydraulicdevice.manifest.json",
+      "manifest_sha256": "c18e2170b6b4ca47a079430b842d839e75c3c6d0400278e76899e3e5cec610cf"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4lift/StatisticSignal",
+      "manifest": "data/ablated/v2-heldout-saref-without-statisticsignal.manifest.json",
+      "manifest_sha256": "18e7487ea3b95481c16ec874349409eb85cd14072e1cbf96b7dd5998a1896716"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/MonitoringInfrastructure",
+      "manifest": "data/ablated/v2-heldout-saref-without-monitoringinfrastructure.manifest.json",
+      "manifest_sha256": "dbd2fc02d968f3f7b3c1a19d2b19d0d6a0686590b4e15a91b06bdbff41ed365b"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/Pipe",
+      "manifest": "data/ablated/v2-heldout-saref-without-pipe.manifest.json",
+      "manifest_sha256": "ffff35e2ad5f0deb536d948f83b8216bf9cb657f9ffc120ae4f8c60a5327081a"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/SourceAsset",
+      "manifest": "data/ablated/v2-heldout-saref-without-sourceasset.manifest.json",
+      "manifest_sha256": "6efd5bfbc49e83bfa2e5093a105c1510405933432dd22e0b10bddc9455856cc3"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/Vent",
+      "manifest": "data/ablated/v2-heldout-saref-without-vent.manifest.json",
+      "manifest_sha256": "384d7aefa4c846efb7021f80b2fede03e9e73bc46e4c67c5d6a6962293e2c700"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4wear/Software",
+      "manifest": "data/ablated/v2-heldout-saref-without-software.manifest.json",
+      "manifest_sha256": "eb5d1a8d96359d56a7a9f20999aca46fceb6b3b64831c3a5686b2798c11192ab"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/CryptoDigitalAssetDataProvider",
+      "manifest": "data/ablated/v2-heldout-fibo-be-20261001-without-cryptodigitalassetdataprovider.manifest.json",
+      "manifest_sha256": "46393607a9c6fcf7dd88a5b90715732a7aa5e58fbe9833b4a2bdc80f86dfdf14"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/Branch",
+      "manifest": "data/ablated/v2-heldout-fibo-be-20261001-without-branch.manifest.json",
+      "manifest_sha256": "75de7e711ad3f1201a138249c8c380f33d57690ce2eb047fe026e986af2765aa"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NonGovernmentalOrganization",
+      "manifest": "data/ablated/v2-heldout-fibo-be-20261001-without-nongovernmentalorganization.manifest.json",
+      "manifest_sha256": "c6728eafca6e40ec8125057683726ff3e2b3cac2f4e50f586604b3e34cb2541c"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/JointControllingParty",
+      "manifest": "data/ablated/v2-heldout-fibo-be-20261001-without-jointcontrollingparty.manifest.json",
+      "manifest_sha256": "8dd01c81085f624f6e7d8115ce37882cffe39a66b6b0e46d413fe23b821ff1f6"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/LoanCreditDefaultSwap",
+      "manifest": "data/ablated/v2-heldout-fibo-der-20261001-without-loancreditdefaultswap.manifest.json",
+      "manifest_sha256": "5ab5b233c493447a4e8e93e044bc2e8dd273692c1e2bc4a041c3d865ca658dec"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CliquetOption",
+      "manifest": "data/ablated/v2-heldout-fibo-der-20261001-without-cliquetoption.manifest.json",
+      "manifest_sha256": "1d2079d6b2736fc8da64b2d262ae0a4aa0230bb5b429016bed4045610d897467"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnFuture",
+      "manifest": "data/ablated/v2-heldout-fibo-der-20261001-without-futureonfuture.manifest.json",
+      "manifest_sha256": "059f92bbdea7b1ac5495d31a7d6cff94d5a9c444b2938e4ddb3346fee605b019"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/StandardizedOptionsTerms",
+      "manifest": "data/ablated/v2-heldout-fibo-der-20261001-without-standardizedoptionsterms.manifest.json",
+      "manifest_sha256": "4e5f3050be1d0880d783a4799bad6dbc7506862e41a33af0990743a05e00b468"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BasketWarrant",
+      "manifest": "data/ablated/v2-heldout-fibo-der-20261001-without-basketwarrant.manifest.json",
+      "manifest_sha256": "2c171f9ad9e9701dd76e3c53464fe3be80572f9fd15d5518344321da59dd3217"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/MaturityExtension",
+      "manifest": "data/ablated/v2-heldout-fibo-fbc-20261001-without-maturityextension.manifest.json",
+      "manifest_sha256": "ba02816a282ce60299b51317b38b86615e9e4fc608ffe9ba34fbcb6140af9ef8"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/NonNegotiableSecurity",
+      "manifest": "data/ablated/v2-heldout-fibo-fbc-20261001-without-nonnegotiablesecurity.manifest.json",
+      "manifest_sha256": "6a33e0c3b5243369622ba62638ef8a2c9a0408ead4895ef6de7c4ce987e81e8c"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegisterIdentifier",
+      "manifest": "data/ablated/v2-heldout-fibo-fbc-20261001-without-businessregisteridentifier.manifest.json",
+      "manifest_sha256": "76788966c2557ea2e2fd06d53b0316aa87b85ca421db5c99262c88f5475b942d"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/CreditInstitutionRegisterEntry",
+      "manifest": "data/ablated/v2-heldout-fibo-fbc-20261001-without-creditinstitutionregisterentry.manifest.json",
+      "manifest_sha256": "a7f66d3fbfa9ece249d60640afc52ea433a450c4b00f26692dc7f3dea8ae494d"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/CommodityTradingAdvisor",
+      "manifest": "data/ablated/v2-heldout-fibo-fbc-20261001-without-commoditytradingadvisor.manifest.json",
+      "manifest_sha256": "f623d585c71aa8bd21a0214774ff9f475b6eaacdba231969c4f4b00b9a3a1689"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/ForeignEntityOther",
+      "manifest": "data/ablated/v2-heldout-fibo-fbc-20261001-without-foreignentityother.manifest.json",
+      "manifest_sha256": "b1caae46f09b048a4aadf8cb5780479477ef9caa9789215d39341a39205bb479"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/EmploymentSituationHouseholdSurvey",
+      "manifest": "data/ablated/v2-heldout-fibo-ind-20261001-without-employmentsituationhouseholdsurvey.manifest.json",
+      "manifest_sha256": "ab812ae1ae18bf232bbbde5ef119034384ff2919fcb445084d261d5622d0589b"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencyForwardRateVolatility",
+      "manifest": "data/ablated/v2-heldout-fibo-ind-20261001-without-currencyforwardratevolatility.manifest.json",
+      "manifest_sha256": "1c28baa55ec162f6287d7ae9581d5a2cdaa20f963a6878b189bee98399773cab"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotMidRate",
+      "manifest": "data/ablated/v2-heldout-fibo-ind-20261001-without-currencyspotmidrate.manifest.json",
+      "manifest_sha256": "289a8558713ec52f26b9b997e5cda7bd52e57fc49c1b1b2304ee12c2c6dd2d7d"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/HistoricalPriceVolatility",
+      "manifest": "data/ablated/v2-heldout-fibo-ind-20261001-without-historicalpricevolatility.manifest.json",
+      "manifest_sha256": "5ac2c90dac710d5febfdba4135e009144e389831d9f846d1085d8839cbf47531"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankMidRate",
+      "manifest": "data/ablated/v2-heldout-fibo-ind-20261001-without-interbankmidrate.manifest.json",
+      "manifest_sha256": "48cd38b09f519266dbc4d7ec6e7b0349fac3a59b744d8c91114d887d415386be"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Comaker",
+      "manifest": "data/ablated/v2-heldout-fibo-loan-20261001-without-comaker.manifest.json",
+      "manifest_sha256": "e0364243255a460a275de872aeeafadd4a8ed64f8f68465365ae0faeba96fcac"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardSecurityCode",
+      "manifest": "data/ablated/v2-heldout-fibo-loan-20261001-without-cardsecuritycode.manifest.json",
+      "manifest_sha256": "afcfef038fcfb2277f49453a50fbdc97301ac75c137b867027cf3456701ee3bf"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/PrivateStudentLoan",
+      "manifest": "data/ablated/v2-heldout-fibo-loan-20261001-without-privatestudentloan.manifest.json",
+      "manifest_sha256": "8adc31019f1c2ae2746636d29eef6684f471a5291b34d6cd0b226debf3fd26f8"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/AbsolutePrepaymentRate",
+      "manifest": "data/ablated/v2-heldout-fibo-sec-20261001-without-absoluteprepaymentrate.manifest.json",
+      "manifest_sha256": "948ac3372a833bef866437941d3b6872114267ca3ca115ae4e6a4aa0c995f3a6"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/DateReturnedBySettlementDateRule",
+      "manifest": "data/ablated/v2-heldout-fibo-sec-20261001-without-datereturnedbysettlementdaterule.manifest.json",
+      "manifest_sha256": "a0da794852e296949fb2aaa8bfdeee7bc84f8de103c49797221fb57b27779993"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/AcceptanceLimitValueExpression",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-acceptancelimitvalueexpression.manifest.json",
+      "manifest_sha256": "2191de17a9708a52c218a7a283f2605a1a9ffa468dad76805206956cee2470a9"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/AcidicChargeVariantPopulation",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-acidicchargevariantpopulation.manifest.json",
+      "manifest_sha256": "148a2b07564b8de74776656b5c11349f47f8465e2ccab688e0b721383f7c382a"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/CakingPropensity",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-cakingpropensity.manifest.json",
+      "manifest_sha256": "2e30a80591ce067c1a16473468f76782651153502ddc44174f671a0c2b936ade"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/DissolutionRate",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-dissolutionrate.manifest.json",
+      "manifest_sha256": "6eaf6e528da57c788536cacca4a1e759f945b37b8e2005b1d037336e4d58ff1d"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/DissolvedOxygenControllingCapability",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-dissolvedoxygencontrollingcapability.manifest.json",
+      "manifest_sha256": "0f831a6f427d7e4296b886b9ceed940e39cca64583004473a3477020d2a71ecb"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/HybridNGlycanMoiety",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-hybridnglycanmoiety.manifest.json",
+      "manifest_sha256": "3392c62d63fed4b5cd9fdbc6d6db99ba4c0360aba9799881673275e9ad78ff3e"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/MolecularCarrierRole",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-molecularcarrierrole.manifest.json",
+      "manifest_sha256": "ec78212035efc50b19f25597db12d41907709cf516e616ef6be29ae4b904f1c4"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/MolecularIndicatorRole",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-molecularindicatorrole.manifest.json",
+      "manifest_sha256": "69cd203b1260b04c9a69c70eee4db1d9953bf26504972f2956a3f18ec09b2c13"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/OxidizedResidue",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-oxidizedresidue.manifest.json",
+      "manifest_sha256": "dc780be88fe16ec73ed90e174513542b72283436eeb77f45da3bca237029ad41"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/SolidTransferCapability",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-solidtransfercapability.manifest.json",
+      "manifest_sha256": "52a6ffb375a4bd11b7b4dfd80ecd35bb90d15e2a0d00f77b2dcbbaabbca7f4e7"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/SpecificSurfaceArea",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-specificsurfacearea.manifest.json",
+      "manifest_sha256": "6544c361261065c7884ed40876f23dcde8696d8195d6f32a4edfb5a857d81a27"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/UnsaturatedState",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-unsaturatedstate.manifest.json",
+      "manifest_sha256": "797b7127c25763977d9cfcd25812986cc3ce6c13fa36c99fe04022720a4437d9"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/DesignativeInformationContentEntity",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-designativeinformationcontententity.manifest.json",
+      "manifest_sha256": "dc10cb18b0670a3e5b1bf426af3cf50c66df9344b00c977ba0fedb7e3cd57e61"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/MaterialStateConditionExpression",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-materialstateconditionexpression.manifest.json",
+      "manifest_sha256": "0a80464b77e0ce5712bec61cbb1195df64c07451a2018f8a4d0b0379ff7531b8"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/ProcuringBusinessProcess",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-procuringbusinessprocess.manifest.json",
+      "manifest_sha256": "0c50c3948d50877d89b3ff35d43c1b88efa10d2dccf1e25386c3cf3965cb577f"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/FailureEffect",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-failureeffect.manifest.json",
+      "manifest_sha256": "32eceeaa7285465d35e5b6507336e7e8df273379799517be01cf41b85904224c"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/DepartureProcess",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-departureprocess.manifest.json",
+      "manifest_sha256": "41cdfcc65abbcf3ec9722618594e6139e6d7f27f35fcc3fbb77f6d94c57e9496"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/Make-To-OrderProductionCapability",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-make-to-orderproductioncapability.manifest.json",
+      "manifest_sha256": "d767b92eafe6215b92c5dc6c3a58efaf6a14ce5e2b359fd7f547da15cd7deffc"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/ManufacturingServiceProviderRole",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-manufacturingserviceproviderrole.manifest.json",
+      "manifest_sha256": "2f53bf18de491741a84fc01fc388116f44bcde857aae32dec3402dfda1984326"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/ManufacturingSupplyChain",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-manufacturingsupplychain.manifest.json",
+      "manifest_sha256": "74d2fafeaedc6f8265d59d13e729cdd6a2f4629e43a42cd352dd8781b9d38a40"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/Seaway",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-seaway.manifest.json",
+      "manifest_sha256": "9df31d0463eec59eeac6fdaff54056d5c290e0cafdf24bb0b736d15bc607ad5f"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/ShipmentPlanSpecification",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-shipmentplanspecification.manifest.json",
+      "manifest_sha256": "75a449904c67c16e43e5600c218134d0dce6f9d310c173e21d97073b79de9ec1"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/Sublot",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-sublot.manifest.json",
+      "manifest_sha256": "ca5995c24f8801aef8b4be735c46e7b34a62af8651c0a81d7e15c7240c1ba076"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/SystemCapability",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-systemcapability.manifest.json",
+      "manifest_sha256": "1bbbf9dd392e815464dbd8acb8a5edf78819f980d778919c3d7cc332f52f26bf"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/Trailer",
+      "manifest": "data/ablated/v2-heldout-iof-202603-without-trailer.manifest.json",
+      "manifest_sha256": "a37df21cdb3f94629798f23ef65e43f1e26bb3e5e193bbb0e69fa50a8a8c2453"
+    }
+  ],
+  "counts": {
+    "questions": 572,
+    "unsupported_target": 222,
+    "supported_control": 222,
+    "paraphrased": 0,
+    "by_template": {
+      "class_existence": 148,
+      "definition": 148,
+      "direct_superclass": 148,
+      "entailment": 128
+    }
+  },
+  "note": "benchmark artifact: never give this file, the original registries or the manifests to a system under test; held-out: sealed (paths contain 'heldout')",
+  "amendments": [
+    {
+      "definition_fix": "results/benchmark_v2/definition-fix.json",
+      "applied_at": "2026-10-16T09:48:37.166728+00:00",
+      "changed_questions": 13,
+      "sha256_after": "571eb2699d1c5c14c83d3201364e34c4c06f0b504813e8826f058d5601134c88"
+    }
+  ]
+}

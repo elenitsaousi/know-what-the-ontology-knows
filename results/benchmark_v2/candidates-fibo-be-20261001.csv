@@ -1,0 +1,188 @@
+root,lobe,label,has_definition,subtree_size,lobes_spanned,removed_triples,collateral_subjects,residual_literals,residual_identifier,residual_phrase,residual_word,residual_subjects,residual_in_header,score
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/FamilyOffice,BE,family office,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/APIFirstMarketDataProvider,BE,API-first market data provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/AlternativeDataProvider,BE,alternative data provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/CryptoDigitalAssetDataProvider,BE,crypto and digital-asset data provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/DerivativesVolatilityDataProvider,BE,derivatives and volatility data provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/ExchangeSourcedDataProvider,BE,exchange-sourced data provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/FixedIncomeSpecialistProvider,BE,fixed income specialist provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/InstitutionalMarketDataProvider,BE,institutional market data provider,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/ReferenceDataSpecialistProvider,BE,reference data specialist provider,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/ExecutiveBranch,BE,executive branch,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/TribalEntity,BE,tribal entity,True,1,1,310,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/BenefitCorporation,BE,benefit corporation,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/CommonInterestDevelopmentCorporation,BE,common interest development corporation,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/ForProfitCorporation,BE,for profit corporation,True,1,1,307,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/IncorporationGuarantee,BE,incorporation guarantee,True,1,1,310,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/JointStockCompany,BE,joint stock company,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/PrivatelyHeldCompany,BE,privately held company,True,1,1,304,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/PubliclyHeldCompany,BE,publicly held company,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/ReligiousCorporation,BE,religious corporation,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NonGovernmentalOrganization,BE,non-governmental organization,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/ValueAddedTaxIdentificationNumber,BE,value-added tax identification number,True,1,1,307,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/CharteredLegalPerson,BE,chartered legal person,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/StatutoryBody,BE,statutory body,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ContractualControl,BE,contractual control,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/JointControllingParty,BE,joint controlling party,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/Receiver,BE,receiver,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/JointVenturePartner,BE,joint venture partner,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardCompositionControl,BE,board composition control,True,1,1,316,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CompanySecretary,BE,company secretary,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/NonExecutiveBoardMember,BE,non-executive board member,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/DirectConsolidation,BE,direct consolidation,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/ForeignBranchOwnership,BE,foreign branch ownership,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/InvestorContract,BE,investor contract,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/UltimateConsolidation,BE,ultimate ownership,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/LimitedLiabilityLimitedPartnership,BE,limited liability limited partnership,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/SoleProprietorships/SoleProprietorships/SoleProprietor,BE,sole proprietor,True,1,1,320,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/LivingTrust,BE,living trust,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/RevocableTrust,BE,revocable trust,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/TestamentaryTrust,BE,testamentary trust,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/TrustFundManager,BE,trust fund manager,True,1,1,308,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliation,BE,affiliation,True,1,1,309,0,3,0,0,3,3,1,0.75
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/Shareholding,BE,shareholding,True,1,1,307,0,3,0,0,3,2,2,0.75
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/Legislature,BE,legislature,True,1,1,302,0,6,0,0,6,6,0,1.5
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/Division,BE,division,True,1,1,301,0,6,0,0,6,6,0,1.5
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/CooperativeSociety,BE,cooperative society,True,1,1,308,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/MerchantCategoryCodeScheme,BE,merchant category code scheme,True,1,1,312,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/MerchantIdentifier,BE,merchant identifier,True,1,1,310,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/SyndicateMember,BE,syndicate member,True,1,1,310,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentAppointee,BE,government appointee,True,1,1,316,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentMinister,BE,government minister,True,1,1,308,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/TribalGovernment,BE,tribal government,True,1,1,309,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/RegistrationIdentifierScheme,BE,registration identifier scheme,True,1,1,309,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/ContractuallyCapableEntity,BE,contractually capable entity,True,1,1,307,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/BusinessLicense,BE,business license,True,1,1,310,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/PowerOfAttorney,BE,power of attorney,True,1,1,311,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/ReligiousObjective,BE,religious objective,True,1,1,305,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/VariableInterestEntity,BE,variable interest entity,True,1,1,304,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControllingAlliance,BE,controlling alliance,True,1,1,306,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControl,BE,influence-based de facto control,True,1,1,309,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControllingParty,BE,influence-based de facto controlling party,True,1,1,310,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControllingInterestParty,BE,investment-based de facto controlling interest party,True,1,1,310,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/SoleControllingParty,BE,sole controlling party,True,1,1,302,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/PurchaseLot,BE,purchase lot,True,1,1,308,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/TaxLot,BE,tax lot,True,1,1,307,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ArticlesOfIncorporation,BE,articles of incorporation,True,1,1,302,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardCapacity,BE,board capacity,True,1,1,332,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardMembership,BE,board membership,True,1,1,309,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ChiefExecutiveOfficer,BE,chief executive officer,True,1,1,315,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ChiefFinancialOfficer,BE,chief financial officer,True,1,1,303,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CompanyLaw,BE,company law,True,1,1,307,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ControllingNominee,BE,controlling nominee,True,1,1,310,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CorporateBylaws,BE,corporate bylaws,True,1,1,306,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/InternalAuditor,BE,internal auditor,True,1,1,303,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/GeneralPartnership,BE,general partnership,True,1,1,315,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/LimitedLiabilityPartnership,BE,limited liability partnership,True,1,1,310,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/LimitedLiabilityCompanyTaxedAsACorporation,BE,limited liability company taxed as a corporation,True,1,1,303,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/ManagerManagedLimitedLiabilityCompany,BE,manager-managed limited liability company,True,1,1,302,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/Syndicate,BE,syndicate,True,1,1,314,1,3,0,0,3,2,1,2.75
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LEIRegisteredEntity,BE,LEI registered entity,True,1,1,306,0,1,1,0,0,1,1,3.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/IrrevocableTrust,BE,irrevocable trust,True,2,1,308,1,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentDepartment,BE,government department,True,1,1,320,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/MunicipalGovernment,BE,municipal government,True,1,1,309,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/TribalArea,BE,tribal area,True,1,1,309,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/JointVenture,BE,joint venture,True,1,1,306,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/EntityLegalFormIdentifier,BE,entity legal form identifier,True,1,1,316,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifierScheme,BE,legal entity identifier scheme,True,1,1,312,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/RelationshipPeriodQualifier,BE,relationship period qualifier,True,1,1,304,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/SpecialPurposeVehicle,BE,fonds commun de placement,True,1,1,311,0,2,0,2,0,1,2,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/CourtAppointedControl,BE,court appointed control,True,1,1,309,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/DomesticUltimateParent,BE,domestic ultimate parent,True,1,1,302,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/GlobalUltimateParent,BE,global ultimate parent,True,1,1,302,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/ControllingEquity,BE,controlling equity,True,1,1,305,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/TrustBeneficiary,BE,trust beneficiary,True,1,1,316,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/Branch,BE,branch,True,1,1,301,0,17,0,0,17,14,0,4.25
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/Instrumentality,BE,instrumentality,True,1,1,314,2,3,0,0,3,3,1,4.75
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/MunicipalEntity,BE,municipal entity,True,1,1,311,0,2,1,1,0,1,2,5.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/NotForProfitObjective,BE,not for profit objective,True,2,1,317,2,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/AuthorizedParty,BE,,False,1,1,300,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ExecutiveBoardMember,BE,executive board member,True,2,1,322,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/LegallyDelegatedAuthority,BE,,False,1,1,300,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/LimitedPartnership,BE,limited partnership,True,2,1,319,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Auditor,BE,auditor,True,3,1,314,0,6,0,1,5,5,2,5.25
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/Trustor,BE,trustor,True,1,1,324,2,6,0,0,6,5,1,5.5
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Bylaws,BE,bylaws,True,2,1,324,1,4,0,1,3,3,2,5.75
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/Publication,BE,publication,True,1,1,306,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentAgency,BE,government agency,True,1,1,321,1,2,0,2,0,2,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/BoardAgreement,BE,board agreement,True,1,1,324,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/RegistrationIdentifier,BE,registration identifier,True,1,1,321,1,2,0,2,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/StockCorporation,BE,stock corporation,True,3,1,333,0,2,0,2,0,1,2,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/EntityLegalFormScheme,BE,entity legal form scheme,True,1,1,317,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/PublicPurpose,BE,public purpose,True,1,1,312,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeFactoControllingInterestParty,BE,de facto controlling interest party,True,3,1,339,2,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControl,BE,investment-based de facto control,True,1,1,314,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ExternalAuditor,BE,external auditor,True,1,1,303,1,2,0,2,0,2,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/PrivateLimitedCompany,BE,private limited company,True,1,1,303,0,3,0,3,0,3,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Authorization,BE,,False,1,1,300,0,5,0,0,5,4,4,6.25
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/Association,BE,association,True,1,1,307,0,26,0,0,26,16,14,6.5
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/InstrumentOfIncorporation,BE,instrument of incorporation,True,2,1,329,2,1,0,1,0,1,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/NotForProfitCorporation,BE,not-for-profit corporation,True,4,1,325,1,1,0,1,0,1,1,7.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Subsidiary,BE,subsidiary,True,1,1,305,3,4,0,0,4,4,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/AuthorizingParty,BE,,False,1,1,300,0,1,0,1,0,1,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/Investor,BE,investor,True,2,1,324,2,8,0,0,8,7,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentOfficial,BE,government official,True,3,1,344,2,1,0,1,0,1,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/ProfitObjective,BE,profit objective,True,1,1,315,3,1,0,1,0,1,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/PartnershipAgreement,BE,partnership agreement,True,1,1,317,2,2,0,2,0,2,1,8.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/Merchant,BE,merchant,True,1,1,318,2,13,1,0,12,5,1,10.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/RelationshipStatus,BE,relationship status,True,1,1,316,3,2,0,2,0,2,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/BeneficialOwnership,BE,beneficial ownership,True,1,1,320,0,5,0,5,0,4,3,10.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/MarketDataProvider,BE,market data provider,True,9,1,335,0,2,0,2,0,1,2,12.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty,BE,total controlling interest party,True,3,1,315,3,2,0,2,0,2,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/InvestmentEquity,BE,investment equity,True,1,1,319,4,2,0,2,0,1,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/TrustAgreement,BE,trust agreement,True,1,1,345,4,2,0,2,0,2,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/Trustee,BE,trustee,True,1,1,335,4,17,0,0,17,11,1,12.25
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/TotalOwner,BE,total owner,True,4,1,320,3,2,0,2,0,2,0,13.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/MerchantCategoryCode,BE,merchant category code,True,1,1,333,3,4,0,4,0,2,1,14.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate,BE,controlling affiliate,True,1,1,310,5,2,0,2,0,2,0,14.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/CorporateOfficer,BE,corporate officer,True,4,1,342,3,3,0,3,0,2,2,15.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/DevolvedGovernment,BE,devolved government,True,1,1,304,3,5,0,5,0,5,2,16.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/AccountingFramework,BE,accounting framework,True,1,1,305,3,5,0,5,0,4,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate,BE,controlled affiliate,True,2,1,320,6,5,0,1,4,5,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/ManagingMember,BE,managing member,True,1,1,319,3,5,0,5,0,3,1,16.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/SignificantShareholder,BE,significant shareholder,True,4,1,331,4,3,0,3,0,3,1,17.0
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/LimitedLiabilityCompanyMember,BE,limited liability company member,True,2,1,353,3,5,0,5,0,3,1,17.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/LimitedPartner,BE,limited partner,True,1,1,308,3,6,0,6,0,5,1,18.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/RelationshipQualifier,BE,relationship qualifier,True,2,1,320,5,4,0,4,0,3,0,19.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership,BE,entity ownership,True,4,1,364,5,3,0,3,0,2,2,19.0
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/FunctionalBusinessEntity,BE,functional business entity,True,4,1,343,3,15,2,1,12,5,3,20.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier,BE,legal entity identifier,True,1,1,325,3,7,0,7,0,4,2,20.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/LegallyCompetentNaturalPerson,BE,legally competent natural person,True,1,1,347,9,1,0,1,0,1,1,20.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/VotingShareholder,BE,voting shareholder,True,5,1,342,4,4,0,4,0,4,1,20.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/BeneficialOwner,BE,beneficial owner,True,1,1,327,3,7,0,7,0,5,2,20.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/SupranationalEntity,BE,supranational entity,True,1,1,316,4,6,1,5,0,5,3,21.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty,BE,majority controlling party,True,2,1,323,7,3,0,3,0,3,0,21.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NotForProfitOrganization,BE,not for profit organization,True,7,1,389,4,24,0,2,22,16,15,23.5
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/LimitedLiabilityCompany,BE,limited liability company,True,3,1,350,2,9,0,9,0,5,4,24.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/Corporation,BE,corporation,True,9,1,393,2,31,0,3,28,20,11,25.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardMember,BE,board member,True,4,1,387,8,3,0,3,0,3,1,25.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/Shareholder,BE,shareholder,True,6,1,349,4,27,0,4,23,21,6,26.75
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/EntityLegalForm,BE,entity legal form,True,1,1,346,3,10,1,9,0,7,1,27.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate,BE,affiliate,True,4,1,351,8,14,0,3,11,11,0,27.75
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/PrincipalParty,BE,principal party,True,3,1,344,5,8,1,7,0,6,2,29.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/GeneralPartner,BE,general partner,True,1,1,333,6,9,0,9,0,6,0,30.0
+https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/PrivateCompanyWithLimitedLiability,BE,private company with limited liability,True,5,1,363,2,11,0,11,0,6,5,30.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/OrganizationCoveringAgreement,BE,organization covering agreement,True,4,1,402,10,4,0,4,0,4,1,31.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardOfDirectors,BE,board of directors,True,1,1,333,1,15,0,15,0,14,0,32.0
+https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/RelationshipRecord,BE,relationship record,True,1,1,317,0,19,0,19,0,18,1,38.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/Judiciary,BE,judiciary,True,1,1,306,0,174,0,0,174,174,0,43.5
+https://spec.edmcouncil.org/fibo/ontology/BE/SoleProprietorships/SoleProprietorships/SoleProprietorship,BE,sole proprietorship,True,1,1,322,1,17,9,8,0,7,12,45.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Signatory,BE,signatory,True,7,1,385,10,14,1,9,4,9,6,48.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty,BE,controlled party,True,3,1,350,18,9,0,5,4,9,0,49.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/AuthorizedIndividual,BE,authorized individual,True,8,1,394,10,14,1,9,4,9,6,49.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/BranchOfGovernment,BE,branch of government,True,4,1,335,1,179,0,0,179,177,0,49.75
+https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/Publisher,BE,publisher,True,10,1,348,2,15,11,2,2,2,14,50.5
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/Partner,BE,partner,True,3,1,378,9,32,0,15,17,12,2,54.25
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/FederalGovernment,BE,federal government,True,1,1,348,19,11,0,11,0,10,3,60.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Trusts/Trusts/Trust,BE,trust,True,5,1,362,4,35,15,0,20,12,16,62.0
+https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/Partnership,BE,partnership,True,5,1,383,5,39,15,0,24,21,18,65.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeJureControllingInterestParty,BE,de jure controlling interest party,True,10,1,450,13,18,0,18,0,13,2,71.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/FederatedSovereignty,BE,federated sovereignty,True,1,1,347,18,18,0,18,0,18,0,72.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty,BE,entity controlling party,True,9,1,446,11,23,0,23,0,20,1,76.0
+https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/Executive,BE,executive,True,7,1,381,5,38,21,3,14,14,25,88.5
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/NationalGovernment,BE,national government,True,2,1,470,130,14,0,14,0,13,3,289.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/RegionalGovernment,BE,regional government,True,1,1,405,82,67,0,67,0,67,0,298.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/RegionalSovereignty,BE,regional sovereignty,True,1,1,390,80,72,0,72,0,72,0,304.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/SovereignState,BE,sovereign state,True,2,1,470,128,121,0,121,0,120,0,499.0
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/Polity,BE,polity,True,7,1,623,213,409,2,198,209,215,5,886.25
+https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/Government,BE,government,True,7,1,638,219,489,138,85,266,262,43,1094.5

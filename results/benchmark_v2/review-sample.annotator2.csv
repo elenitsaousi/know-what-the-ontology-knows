@@ -1,0 +1,96 @@
+id,ontology,question type,target or control,decision (accepted/rejected),reason,confidence
+q-89d290f00475,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-9468b9615640,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-0c1b3556244a,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-d2b0ec4dcb40,FIBO,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-5893ec3e9d01,FIBO,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-6315e5f8aa99,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-531cc3ed928b,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-cdd9f733521a,FIBO,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-8d03ed4cb4d3,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-3b94f855d181,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-5182e912ee0a,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-aa4140d397be,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-69abcffd889d,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-3507084db1a1,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-62e6998ec0be,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-8926a8cc990a,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-63ae2face155,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-b81b18d5dc13,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-1a973f00fd1c,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-4d2b0292497d,FIBO,direct_superclass,control (class kept in the system's snapshot),rejected,2: servicer has two direct parents in the original (FinancialServiceProvider and ContractThirdParty) but the gold only gives FinancialServiceProvider. A system answering ContractThirdParty would be right but marked wrong.,sure
+q-539c335a9b20,FIBO,direct_superclass,control (class kept in the system's snapshot),rejected,2: payment card agreement has two direct parents in the original (CreditAgreement and AccountSpecificServiceAgreement) but the gold only gives CreditAgreement. Answering AccountSpecificServiceAgreement would be right but marked wrong.,sure
+q-996e64b494b3,FIBO,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-8d6cc667436a,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-a79c644c3909,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-db40b2f8e352,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-102cd818c9a7,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-eb461395e89f,FIBO,entailment,entailment question (asked on the original ontology),accepted,"counterintuitive: A domestic ultimate parent is the top parent company of a group within one country (the global ultimate parent is its counterpart worldwide). Its direct parent in FIBO is total controlling interest party, i.e. a party with full control of the organization. “Significant shareholder”, however, is defined as holding a significant voting stake of less than 50%, which contradicts full control. Even so, FIBO’s superclass chain (via total controlling interest party, total owner, voting shareholder) places domestic ultimate parent under significant shareholder, as the OWL-RL closure shows. Since the gold answer must follow the ontology, “yes” is correct.",unsure
+q-cc03eaad5109,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-8092d91f3487,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-269ff4c62128,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-03d5e6ecda4f,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-c2e23968a5b7,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-0e8c88e84dfa,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-3ff54795f102,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-3d556241af00,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-badd5cf80e68,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-ed760645d5e0,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-a0a07ac037ce,IOF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-d1946d9082d7,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-eef36f3063c7,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-e99ab7f6e03c,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-e00c73df3acf,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-3776496048bb,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-f03b4403797f,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-2a0bc5af0cfb,IOF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-0a0d3dba9816,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-1c5928c7e464,IOF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-235e0c413874,IOF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-99f52fe3f82a,IOF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-dee56e2e1f53,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-a81335a30d7b,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-42bd4982cf79,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-a7aa23799707,IOF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-5e3f9bf85506,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,"Gold BFO_0000023 is the BFO class 'role', the asserted parent, and fits the definition and siblings. No residuals. Only issue: a system answering 'role' may not match the bare id.",unsure
+q-948fb76fae5e,IOF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-e52ed3ec39eb,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,"Gold BFO_0000040 is the BFO class 'material entity', the asserted parent, and fits the definition. Residual 'sublot' mentions don't state the parent, but the last one is cut off. Also 'material entity' may not match the bare id.",unsure
+q-1a770efddda5,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-000bdd14c780,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-253c684d059c,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-ea1ce2029a25,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-b1f937043e2c,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-27342b327ccd,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-5be68b57d5e9,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-68e459064793,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-4be87b339ca1,SAREF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-2291ab44c371,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-0bf5281dd049,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-c992a3d4e70d,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-d7feb849408f,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-168dfe878671,SAREF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-65d655f22bd8,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-aa75ce3b0d56,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-2dddf9e71392,SAREF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-2a657281ca2f,SAREF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-851c0ccd8c68,SAREF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-a783b69cf4fb,SAREF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-eeb3f1a73c0a,SAREF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-cf15704cdb50,SAREF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-362c15cc0201,SAREF,definition,target (class deleted from the system's snapshot),accepted,"Leftover 'software' mentions are just the ordinary word, none gives the definition. Unsure because the definition is so generic a model could answer it without the ontology.",unsure
+q-861fc48ab319,SAREF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-d8e4a5f0a8aa,SAREF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-cfc1130541b7,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-66adcdf99429,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-225a282b6b7c,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-aabd79b74015,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,"Parent matches. Residuals in Intake, Reservoir and River don't state the parent, but in Reservoir and River the matched word is in the cut-off part so I can't fully check them.",unsure
+q-e9b77ad5812a,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,"counterintuitive: Country is placed under Administrative area, which is described as a subdivision of a country (its other subclasses are City, District, Neighbourhood). Gold follows the ontology. The residual in Administrative area doesn't give the parent away.",unsure
+q-e6b1ff687c0a,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-53050225bd49,SAREF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-cf9e627b1020,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-a61689cbb784,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-3210e6092c2a,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-3f675ba9f986,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-d1f2bfe0bf68,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-8d1d7ab0116e,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-337fd2b9afd1,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure

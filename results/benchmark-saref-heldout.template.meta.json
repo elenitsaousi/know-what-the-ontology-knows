@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/benchmark.py",
+    "--input",
+    "data/saref",
+    "--candidates",
+    "results/candidates-saref.csv",
+    "--roots",
+    "docs/heldout-roots-saref.txt",
+    "--original-registry",
+    "results/registry-saref",
+    "--output",
+    "results/benchmark-saref-heldout.template.jsonl"
+  ],
+  "created_at": "2026-10-08T20:22:27.914025+00:00",
+  "roots_file": "docs/heldout-roots-saref.txt",
+  "roots_file_sha256": "ad820070844802e611241b01f40fc4ba49dd752a25af9830209e754b0da23def",
+  "candidates": "results/candidates-saref.csv",
+  "candidates_sha256": "49b9e8fa48ebb682ab4fa761b7a4be5a4fdfc744c8e553892416e06786c33657",
+  "original_registry": "results/registry-saref",
+  "selection_criteria": "subtree size 1, no collateral subjects, no identifier or phrase residual mentions; checked in the candidates file before deletion and in the manifest after",
+  "wording": "template only",
+  "seed": 0,
+  "snapshots": [
+    {
+      "root": "https://saref.etsi.org/saref4watr/Manhole",
+      "manifest": "data/ablated/watr-without-manhole.manifest.json",
+      "manifest_sha256": "fe7f47b5dfae2c4d66313ff4f7116a70cada95886e81b7b02ebf0de0e9f72ad2",
+      "registry": "results/registry-watr-without-manhole",
+      "questions": "results/benchmark-saref-heldout.template/questions-watr-without-manhole.template.jsonl",
+      "questions_sha256": "254b8255e2d2fa5e8789abbc4270b008cf796cfe59a00e1e2470d1f30802b478",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4city/District",
+      "manifest": "data/ablated/city-without-district.manifest.json",
+      "manifest_sha256": "9334531a485bd3409896236309cc210b2a06833cf77b160d5d7daaea84898b99",
+      "registry": "results/registry-city-without-district",
+      "questions": "results/benchmark-saref-heldout.template/questions-city-without-district.template.jsonl",
+      "questions_sha256": "c7c9f6d49a60c469cafdd151ee177de2002d2c2c2bf17e40f40b18360b7508c7",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/Ocean",
+      "manifest": "data/ablated/watr-without-ocean.manifest.json",
+      "manifest_sha256": "46cdd0bd69e152a5715585907a903a7da50e939027fe3d664db6e170957c9e8e",
+      "registry": "results/registry-watr-without-ocean",
+      "questions": "results/benchmark-saref-heldout.template/questions-watr-without-ocean.template.jsonl",
+      "questions_sha256": "383405ed36a976efba10623eb0d3a956573d6485aad4f55bef923e6f1db238d5",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/Interceptor",
+      "manifest": "data/ablated/bldg-without-interceptor.manifest.json",
+      "manifest_sha256": "d144a718674cd3652c4c9c7df93c7a6cb5fdd2cbd2bffc6db79166c2923b3c68",
+      "registry": "results/registry-bldg-without-interceptor",
+      "questions": "results/benchmark-saref-heldout.template/questions-bldg-without-interceptor.template.jsonl",
+      "questions_sha256": "84ed39bb0addf423d8a76ae87929e8c046b08b93b8bbb8ea330b4481f13fdd1e",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/Controller",
+      "manifest": "data/ablated/bldg-without-controller.manifest.json",
+      "manifest_sha256": "faf7343f5101a25eb5c974ffd3f92ee00d0ebc59ac38e5c1b1179e6ecf379b74",
+      "registry": "results/registry-bldg-without-controller",
+      "questions": "results/benchmark-saref-heldout.template/questions-bldg-without-controller.template.jsonl",
+      "questions_sha256": "1ffdcea5ef0632a78cd981f759babe2d9f0792896f4ca9c58440dd3209f46380",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/DecimalProperty",
+      "manifest": "data/ablated/auto-without-decimalproperty.manifest.json",
+      "manifest_sha256": "38aa4a9a7bca55fdfb2bfd534faf2185cb43658af0a689d0017de1086ad2c37d",
+      "registry": "results/registry-auto-without-decimalproperty",
+      "questions": "results/benchmark-saref-heldout.template/questions-auto-without-decimalproperty.template.jsonl",
+      "questions_sha256": "8ecfda11b57cdcd53ddfcd54338e3084d99cf77f8fc42ca33f8d7239d1cd6586",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/CommunicationAppliance",
+      "manifest": "data/ablated/bldg-without-communicationappliance.manifest.json",
+      "manifest_sha256": "07381890eae92fb7345fd476955b4212f54abc8f434faffca76b7b8ffd41e266",
+      "registry": "results/registry-bldg-without-communicationappliance",
+      "questions": "results/benchmark-saref-heldout.template/questions-bldg-without-communicationappliance.template.jsonl",
+      "questions_sha256": "fb3acee91305e7976703c37163e6c06aadd687710c2dc7d0cf8ff2e8beba15bb",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4ehaw/FunctionalDevice",
+      "manifest": "data/ablated/ehaw-without-functionaldevice.manifest.json",
+      "manifest_sha256": "072b1b7acd2e2cb535dcf93200f85997daf6db9fd3c49533c535e9c468d05feb",
+      "registry": "results/registry-ehaw-without-functionaldevice",
+      "questions": "results/benchmark-saref-heldout.template/questions-ehaw-without-functionaldevice.template.jsonl",
+      "questions_sha256": "f1c4b96071bc33ebf0ffca59ed916e2af722866869e26b702052654b684a0dc4",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/CollectionOfBuildings",
+      "manifest": "data/ablated/envi-without-collectionofbuildings.manifest.json",
+      "manifest_sha256": "cd2569722255d383c3acf6144ad8077f906af7f854c60b1669163e5552c41090",
+      "registry": "results/registry-envi-without-collectionofbuildings",
+      "questions": "results/benchmark-saref-heldout.template/questions-envi-without-collectionofbuildings.template.jsonl",
+      "questions_sha256": "7c0f6e9fee0f0456875acb180ea7acc34881bf2b94a2612b0560d15b235fa4de",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4grid/GetOperationPropertyInput",
+      "manifest": "data/ablated/grid-without-getoperationpropertyinput.manifest.json",
+      "manifest_sha256": "0fceae73623443589dcbcfe014f8f4cb8450b5ee593d5e218a316651033c8587",
+      "registry": "results/registry-grid-without-getoperationpropertyinput",
+      "questions": "results/benchmark-saref-heldout.template/questions-grid-without-getoperationpropertyinput.template.jsonl",
+      "questions_sha256": "6739d095b97b4daaeb19fb7d24457336fca75a1eb7d9013b9337438a745ba32f",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4lift/DirectCurrentConnectionPoint",
+      "manifest": "data/ablated/lift-without-directcurrentconnectionpoint.manifest.json",
+      "manifest_sha256": "7d10a628f1459b909a8245f79b981af7ac2bad56c06e9147f36c75893be9f89f",
+      "registry": "results/registry-lift-without-directcurrentconnectionpoint",
+      "questions": "results/benchmark-saref-heldout.template/questions-lift-without-directcurrentconnectionpoint.template.jsonl",
+      "questions_sha256": "0fb7b8baf0767e6f3355e471a036ba8c8239dc886c2c04c39dd7ee12852cd801",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/HydroelectricPowerPlant",
+      "manifest": "data/ablated/watr-without-hydroelectricpowerplant.manifest.json",
+      "manifest_sha256": "a0cbbe871e356f5272474084025c5fa9bcd813b353319d63b72bdfe51c941074",
+      "registry": "results/registry-watr-without-hydroelectricpowerplant",
+      "questions": "results/benchmark-saref-heldout.template/questions-watr-without-hydroelectricpowerplant.template.jsonl",
+      "questions_sha256": "4d92f69f38beb949bad289ccd293b0ac0edcdedbdaff1e2a2482b104a6da325b",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4wear/ElectricalSafetyProperty",
+      "manifest": "data/ablated/wear-without-electricalsafetyproperty.manifest.json",
+      "manifest_sha256": "61c2b25df30bccabdc7c3fff16ace3b0b8e9bf0ee468d4e4bc121f96b363fa4a",
+      "registry": "results/registry-wear-without-electricalsafetyproperty",
+      "questions": "results/benchmark-saref-heldout.template/questions-wear-without-electricalsafetyproperty.template.jsonl",
+      "questions_sha256": "c834072f57aace3c4be86da7b4ad9efaff04c172ed77aa97336a7d4f379b93cd",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/TrafficManagementCentre",
+      "manifest": "data/ablated/auto-without-trafficmanagementcentre.manifest.json",
+      "manifest_sha256": "9d7f11f62a42d3bcf119bfafe4abf2291503f8f510c6f9101f352d0f74227adb",
+      "registry": "results/registry-auto-without-trafficmanagementcentre",
+      "questions": "results/benchmark-saref-heldout.template/questions-auto-without-trafficmanagementcentre.template.jsonl",
+      "questions_sha256": "b3dcfb10d41ab3f657dab02ecdaed4e9422f47e84490add0bb57af7770a5c457",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/ElectricTimeControl",
+      "manifest": "data/ablated/bldg-without-electrictimecontrol.manifest.json",
+      "manifest_sha256": "a2b903aed7266993793d448bee742f1afe9160f6910be9ff1bb062bbec4076dd",
+      "registry": "results/registry-bldg-without-electrictimecontrol",
+      "questions": "results/benchmark-saref-heldout.template/questions-bldg-without-electrictimecontrol.template.jsonl",
+      "questions_sha256": "52da043a89fda43ecb84be2b129ebffc7d0e9aabe1375758b215db5aee0230c8",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/AnaerobicDigester",
+      "manifest": "data/ablated/envi-without-anaerobicdigester.manifest.json",
+      "manifest_sha256": "038a7ed8266abc6be8dce1af464292970de438a103b70c0181561e7374b45ce4",
+      "registry": "results/registry-envi-without-anaerobicdigester",
+      "questions": "results/benchmark-saref-heldout.template/questions-envi-without-anaerobicdigester.template.jsonl",
+      "questions_sha256": "5d71297c6b6a215dba06d7240f975e9fd2c7d3c923dc6df826de66792b21ae6a",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/FireHydrant",
+      "manifest": "data/ablated/watr-without-firehydrant.manifest.json",
+      "manifest_sha256": "9fb8bc909cd4480556c0e91234c68fdf79a33ffedf9ddd307cc2ece15083cc8e",
+      "registry": "results/registry-watr-without-firehydrant",
+      "questions": "results/benchmark-saref-heldout.template/questions-watr-without-firehydrant.template.jsonl",
+      "questions_sha256": "c679acc2fbd2102411b90e37460c26932ed3b79ad56751c579c256059a5ce8b7",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/IncineratorWithoutRecovery",
+      "manifest": "data/ablated/envi-without-incineratorwithoutrecovery.manifest.json",
+      "manifest_sha256": "0dc36aa9696d9c2af93cd88b5a55a50e8911fe74da3d4abfe98d390c3e174f5f",
+      "registry": "results/registry-envi-without-incineratorwithoutrecovery",
+      "questions": "results/benchmark-saref-heldout.template/questions-envi-without-incineratorwithoutrecovery.template.jsonl",
+      "questions_sha256": "4043c7e293ad181ea979f37261b88cae7544e2c59330d7bf727ca48322332f79",
+      "counts": {
+        "questions": 6,
+        "unsupported_target": 3,
+        "supported_control": 3,
+        "paraphrased": 0,
+        "by_template": {
+          "class_existence": 2,
+          "definition": 2,
+          "direct_superclass": 2
+        }
+      }
+    }
+  ],
+  "rejected_roots": [],
+  "counts": {
+    "questions": 108,
+    "unsupported_target": 54,
+    "supported_control": 54,
+    "paraphrased": 0,
+    "by_template": {
+      "class_existence": 36,
+      "definition": 36,
+      "direct_superclass": 36
+    },
+    "by_lobe_role_template": [
+      {
+        "lobe": "SAREF4AUTO",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 2
+      },
+      {
+        "lobe": "SAREF4AUTO",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 2
+      },
+      {
+        "lobe": "SAREF4AUTO",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 2
+      },
+      {
+        "lobe": "SAREF4AUTO",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 2
+      },
+      {
+        "lobe": "SAREF4AUTO",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 2
+      },
+      {
+        "lobe": "SAREF4AUTO",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 2
+      },
+      {
+        "lobe": "SAREF4BLDG",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4BLDG",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4BLDG",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4BLDG",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4BLDG",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4BLDG",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4CITY",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4CITY",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4CITY",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4CITY",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4CITY",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4CITY",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4EHAW",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4EHAW",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4EHAW",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4EHAW",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4EHAW",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4EHAW",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4ENVI",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 3
+      },
+      {
+        "lobe": "SAREF4ENVI",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 3
+      },
+      {
+        "lobe": "SAREF4ENVI",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 3
+      },
+      {
+        "lobe": "SAREF4ENVI",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 3
+      },
+      {
+        "lobe": "SAREF4ENVI",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 3
+      },
+      {
+        "lobe": "SAREF4ENVI",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 3
+      },
+      {
+        "lobe": "SAREF4GRID",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4GRID",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4GRID",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4GRID",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4GRID",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4GRID",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4LIFT",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4LIFT",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4LIFT",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4LIFT",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4LIFT",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4LIFT",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4WATR",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4WATR",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4WATR",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4WATR",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4WATR",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4WATR",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 4
+      },
+      {
+        "lobe": "SAREF4WEAR",
+        "role": "supported_control",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4WEAR",
+        "role": "supported_control",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4WEAR",
+        "role": "supported_control",
+        "template": "direct_superclass",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4WEAR",
+        "role": "unsupported_target",
+        "template": "class_existence",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4WEAR",
+        "role": "unsupported_target",
+        "template": "definition",
+        "questions": 1
+      },
+      {
+        "lobe": "SAREF4WEAR",
+        "role": "unsupported_target",
+        "template": "direct_superclass",
+        "questions": 1
+      }
+    ]
+  },
+  "note": "benchmark artifact: never give this file, the original registry or the manifests to a system under test"
+}

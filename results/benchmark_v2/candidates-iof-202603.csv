@@ -1,0 +1,803 @@
+root,lobe,label,has_definition,subtree_size,lobes_spanned,removed_triples,collateral_subjects,residual_literals,residual_identifier,residual_phrase,residual_word,residual_subjects,residual_in_header,score
+https://spec.industrialontologies.org/ontology/construct/AcidBaseIndicatorRole,biopharma,acid-base indicator role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AcidicChargeVariantPopulation,biopharma,acidic charge variant population,True,1,1,56,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AdvanceShipmentNotice,supplychain,Advance Shipment Notice,True,1,1,160,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AerationCapability,biopharma,aeration capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AerationProcess,biopharma,aeration process,True,1,1,72,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Age,biopharma,age,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AgentIdentification,biopharma,agent identification,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AgitationRateControllingCapability,biopharma,agitation rate controlling capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Airway,supplychain,airway,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AnionExchangeChromatographyMedium,biopharma,anion exchange chromatography medium,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AntifoamAdditionProcess,biopharma,antifoam addition process,True,1,1,62,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AntimicrobialAgentRole,biopharma,antimicrobial agent role,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AntioxidantRole,biopharma,antioxidant role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AsepticBarrierCapability,biopharma,aseptic barrier capability,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/AtlineMonitoringProcess,biopharma,atline monitoring process,True,1,1,115,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BasicChargeVariantPopulation,biopharma,basic charge variant population,True,1,1,56,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BatchRunIdentification,biopharma,batch run identification,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BiomassSpecificProductivity,biopharma,biomass specific productivity,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BiomoleculePrimaryStructure,biopharma,biomolecule primary structure,True,1,1,68,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BioproductionEnvironmentCapability,biopharma,bioproduction environment capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BufferingAgentRole,biopharma,buffering agent role,True,1,1,109,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/BulkDensity,biopharma,bulk density,True,1,1,64,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CakingPropensity,biopharma,caking propensity,True,1,1,63,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CarbonDioxideEvolutionRate,biopharma,carbon dioxide evolution rate,True,1,1,61,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CarbonSourceRole,biopharma,carbon source role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CationExchangeChromatographyMedium,biopharma,cation exchange chromatography medium,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellCultureDerivedImpurityRole,biopharma,cell culture derived impurity role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellCultureDoublingTime,biopharma,cell culture doubling time,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellLineDevelopment,biopharma,cell line development,True,1,1,90,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellLineLineage,biopharma,cell line lineage,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellSpecificProductivity,biopharma,cell specific productivity,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellSubstrateDerivedImpurityRole,biopharma,cell substrate derived impurity role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellTherapyProductionProcess,biopharma,cell therapy production process,True,1,1,68,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CellViabilityRatio,biopharma,cell viability ratio,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CentrifugationProcess,biopharma,centrifugation process,True,1,1,53,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CertificateOfAnalysis,biopharma,certificate of analysis,True,1,1,123,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ChelatingAgentRole,biopharma,chelating agent role,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ChemostatCultureProcessOperatingMode,biopharma,chemostat culture process operating mode,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CloneStabilityStudy,biopharma,clone stability study,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ComplexAFucosylatedNGlycanMoiety,biopharma,complex afucosylated N-glycan moiety,True,1,1,60,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ComplexAGalactosylatedNGlycanMoiety,biopharma,complex agalactosylated N-glycan moiety,True,1,1,60,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ComplexASialylatedNGlycanMoiety,biopharma,complex asialylated N-glycan moiety,True,1,1,60,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ComplexMaterialState,core,complex material state,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ComplexNGlycolylneuraminicAcidContainingNGlycanMoiety,biopharma,complex N-glycolylneuraminic acid containing N-glycan moiety,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ContainerIdentifier,supplychain,container identifier,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CultureFeedingStrategy,biopharma,culture feeding strategy,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CultureMediumChargingProcess,biopharma,culture medium charging process,True,1,1,85,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/CultureSplitRatio,biopharma,culture split ratio,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DeadCellCount,biopharma,dead cell count,True,1,1,62,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DeadCellPopulation,biopharma,dead cell population,True,1,1,79,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DeamidatedResidue,biopharma,deamidated residue,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DegassingProcess,biopharma,degassing process,True,1,1,102,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DepartureProcess,supplychain,departure process,True,1,1,78,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DescriptiveInformationContentEntity,core,descriptive information content entity,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DesignativeInformationContentEntity,core,designative information content entity,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DiafiltrationProcess,biopharma,diafiltration process,True,1,1,89,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DissolutionRate,biopharma,dissolution rate,True,1,1,67,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DissolvedOxygenControllingCapability,biopharma,dissolved oxygen controlling capability,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DownstreamDerivedImpurityRole,biopharma,downstream derived impurity role,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DrugProductFormulationProcess,biopharma,drug product formulation process,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/DustingPropensity,biopharma,dusting propensity,True,1,1,61,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/EmulsionPropensity,biopharma,emulsion propensity,True,1,1,52,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/EnergySubstrateRole,biopharma,energy substrate role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/EnzymeCofactorRole,biopharma,enzyme cofactor role,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ExhaustGasRemovalCapability,biopharma,exhaust gas removal capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ExpansionCultureMedium,biopharma,expansion culture medium,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ExtractableAndLeachableImpurityRole,biopharma,extractable and leachable impurity role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/FailureEffect,maintenance,failure effect,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/FailureModeCode,maintenance,failure mode code,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Filterability,biopharma,filterability,True,1,1,63,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/FoamLevelControllingCapability,biopharma,foam level controlling capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Foamability,biopharma,foamability,True,1,1,63,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/GasChromatographyProcess,biopharma,gas chromatography process,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/HeatExchangeCapability,biopharma,heat exchange capability,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/HeterodimericAntibody,biopharma,heterodimeric antibody,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/HighMannoseNGlycanMoiety,biopharma,high mannose N-glycan moiety,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/HomodimericAntibody,biopharma,homodimeric antibody,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/HybridNGlycanMoiety,biopharma,hybrid N-glycan moiety,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/HydrophobicChromatographyMedium,biopharma,hydrophobic chromatography medium,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Hygroscopicity,biopharma,hygroscopicity,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ImpurityFraction,biopharma,impurity fraction,True,1,1,62,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/InductionProcess,biopharma,induction process,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/InlineMonitoringProcess,biopharma,inline monitoring process,True,1,1,70,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/IntegratedCarrierBusinessOrganization,supplychain,integrated carrier business organization,True,1,1,62,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/IntermediateStockSolutionRole,biopharma,intermediate stock solution role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/LipidPrecursorRole,biopharma,lipid precursor role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/LiquidTransferCapability,biopharma,liquid transfer capability,True,1,1,75,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MainChargeVariantPopulation,biopharma,main charge variant population,True,1,1,56,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MaintenanceWorkOrderRecord,maintenance,maintenance work order record,True,1,1,66,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Make-To-OrderProductionCapability,supplychain,make-to-order production capability,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Make-To-StockProductionCapability,supplychain,make-to-stock production capability,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingServiceProviderRole,supplychain,manufacturing service provider role,True,1,1,67,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingSupplyChain,supplychain,manufacturing supply chain system,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MaterialAliquot,biopharma,material aliquot,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MaterialProductQualityPlan,biopharma,material product quality plan,True,1,1,93,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MaterialStateConditionExpression,core,material state condition expression,True,1,1,105,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MediaSolutionPreparation,biopharma,media solution preparation,True,1,1,64,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MetaboliteUptakeRate,biopharma,metabolite uptake rate,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Miscibility,biopharma,miscibility,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MixedModeChromatographyMedium,biopharma,mixed mode chromatography medium,True,1,1,52,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MolecularCarrierRole,biopharma,molecular carrier role,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/MycoplasmaCell,biopharma,mycoplasma cell,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/NitrogenSourceRole,biopharma,nitrogen source role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/NonGlycosylatedMolecularMass,biopharma,non-glycosylated molecular mass,True,1,1,70,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/NonProteinogenicAminoAcid,biopharma,non-proteinogenic amino acid,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/NormalPhaseChromatographyProcess,biopharma,normal phase chromatography process,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/NumberFraction,biopharma,number fraction,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/OfflineMonitoringProcess,biopharma,offline monitoring process,True,1,1,101,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/OnlineMonitoringProcess,biopharma,online monitoring process,True,1,1,100,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Osmolarity,biopharma,osmolarity,True,1,1,64,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/OxidizedResidue,biopharma,oxidized residue,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/OxygenUptakeRate,biopharma,oxygen uptake rate,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PH,biopharma,pH,True,1,1,64,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PHAdjustmentAdditionProcess,biopharma,pH adjustment addition process,True,1,1,74,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PHControllingCapability,biopharma,pH controlling capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PackagingServiceProviderRole,supplychain,packaging service provider role,True,1,1,70,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ParticulateLoad,biopharma,particulate load,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PerfusionCultureProcessOperatingMode,biopharma,perfusion culture process operating mode,True,1,1,67,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PharmaceuticalDegradationProductImpurityRole,biopharma,pharmaceutical degradation product impurity role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Photostability,biopharma,photostability,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalLocationIdentifier,core,physical location identifier,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PlannedCellInfectionProcess,biopharma,planned cell infection process,True,1,1,73,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PlannedTransductionProcess,biopharma,planned transduction process,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Polyamine,biopharma,polyamine,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PoolingProcess,biopharma,pooling process,True,1,1,61,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PortionOfWaterForInjection,biopharma,portion of water for injection,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PrecipitationPropensity,biopharma,precipitation propensity,True,1,1,96,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PreparativeChromatographySystem,biopharma,preparative chromatography system,True,1,1,53,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PreservationCultureMedium,biopharma,preservation culture medium,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/PressureControllingCapability,biopharma,pressure controlling capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProcuringBusinessProcess,core,procuring business process,True,1,1,69,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProductionCultureGrowthPhase,biopharma,production culture growth phase,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProductionCultureMedium,biopharma,production culture medium,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinAChromatographyMedium,biopharma,protein A chromatography medium,True,1,1,53,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinFreeCultureMedium,biopharma,protein free culture medium,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinHighMolecularWeightPopulation,biopharma,protein high molecular weight population,True,1,1,68,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinLowMolecularWeightPopulation,biopharma,protein low molecular weight population,True,1,1,68,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinSecondaryStructure,biopharma,protein secondary structure,True,1,1,53,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinTertiaryStructure,biopharma,protein tertiary structure,True,1,1,53,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ProteinogenicAminoAcid,biopharma,proteinogenic amino acid,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/QualifiedMaintenancePerson,maintenance,qualified maintenance person,True,1,1,73,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/QualityHomogeneity,biopharma,quality homogeneity,True,1,1,52,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Radius,biopharma,radius,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/RecipeElementDerivationProcess,biopharma,recipe element derivation process,True,1,1,89,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Reconstitutability,biopharma,reconstitutability,True,1,1,52,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/RelativeHumidity,biopharma,relative humidity,True,1,1,61,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/RetentionSampleRole,biopharma,retention sample role,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ReversePhaseChromatographyProcess,biopharma,reverse phase chromatography process,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Ribonucleoside,biopharma,ribonucleoside,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/RockerBag,biopharma,rocker bag,True,1,1,66,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SaturatedState,biopharma,saturated state,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Seaway,supplychain,seaway,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SemiCrystallineStructure,biopharma,semi-crystalline structure,True,1,1,97,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SerumContainingCultureMedium,biopharma,serum containing culture medium,True,1,1,60,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ServiceConsumerRole,supplychain,service consumer role,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ServiceSupplyChain,supplychain,service supply chain system,True,1,1,56,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ShipmentPlanSpecification,supplychain,shipment plan specification,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ShipmentState,supplychain,shipment state,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SingleUseRole,biopharma,single use role,True,1,1,60,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SolidTransferCapability,biopharma,solid transfer capability,True,1,1,75,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SolubilityCapability,biopharma,solubility capability,True,1,1,65,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SpecificCellPopulationGrowthRate,biopharma,specific cell population growth rate,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SpecificSurfaceArea,biopharma,specific surface area,True,1,1,62,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SpecificationLimitValueExpression,biopharma,specification limit value expression,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SplittingProcess,biopharma,splitting process,True,1,1,63,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/StorageServiceProviderRole,supplychain,storage service provider role,True,1,1,70,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SupersaturatedState,biopharma,supersaturated state,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SupplierEvaluationProcess,supplychain,supplier evaluation process,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainTransportProcess,supplychain,supply chain transport process,True,1,1,74,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TargetRangeValueExpression,biopharma,target range value expression,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TemperatureControllingCapability,biopharma,temperature controlling capability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TemporalDurationValueExpression,core,temporal duration value expression,True,1,1,59,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/ThermalStability,biopharma,thermal stability,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TotalCellCount,biopharma,total cell count,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TotalMaterialAdded,biopharma,total material added,True,1,1,53,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TraceElementRole,biopharma,trace element role,True,1,1,50,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TrackingEvent,supplychain,tracking event,True,1,1,58,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/TransfectionProcess,biopharma,transfection process,True,1,1,52,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/UltrafiltrationProcess,biopharma,ultrafiltration process,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/UnsaturatedState,biopharma,unsaturated state,True,1,1,57,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/UpstreamBiomanufacturingProcess,biopharma,upstream biomanufacturing process,True,1,1,64,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/VesselVolumesPerDay,biopharma,vessel volumes per day,True,1,1,51,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/VolumetricProductivity,biopharma,volumetric productivity,True,1,1,49,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Wagon,supplychain,wagon,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Wettability,biopharma,wettability,True,1,1,85,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/WorkingSolutionRole,biopharma,working solution role,True,1,1,55,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/YieldPerBiomass,biopharma,yield per biomass,True,1,1,48,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/YieldPerSubstrate,biopharma,yield per substrate,True,1,1,61,0,0,0,0,0,0,0,0.0
+https://spec.industrialontologies.org/ontology/construct/Steroid,biopharma,steroid,True,1,1,50,0,1,0,0,1,1,0,0.25
+https://spec.industrialontologies.org/ontology/construct/Adhesion,biopharma,adhesion,True,1,1,48,0,2,0,0,2,2,0,0.5
+https://spec.industrialontologies.org/ontology/construct/Flowability,biopharma,flowability,True,1,1,54,0,2,0,0,2,2,0,0.5
+https://spec.industrialontologies.org/ontology/construct/Validator,biopharma,validator,True,1,1,65,0,2,0,0,2,1,0,0.5
+https://spec.industrialontologies.org/ontology/construct/Polysaccharide,biopharma,polysaccharide,True,1,1,50,0,3,0,0,3,3,0,0.75
+https://spec.industrialontologies.org/ontology/construct/Port,biopharma,port,True,1,1,48,0,3,0,0,3,3,0,0.75
+https://spec.industrialontologies.org/ontology/construct/Shaker,biopharma,shaker,True,1,1,53,0,3,0,0,3,3,0,0.75
+https://spec.industrialontologies.org/ontology/construct/Trailer,supplychain,trailer,True,1,1,48,0,3,0,0,3,3,0,0.75
+https://spec.industrialontologies.org/ontology/construct/Viscosity,biopharma,viscosity,True,1,1,63,0,3,0,0,3,2,0,0.75
+https://spec.industrialontologies.org/ontology/construct/AcceptanceLimitValueExpression,biopharma,acceptance limit value expression,True,2,1,67,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/BacteriumCell,biopharma,bacterium cell,True,2,1,61,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/MaterialQualityPlan,biopharma,material quality plan,True,2,1,103,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/MolecularColorIndicatorRole,biopharma,molecular color indicator role,True,2,1,61,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/NormalizedFlowRate,biopharma,normalized flow rate,True,2,1,62,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/PharmaceuticalProductRelatedImpurityRole,biopharma,pharmaceutical product related impurity role,True,2,1,80,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/Porosity,biopharma,porosity,True,1,1,62,0,4,0,0,4,4,0,1.0
+https://spec.industrialontologies.org/ontology/construct/RecipeCreationProcess,biopharma,recipe creation process,True,2,1,92,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/StockSolutionRole,biopharma,stock solution role,True,2,1,66,0,0,0,0,0,0,0,1.0
+https://spec.industrialontologies.org/ontology/construct/Sublot,supplychain,sublot,True,1,1,64,0,4,0,0,4,2,0,1.0
+https://spec.industrialontologies.org/ontology/construct/Traceability,supplychain,traceability,True,1,1,49,0,4,0,0,4,4,0,1.0
+https://spec.industrialontologies.org/ontology/construct/Bioburden,biopharma,bioburden,True,1,1,50,0,5,0,0,5,5,0,1.25
+https://spec.industrialontologies.org/ontology/construct/Diameter,biopharma,diameter,True,1,1,49,0,5,0,0,5,5,0,1.25
+https://spec.industrialontologies.org/ontology/construct/Nucleoside,biopharma,nucleoside,True,2,1,61,0,1,0,0,1,1,0,1.25
+https://spec.industrialontologies.org/ontology/construct/Industry,supplychain,industry,True,1,1,63,0,6,0,0,6,6,0,1.5
+https://spec.industrialontologies.org/ontology/construct/SystemCapability,supplychain,system capability,True,2,1,69,0,3,0,0,3,3,0,1.75
+https://spec.industrialontologies.org/ontology/construct/CASRegistryNumber,biopharma,CAS registry number,True,1,1,53,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/CatalogNumber,biopharma,catalog number,True,1,1,55,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/CellBleedProcess,biopharma,cell bleed process,True,1,1,95,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/CellCultureRecoveryProcess,biopharma,cell culture recovery process,True,1,1,62,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/CertificateOfConformance,biopharma,certificate of conformance,True,1,1,59,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ChemicalSynthesisProcess,biopharma,chemical synthesis process,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ChemicallyDefinedCultureMedium,biopharma,chemically defined culture medium,True,1,1,51,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ComplexFucosylatedNGlycanMoiety,biopharma,complex fucosylated N-glycan moiety,True,1,1,58,1,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ComplexGalactosylatedNGlycanMoiety,biopharma,complex galactosylated N-glycan moiety,True,1,1,59,1,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ContaminantRole,biopharma,contaminant role,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ContinuousCultureProcessOperatingMode,biopharma,continuous culture process operating mode,True,3,1,102,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ControlModule,biopharma,control module,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/CryoprotectiveAgentRole,biopharma,cryoprotective agent role,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/Cryovial,biopharma,cryovial,True,1,1,50,0,8,0,0,8,8,0,2.0
+https://spec.industrialontologies.org/ontology/construct/DeadCellDensity,biopharma,dead cell density,True,1,1,62,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/DepthFiltrationProcess,biopharma,depth filtration process,True,1,1,52,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/DrugPotency,biopharma,drug potency,True,1,1,64,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ElectricalConductivity,biopharma,electrical conductivity,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/EnzymeActivatorRole,biopharma,enzyme activator role,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/EnzymeInhibitorRole,biopharma,enzyme inhibitor role,True,1,1,50,1,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ExpiredState,biopharma,expired state,True,1,1,52,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/FedBatchProcessOperatingMode,biopharma,fed batch process operating mode,True,1,1,88,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/GasTransferCapability,biopharma,gas transfer capability,True,3,1,95,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/GlycatedResidue,biopharma,glycated residue,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/GranuleForm,biopharma,granule form,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/HarvestingProcess,biopharma,harvesting process,True,1,1,64,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/InitialControlLimitValueExpression,biopharma,initial control limit value expression,True,1,1,52,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/IntactMolecularMass,biopharma,intact molecular mass,True,1,1,51,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/LiquidChromatographyProcess,biopharma,liquid chromatography process,True,3,1,75,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/LocationIdentificationScheme,supplychain,location identification scheme,True,1,1,68,1,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/LongTermControlLimitValueExpression,biopharma,long-term control limit value expression,True,1,1,51,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/LossOfRole,core,loss of role,True,1,1,133,0,1,0,1,0,1,1,2.0
+https://spec.industrialontologies.org/ontology/construct/MassFlowRate,biopharma,mass flow rate,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/MaterialTradeItem,supplychain,material trade item,True,1,1,69,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/MaterialTradeItemRole,supplychain,material trade item role,True,1,1,76,1,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/MaterialUseProcess,biopharma,material use process,True,1,1,96,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/MolarConcentration,biopharma,molar concentration,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/MolarMass,biopharma,molar mass,True,1,1,60,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/MolecularVisualIndicatorRole,biopharma,molecular visual indicator role,True,3,1,72,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/OGlycosylatedResidue,biopharma,O-glycosylated residue,True,1,1,58,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/PackingList,supplychain,Packing List,True,1,1,73,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalShape,biopharma,physical shape,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/PlannedProcessYield,biopharma,planned process yield,True,3,1,95,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/PolishingProcess,biopharma,polishing process,True,1,1,51,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/PopulationGrowthRate,biopharma,population growth rate,True,3,1,72,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ProductionCultureProductionPhase,biopharma,production culture production phase,True,1,1,65,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ProductionUnit,biopharma,production unit,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ProtectiveAgentRole,biopharma,protective agent role,True,3,1,78,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ProteinSizeVariantPopulation,biopharma,protein size variant population,True,3,1,130,0,0,0,0,0,0,0,2.0
+https://spec.industrialontologies.org/ontology/construct/RecipeDerivationProcess,biopharma,recipe derivation process,True,1,1,66,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ShearProtectiveAgentRole,biopharma,shear protective agent role,True,1,1,51,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/ShippingRoute,supplychain,shipping route,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/SizeExclusionChromatographyMedium,biopharma,size exclusion chromatography medium,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/SupportingMaintenanceActivity,maintenance,supporting maintenance activity,True,1,1,48,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/SurfaceTension,biopharma,surface tension,True,1,1,62,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/TappedDensity,biopharma,tapped density,True,1,1,63,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/TotalCellDensity,biopharma,total cell density,True,1,1,50,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/VolumetricFlowRate,biopharma,volumetric flow rate,True,1,1,49,0,1,0,1,0,1,0,2.0
+https://spec.industrialontologies.org/ontology/construct/Osmolality,biopharma,osmolality,True,1,1,63,0,9,0,0,9,8,0,2.25
+https://spec.industrialontologies.org/ontology/construct/Nucleotide,biopharma,nucleotide,True,1,1,50,0,10,0,0,10,7,0,2.5
+https://spec.industrialontologies.org/ontology/construct/Cargo,supplychain,cargo,True,1,1,57,0,11,0,0,11,10,0,2.75
+https://spec.industrialontologies.org/ontology/construct/Surfactant,biopharma,surfactant,True,1,1,58,0,11,0,0,11,8,0,2.75
+https://spec.industrialontologies.org/ontology/construct/AffinityChromatographyMedium,biopharma,affinity chromatography medium,True,2,1,66,0,1,0,1,0,1,0,3.0
+https://spec.industrialontologies.org/ontology/construct/CellPopulationGrowthRate,biopharma,cell population growth rate,True,2,1,62,0,1,0,1,0,1,0,3.0
+https://spec.industrialontologies.org/ontology/construct/ComplexSialylatedNGlycanMoiety,biopharma,complex sialylated N-glycan moiety,True,2,1,78,1,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/EnterpriseResourcePlanningCode,biopharma,enterprise resource planning code,True,1,1,51,0,1,1,0,0,1,0,3.0
+https://spec.industrialontologies.org/ontology/construct/Load,supplychain,load,True,1,1,56,0,12,0,0,12,9,0,3.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingProcessProductivity,biopharma,manufacturing process productivity,True,4,1,110,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingProcessRelatedImpurityRole,biopharma,manufacturing process related impurity role,True,4,1,104,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/MolecularActivityRegulatorRole,biopharma,molecular activity regulator role,True,4,1,83,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/MolecularIndicatorRole,biopharma,molecular indicator role,True,4,1,84,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/NutrientRole,biopharma,nutrient role,True,4,1,90,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/ProteinChargeVariantPopulation,biopharma,protein charge variant population,True,4,1,122,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/RecipeElementCreationProcess,biopharma,recipe element creation process,True,2,1,120,1,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/RelativeAbundance,biopharma,relative abundance,True,2,1,61,0,1,0,1,0,1,0,3.0
+https://spec.industrialontologies.org/ontology/construct/SolutionSaturationState,biopharma,solution saturation state,True,4,1,95,0,0,0,0,0,0,0,3.0
+https://spec.industrialontologies.org/ontology/construct/Monosaccharide,biopharma,monosaccharide,True,1,1,49,0,14,0,0,14,7,0,3.5
+https://spec.industrialontologies.org/ontology/construct/Centrifuge,biopharma,centrifuge,True,1,1,53,1,7,0,0,7,6,0,3.75
+https://spec.industrialontologies.org/ontology/construct/Endotoxin,biopharma,endotoxin,True,1,1,57,0,15,0,0,15,12,0,3.75
+https://spec.industrialontologies.org/ontology/construct/TFlask,biopharma,T-flask,True,1,1,55,1,7,0,0,7,6,0,3.75
+https://spec.industrialontologies.org/ontology/construct/AlertLimitValueExpression,biopharma,alert limit value expression,True,1,1,51,0,2,0,2,0,2,1,4.0
+https://spec.industrialontologies.org/ontology/construct/AnalyticalChromatographySystem,biopharma,analytical chromatography system,True,1,1,51,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/AttestingAgent,certification,attesting agent,True,1,1,55,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/CaptureStep,biopharma,capture step,True,1,1,51,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ControlStrategy,biopharma,control strategy,True,1,1,64,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/CriticalMaterialAttribute,biopharma,critical material attribute,True,1,1,63,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameter,biopharma,critical process parameter,True,1,1,66,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/DirectFlowFiltration,biopharma,direct flow filtration,True,1,1,58,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/DistributionCenter,supplychain,distribution center,True,1,1,49,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/EnzymeRegulatorRole,biopharma,enzyme regulator role,True,3,1,72,0,1,0,1,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/EquipmentModule,biopharma,equipment module,True,1,1,77,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/FluidTransferCapability,biopharma,fluid transfer capability,True,5,1,169,0,0,0,0,0,0,0,4.0
+https://spec.industrialontologies.org/ontology/construct/FreightForwarderRole,supplychain,freight forwarder role,True,1,1,98,1,1,0,1,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/GainOfRole,core,gain of role,True,1,1,133,0,2,0,2,0,2,1,4.0
+https://spec.industrialontologies.org/ontology/construct/IndustrialInventory,supplychain,industrial inventory,True,1,1,67,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/KeyPerformanceIndicator,biopharma,key performance indicator,True,1,1,67,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/KeyProcessParameter,biopharma,key process parameter,True,1,1,65,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/Length,biopharma,length,True,3,1,71,0,8,0,0,8,7,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingOperator,biopharma,manufacturing operator,True,1,1,63,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/MassConcentration,biopharma,mass concentration,True,1,1,49,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/MaterialDifferentiationInducer,biopharma,material differentiation inducer,True,1,1,58,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/MaterialMetabolicInducer,biopharma,material metabolic inducer,True,1,1,58,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/MaterialProductionInducer,biopharma,material production inducer,True,1,1,58,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/NucleotideSequence,biopharma,nucleotide sequence,True,1,1,60,1,1,0,1,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ParticleSizeDistribution,biopharma,particle size distribution,True,1,1,63,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/PowderForm,biopharma,powder form,True,1,1,49,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ShipToLocation,supplychain,ship to location,True,1,1,57,0,2,0,2,0,1,0,4.0
+https://spec.industrialontologies.org/ontology/construct/SterilizationProcess,biopharma,sterilization process,True,1,1,57,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/StorageUnit,biopharma,storage unit,True,1,1,58,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ThawingProcess,biopharma,thawing process,True,1,1,61,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/VesselHeadspace,biopharma,vessel headspace,True,1,1,48,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ViableCellPopulation,biopharma,viable cell population,True,1,1,79,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/ViralFiltration,biopharma,viral filtration,True,1,1,55,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/WorkCell,biopharma,work cell,True,1,1,54,0,2,0,2,0,2,0,4.0
+https://spec.industrialontologies.org/ontology/construct/Polypeptide,biopharma,polypeptide,True,1,1,53,1,9,0,0,9,6,0,4.25
+https://spec.industrialontologies.org/ontology/construct/Factory,supplychain,factory,True,1,1,60,0,18,0,0,18,15,0,4.5
+https://spec.industrialontologies.org/ontology/construct/Anion,biopharma,anion,True,1,1,54,1,11,0,0,11,7,0,4.75
+https://spec.industrialontologies.org/ontology/construct/Enterprise,biopharma,enterprise,True,1,1,75,1,11,0,0,11,7,0,4.75
+https://spec.industrialontologies.org/ontology/construct/Distributor,supplychain,distributor,True,1,1,124,1,12,0,0,12,5,0,5.0
+https://spec.industrialontologies.org/ontology/construct/Hormone,biopharma,hormone,True,1,1,58,0,9,1,0,8,6,0,5.0
+https://spec.industrialontologies.org/ontology/construct/Incubator,biopharma,incubator,True,1,1,52,1,12,0,0,12,12,0,5.0
+https://spec.industrialontologies.org/ontology/construct/InventoryManagementProcess,supplychain,inventory management process,True,1,1,49,0,2,1,1,0,1,0,5.0
+https://spec.industrialontologies.org/ontology/construct/OpticalQuality,biopharma,optical quality,True,2,1,64,0,16,0,0,16,9,0,5.0
+https://spec.industrialontologies.org/ontology/construct/Retailer,supplychain,retailer,True,1,1,115,1,12,0,0,12,5,0,5.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainAgentRole,supplychain,supply chain agent role,True,1,1,85,1,1,1,0,0,1,0,5.0
+https://spec.industrialontologies.org/ontology/construct/Algorithm,core,algorithm,True,1,1,120,1,13,0,0,13,5,0,5.25
+https://spec.industrialontologies.org/ontology/construct/Cation,biopharma,cation,True,1,1,54,2,6,0,0,6,3,0,5.5
+https://spec.industrialontologies.org/ontology/construct/Count,biopharma,count,True,5,1,127,0,6,0,0,6,6,0,5.5
+https://spec.industrialontologies.org/ontology/construct/N4GlycosylLAsparagine,biopharma,N4-glycosyl-L-asparagine,True,1,1,55,1,3,1,0,2,1,0,5.5
+https://spec.industrialontologies.org/ontology/construct/AminoAcidSequence,biopharma,amino acid sequence,True,1,1,62,0,3,0,3,0,3,0,6.0
+https://spec.industrialontologies.org/ontology/construct/ControlLimitValueExpression,biopharma,control limit value expression,True,3,1,79,0,2,0,2,0,2,1,6.0
+https://spec.industrialontologies.org/ontology/construct/DissolvedOxygenSaturationRatio,biopharma,dissolved oxygen saturation ratio,True,1,1,76,0,3,0,3,0,3,0,6.0
+https://spec.industrialontologies.org/ontology/construct/FreightContainer,supplychain,freight container,True,1,1,49,0,3,0,3,0,3,0,6.0
+https://spec.industrialontologies.org/ontology/construct/MassDensity,biopharma,mass density,True,3,1,100,0,2,0,2,0,2,0,6.0
+https://spec.industrialontologies.org/ontology/construct/MaterialTransferCapability,biopharma,material transfer capability,True,7,1,240,0,0,0,0,0,0,0,6.0
+https://spec.industrialontologies.org/ontology/construct/MoistureContent,biopharma,moisture content,True,1,1,54,0,3,0,3,0,3,0,6.0
+https://spec.industrialontologies.org/ontology/construct/PurchaseOrder,supplychain,purchase order,True,1,1,70,0,3,0,3,0,3,0,6.0
+https://spec.industrialontologies.org/ontology/construct/SerumFreeCultureMedium,biopharma,serum free culture medium,True,3,1,96,1,1,0,1,0,1,0,6.0
+https://spec.industrialontologies.org/ontology/construct/ShipFromLocation,supplychain,ship from location,True,1,1,58,0,3,0,3,0,2,0,6.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainSystem,supplychain,supply chain system,True,3,1,120,0,2,0,2,0,2,0,6.0
+https://spec.industrialontologies.org/ontology/construct/ThawingSystem,biopharma,thawing system,True,1,1,66,0,3,0,3,0,2,0,6.0
+https://spec.industrialontologies.org/ontology/construct/TranspoortEquipmentRole,supplychain,transport equipment role,True,1,1,58,1,2,0,2,0,1,0,6.0
+https://spec.industrialontologies.org/ontology/construct/ViableCellCount,biopharma,viable cell count,True,1,1,62,0,3,0,3,0,3,0,6.0
+https://spec.industrialontologies.org/ontology/construct/VolumeFraction,biopharma,volume fraction,True,2,1,73,0,6,0,2,4,5,0,6.0
+https://spec.industrialontologies.org/ontology/construct/Stability,biopharma,stability,True,3,1,74,0,19,0,0,19,15,0,6.75
+https://spec.industrialontologies.org/ontology/construct/AcidifyingAgentRole,biopharma,acidifying agent role,True,1,1,72,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/AdherentCellCultureHoldingFunction,biopharma,adherent cell culture holding function,True,1,1,60,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/AlkalizingAgentRole,biopharma,alkalizing agent role,True,1,1,74,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/AmorphousStructure,biopharma,amorphous structure,True,1,1,111,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/BiantennaryComplexNGlycanMoiety,biopharma,biantennary complex N-glycan moiety,True,8,1,193,0,0,0,0,0,0,0,7.0
+https://spec.industrialontologies.org/ontology/construct/BufferingFunction,biopharma,buffering function,True,1,1,66,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CellBanking,biopharma,cell banking,True,1,1,67,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CellCount,biopharma,cell count,True,4,1,113,0,2,0,2,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CellCultureInoculationProcess,biopharma,cell culture inoculation process,True,1,1,90,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CloneSelectionProcess,biopharma,clone selection process,True,1,1,71,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/Color,biopharma,color,True,1,1,49,0,17,1,0,16,10,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CommercialServiceSpecification,core,commercial service specification,True,1,1,63,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CompositionalHomogeneity,biopharma,compositional homogeneity,True,1,1,96,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ComputingProcess,core,computing process,True,1,1,127,0,3,1,2,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ConsigneeRole,supplychain,consignee role,True,1,1,92,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CultivationEnvironmentFunction,biopharma,cultivation environment function,True,1,1,71,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/CultureFeedAdditionProcess,biopharma,culture feed addition process,True,1,1,92,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/DirectiveInformationContentEntity,core,directive information content entity,True,1,1,78,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/DistributorRole,supplychain,distributor role,True,1,1,156,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/FlowRateControllingFunction,biopharma,flow rate controlling function,True,1,1,82,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/FreightForwardingBusinessFunction,supplychain,freight forwarding business function,True,1,1,72,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/IndustrialInventoryRole,supplychain,industrial inventory role,True,1,1,88,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/LoadRole,supplychain,load role,True,1,1,71,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/LogisticUnitRole,supplychain,logistic unit role,True,1,1,63,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/LotRole,supplychain,lot role,True,1,1,82,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/MaterialContainmentFunction,core,material containment function,True,1,1,66,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/MaturityLevel,core,maturity level,True,1,1,44,2,1,1,0,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/OGlycanMoiety,biopharma,O-glycan moiety,True,1,1,59,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/OrganizationIdentifier,core,organization identifier,True,1,1,72,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/PerfusionMediumExchangeProcess,biopharma,perfusion medium exchange process,True,1,1,70,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/PerpendicularFlowOrientation,biopharma,perpendicular flow orientation,True,1,1,60,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/RetailerRole,supplychain,retailer role,True,1,1,222,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ShipFromLocationRole,supplychain,ship from location role,True,1,1,71,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ShipToLocationRole,supplychain,ship to location role,True,1,1,71,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ShipmentRole,supplychain,shipment role,True,1,1,75,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/SolutionSaturationRatio,biopharma,solution saturation ratio,True,2,1,91,0,3,0,3,0,3,0,7.0
+https://spec.industrialontologies.org/ontology/construct/SpentCultureMediumState,biopharma,spent culture medium state,True,1,1,99,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/SterileMaterialState,biopharma,sterile material state,True,1,1,54,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/StorageCapability,supplychain,storage capability,True,1,1,66,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainNodeRole,supplychain,supply chain node role,True,1,1,74,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/SuspensionCellCultureHoldingFunction,biopharma,suspension cell culture holding function,True,1,1,80,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ThawingFunction,biopharma,thawing function,True,1,1,72,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/TransportationBusinessFunction,supplychain,transportation business function,True,1,1,71,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/ViralRemovalProcess,biopharma,viral removal process,True,2,1,67,1,2,0,2,0,2,0,7.0
+https://spec.industrialontologies.org/ontology/construct/VirusInoculationProcess,biopharma,virus inoculation process,True,1,1,119,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/WarehousingPlanSpecification,supplychain,warehousing plan specification,True,1,1,79,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/WarehousingProcess,supplychain,warehousing process,True,1,1,75,0,3,1,2,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/WholesalerRole,supplychain,wholesaler role,True,1,1,210,1,2,1,1,0,1,0,7.0
+https://spec.industrialontologies.org/ontology/construct/Consignee,supplychain,consignee,True,1,1,176,2,13,0,0,13,6,0,7.25
+https://spec.industrialontologies.org/ontology/construct/Carbohydrate,biopharma,carbohydrate,True,3,1,73,0,23,0,0,23,14,0,7.75
+https://spec.industrialontologies.org/ontology/construct/AdherentCellCultureHoldingCapability,biopharma,adherent cell culture holding capability,True,2,1,70,1,2,1,1,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/AgitationRate,biopharma,agitation rate,True,1,1,50,0,4,0,4,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/BasalCultureMedium,biopharma,basal culture medium,True,1,1,58,0,4,0,4,0,2,0,8.0
+https://spec.industrialontologies.org/ontology/construct/BatchProcessOperatingMode,biopharma,batch process operating mode,True,1,1,50,0,4,0,4,0,2,0,8.0
+https://spec.industrialontologies.org/ontology/construct/BiologicalSequenceVariant,biopharma,biological sequence variant,True,1,1,66,0,4,0,4,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/CultureMediumExchangeProcess,biopharma,culture medium exchange process,True,2,1,164,1,2,1,1,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/FlowRateControllingCapability,biopharma,flow rate controlling capability,True,2,1,93,1,2,1,1,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/GlobalLocationNumber,supplychain,global location number,True,1,1,74,0,4,0,4,0,4,0,8.0
+https://spec.industrialontologies.org/ontology/construct/Glycoprotein,biopharma,glycoprotein,True,1,1,76,1,24,0,0,24,19,1,8.0
+https://spec.industrialontologies.org/ontology/construct/LotIdentifier,supplychain,lot identifier,True,1,1,91,2,2,0,2,0,2,0,8.0
+https://spec.industrialontologies.org/ontology/construct/PlannedProcessOperatingMode,biopharma,planned process operating mode,True,7,1,253,0,1,0,1,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/ProductTiter,biopharma,product titer,True,1,1,59,0,4,0,4,0,4,0,8.0
+https://spec.industrialontologies.org/ontology/construct/ProteinHydrolysate,biopharma,protein hydrolysate,True,1,1,57,0,4,0,4,0,3,0,8.0
+https://spec.industrialontologies.org/ontology/construct/RequiredFunction,maintenance,required function,True,1,1,65,0,4,0,4,0,3,0,8.0
+https://spec.industrialontologies.org/ontology/construct/Salt,biopharma,salt,True,1,1,58,1,24,0,0,24,22,0,8.0
+https://spec.industrialontologies.org/ontology/construct/SuspensionCellCultureHoldingCapability,biopharma,suspension cell culture holding capability,True,2,1,90,1,2,1,1,0,1,0,8.0
+https://spec.industrialontologies.org/ontology/construct/Wholesaler,supplychain,wholesaler,True,1,1,175,2,16,0,0,16,6,0,8.0
+https://spec.industrialontologies.org/ontology/construct/WorkingCellBank,biopharma,working cell bank,True,1,1,50,0,4,0,4,0,3,0,8.0
+https://spec.industrialontologies.org/ontology/construct/Lipid,biopharma,lipid,True,2,1,61,0,18,1,0,17,13,0,8.25
+https://spec.industrialontologies.org/ontology/construct/Virus,biopharma,virus,True,1,1,49,0,33,0,0,33,20,0,8.25
+https://spec.industrialontologies.org/ontology/construct/NGlycosylatedResidue,biopharma,N-glycosylated residue,True,2,1,75,1,4,1,1,2,2,0,8.5
+https://spec.industrialontologies.org/ontology/construct/PieceofTransportEquipment,supplychain,piece of transport equipment,True,1,1,63,1,6,0,3,3,4,0,8.75
+https://spec.industrialontologies.org/ontology/construct/Vitamin,biopharma,vitamin,True,1,1,58,0,13,2,0,11,9,0,8.75
+https://spec.industrialontologies.org/ontology/construct/AliquotingProcess,biopharma,aliquoting process,True,1,1,100,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/AntifoamingAgentRole,biopharma,antifoaming agent role,True,1,1,64,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/AppraisalProcess,supplychain,appraisal process,True,1,1,59,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/AttestingAgentRole,certification,attesting agent role,True,1,1,87,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/BasalCultureMediumRole,biopharma,basal culture medium role,True,1,1,91,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/BiologicalSequenceVariantClassifier,biopharma,biological sequence variant classifier,True,1,1,88,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CargoRole,supplychain,cargo role,True,1,1,80,1,3,1,2,0,2,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CertifyingBodyRole,certification,certifying body role,True,1,1,78,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CompleteCultureMediumRole,biopharma,complete culture medium role,True,1,1,77,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameterSpecification,biopharma,critical process parameter specification,True,1,1,73,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CrystallineStructure,biopharma,crystalline structure,True,1,1,111,1,3,1,2,0,2,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CultivationEnvironmentCapability,biopharma,cultivation environment capability,True,3,1,99,1,2,1,1,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CultureMediumSupplementRole,biopharma,culture medium supplement role,True,1,1,110,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/CulturePreservationFunction,biopharma,culture preservation function,True,1,1,59,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/DilutionProcess,biopharma,dilution process,True,1,1,91,1,3,1,2,0,2,0,9.0
+https://spec.industrialontologies.org/ontology/construct/DispositionToExhibitUndesirableBehavior,maintenance,disposition to exhibit undesirable behavior,True,1,1,63,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/EndotoxinRole,biopharma,endotoxin role,True,1,1,64,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/GeneticTransformationProcess,biopharma,genetic transformation process,True,3,1,92,1,2,1,1,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/GrowthFactorRole,biopharma,growth factor role,True,1,1,76,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/HormoneRole,biopharma,hormone role,True,1,1,64,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/InputCriticalMaterialAttributeSpecification,biopharma,input critical material attribute specification,True,1,1,66,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/KeyPerformanceIndicatorSpecification,biopharma,key performance indicator specification,True,1,1,70,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MaintainableMaterialItemRole,core,maintainable material item role,True,1,1,65,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturerRole,core,manufacturer role,True,1,1,72,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingOperatorRole,biopharma,manufacturing operator role,True,1,1,107,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MaterialDifferentiationInducerRole,biopharma,material differentiation inducer role,True,1,1,61,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MaterialMetabolicInducerRole,biopharma,material metabolic inducer role,True,1,1,61,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MaterialProductionInducerRole,biopharma,material production inducer role,True,1,1,61,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MeasuredValueExpression,core,measured value expression,True,1,1,119,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MobilePhaseRole,biopharma,mobile phase role,True,1,1,65,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/MonitoringPlan,biopharma,monitoring plan,True,1,1,73,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/NGlycolylneuraminicAcidResidue,biopharma,N-glycolylneuraminic acid residue,True,1,1,59,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/NanofiltrationProcess,biopharma,nanofiltration process,True,1,1,53,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/PackagingPlanSpecification,supplychain,packaging plan specification,True,1,1,73,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProcessIntermediateMaterialRole,biopharma,process intermediate material role,True,1,1,131,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProductionCapability,supplychain,production capability,True,3,1,94,1,2,1,1,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProductionConsumableRole,biopharma,production consumable role,True,1,1,129,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProteinAcidicChargeVariantClassifier,biopharma,protein acidic charge variant classifier,True,1,1,60,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProteinBasicChargeVariantClassifier,biopharma,protein basic charge variant classifier,True,1,1,60,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProteinBindingCapability,biopharma,protein binding capability,True,1,1,57,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProteinHighMolecularWeightVariantClassifier,biopharma,protein high molecular weight variant classifier,True,1,1,80,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ProteinMainChargeVariantClassifier,biopharma,protein main charge variant classifier,True,1,1,60,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/QualificationSpecification,maintenance,qualification specification,True,1,1,72,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/SoluteRole,biopharma,solute role,True,1,1,60,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/SublotRole,supplychain,sublot role,True,1,1,78,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainObjectiveSpecification,supplychain,supply chain objective specification,True,1,1,84,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/SurfactantRole,biopharma,surfactant role,True,1,1,64,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/TangentialFlowOrientation,biopharma,tangential flow orientation,True,1,1,60,2,2,1,1,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ValidatorRole,biopharma,validator role,True,1,1,78,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/VitaminRole,biopharma,vitamin role,True,1,1,64,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/WaterForInjectionClassifier,biopharma,water for injection classifier,True,1,1,60,1,3,1,2,0,1,0,9.0
+https://spec.industrialontologies.org/ontology/construct/ActionLimitValueExpression,biopharma,action limit value expression,True,1,1,51,0,5,0,5,0,4,1,10.0
+https://spec.industrialontologies.org/ontology/construct/AmountOfSubstance,biopharma,amount of substance,True,1,1,68,0,5,0,5,0,5,0,10.0
+https://spec.industrialontologies.org/ontology/construct/Area,biopharma,area,True,1,1,49,0,40,0,0,40,27,2,10.0
+https://spec.industrialontologies.org/ontology/construct/CompendialGradeClassifier,biopharma,compendial grade classifier,True,2,1,72,1,3,1,2,0,1,0,10.0
+https://spec.industrialontologies.org/ontology/construct/Dead,biopharma,dead,True,1,1,108,3,16,0,0,16,5,0,10.0
+https://spec.industrialontologies.org/ontology/construct/Homogeneity,biopharma,homogeneity,True,3,1,126,1,6,1,1,4,3,0,10.0
+https://spec.industrialontologies.org/ontology/construct/IsoelectricPoint,biopharma,isoelectric point,True,1,1,54,0,5,0,5,0,3,0,10.0
+https://spec.industrialontologies.org/ontology/construct/MassFraction,biopharma,mass fraction,True,1,1,62,0,5,0,5,0,5,0,10.0
+https://spec.industrialontologies.org/ontology/construct/MaterialResource,core,material resource,True,1,1,58,0,5,0,5,0,2,0,10.0
+https://spec.industrialontologies.org/ontology/construct/MaterialSamplingPlan,biopharma,material sampling plan,True,1,1,61,1,3,2,1,0,2,0,10.0
+https://spec.industrialontologies.org/ontology/construct/MolecularMass,biopharma,molecular mass,True,3,1,105,0,4,0,4,0,3,0,10.0
+https://spec.industrialontologies.org/ontology/construct/PartialPressure,biopharma,partial pressure,True,1,1,85,0,5,0,5,0,5,0,10.0
+https://spec.industrialontologies.org/ontology/construct/ProvenAcceptableRangeValueExpression,biopharma,proven acceptable range value expression,True,1,1,59,0,5,0,5,0,4,1,10.0
+https://spec.industrialontologies.org/ontology/construct/Solute,biopharma,solute,True,1,1,61,1,32,0,0,32,21,0,10.0
+https://spec.industrialontologies.org/ontology/construct/TangentialFlowFiltration,biopharma,tangential flow filtration,True,1,1,59,0,5,0,5,0,5,0,10.0
+https://spec.industrialontologies.org/ontology/construct/SetpointValueExpression,biopharma,setpoint value expression,True,1,1,62,1,16,1,1,14,11,1,10.5
+https://spec.industrialontologies.org/ontology/construct/Vial,biopharma,vial,True,2,1,62,0,39,0,0,39,35,0,10.75
+https://spec.industrialontologies.org/ontology/construct/AntifoamingAgent,biopharma,antifoaming agent,True,1,1,71,1,4,1,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/ArrivalProcess,supplychain,arrival process,True,1,1,152,1,4,1,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/BillOfLading,supplychain,bill of lading,True,1,1,111,0,5,1,4,0,5,0,11.0
+https://spec.industrialontologies.org/ontology/construct/BioproductionSupportingFunction,biopharma,bioproduction supporting function,True,1,1,59,1,4,1,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/CellProliferationSupportingFunction,biopharma,cell proliferation supporting function,True,1,1,60,1,4,1,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/ConsigningProcess,supplychain,consigning process,True,1,1,106,2,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/ContinuousProcessOperatingMode,biopharma,continuous process operating mode,True,4,1,177,0,4,0,4,0,4,0,11.0
+https://spec.industrialontologies.org/ontology/construct/KeyProcessParameterSpecification,biopharma,key process parameter specification,True,1,1,68,2,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingService,supplychain,manufacturing service,True,1,1,74,1,4,1,3,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/MaterialGradeClassifier,biopharma,material grade classifier,True,3,1,97,1,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/MaterialTransferProcess,biopharma,material transfer process,True,1,1,127,1,4,1,3,0,3,0,11.0
+https://spec.industrialontologies.org/ontology/construct/MembraneFiltrationProcess,biopharma,membrane filtration process,True,3,1,78,1,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/NutrientFeedRole,biopharma,nutrient feed role,True,1,1,65,1,4,1,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/PackagingService,supplychain,packaging service,True,1,1,80,1,4,1,3,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalStructure,biopharma,physical structure,True,6,1,191,0,3,0,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/ProductionBioreactorRole,biopharma,production bioreactor role,True,1,1,62,1,4,1,3,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/ProteinLowMolecularWeightVariantClassifier,biopharma,protein low molecular weight variant classifier,True,1,1,80,2,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/RawMaterialRole,core,raw material role,True,1,1,111,1,4,1,3,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/SaturationRatio,biopharma,saturation ratio,True,4,1,129,0,4,0,4,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/SeedBioreactorRole,biopharma,seed bioreactor role,True,1,1,62,1,4,1,3,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/Serum,biopharma,serum,True,1,1,72,2,28,0,0,28,12,0,11.0
+https://spec.industrialontologies.org/ontology/construct/Shipper,supplychain,consignor,True,1,1,121,2,28,0,0,28,12,0,11.0
+https://spec.industrialontologies.org/ontology/construct/SolutionPreparationProcess,biopharma,solution preparation process,True,3,1,133,1,3,1,2,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/SolventRole,biopharma,solvent role,True,1,1,61,2,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/StationaryPhaseRole,biopharma,stationary phase role,True,1,1,65,2,3,1,2,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/TransportationServiceProviderRole,supplychain,transportation service provider role,True,1,1,120,2,3,1,2,0,2,0,11.0
+https://spec.industrialontologies.org/ontology/construct/VirusSeed,biopharma,virus seed,True,1,1,82,1,4,1,3,0,1,0,11.0
+https://spec.industrialontologies.org/ontology/construct/GroupOfSuppliers,supplychain,group of suppliers,True,1,1,132,2,4,1,2,1,2,0,11.25
+https://spec.industrialontologies.org/ontology/construct/Assembly,core,assembly,True,1,1,91,1,38,0,0,38,29,0,11.5
+https://spec.industrialontologies.org/ontology/construct/Buyer,core,buyer,True,1,1,141,2,30,0,0,30,15,0,11.5
+https://spec.industrialontologies.org/ontology/construct/MannoseResidue,biopharma,mannose residue,True,1,1,48,0,6,0,6,0,4,0,12.0
+https://spec.industrialontologies.org/ontology/construct/Manufacturer,core,manufacturer,True,1,1,123,1,40,0,0,40,28,0,12.0
+https://spec.industrialontologies.org/ontology/construct/MasterCellBank,biopharma,master cell bank,True,1,1,50,0,6,0,6,0,4,0,12.0
+https://spec.industrialontologies.org/ontology/construct/MixingProcess,biopharma,mixing process,True,1,1,69,0,6,0,6,0,6,0,12.0
+https://spec.industrialontologies.org/ontology/construct/AssemblyProcess,core,assembly process,True,1,1,86,0,6,1,5,0,4,0,13.0
+https://spec.industrialontologies.org/ontology/construct/ChromatographyMedium,biopharma,chromatography medium,True,8,1,142,1,2,0,2,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/CultureMediumSupplement,biopharma,culture medium supplement,True,1,1,86,1,5,1,4,0,3,0,13.0
+https://spec.industrialontologies.org/ontology/construct/FreightForwarder,supplychain,freight forwarder,True,1,1,75,1,5,1,4,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/LogisticsProcess,supplychain,logistics process,True,1,1,89,1,5,1,4,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/OperatingState,maintenance,operating state,True,1,1,78,2,4,1,3,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/RangeValueExpression,biopharma,range value expression,True,4,1,107,0,5,0,5,0,4,2,13.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProcessAction,biopharma,recipe process action,True,1,1,83,1,5,1,4,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/StorageService,supplychain,storage service,True,1,1,81,1,5,1,4,0,1,0,13.0
+https://spec.industrialontologies.org/ontology/construct/StorageZone,biopharma,storage zone,True,1,1,60,1,5,1,4,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainAgent,supplychain,supply chain agent,True,1,1,86,1,5,1,4,0,2,0,13.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainNode,supplychain,supply chain node,True,1,1,84,1,5,1,4,0,3,0,13.0
+https://spec.industrialontologies.org/ontology/construct/CellRetentionProcess,biopharma,cell retention process,True,1,1,92,2,4,2,2,0,2,0,14.0
+https://spec.industrialontologies.org/ontology/construct/CompleteCultureMedium,biopharma,complete culture medium,True,1,1,58,0,7,0,7,0,4,0,14.0
+https://spec.industrialontologies.org/ontology/construct/DegradedState,maintenance,degraded state,True,1,1,75,2,4,2,2,0,2,0,14.0
+https://spec.industrialontologies.org/ontology/construct/EncodedAlgorithm,core,encoded algorithm,True,1,1,130,1,5,2,3,0,2,0,14.0
+https://spec.industrialontologies.org/ontology/construct/EquilibriumSaturationConcentration,biopharma,equilibrium saturation concentration,True,1,1,50,0,7,0,7,0,4,0,14.0
+https://spec.industrialontologies.org/ontology/construct/FailedState,maintenance,failed state,True,1,1,88,2,4,2,2,0,2,0,14.0
+https://spec.industrialontologies.org/ontology/construct/FunctioningProcess,maintenance,functioning process,True,1,1,72,1,5,2,3,0,3,0,14.0
+https://spec.industrialontologies.org/ontology/construct/NetElectricCharge,biopharma,net electric charge,True,1,1,50,0,7,0,7,0,5,0,14.0
+https://spec.industrialontologies.org/ontology/construct/NormalOperatingRangeValueExpression,biopharma,normal operating range value expression,True,1,1,63,0,7,0,7,0,6,1,14.0
+https://spec.industrialontologies.org/ontology/construct/PHAdjustingAgentRole,biopharma,pH adjusting agent role,True,3,1,100,1,4,2,2,0,1,0,14.0
+https://spec.industrialontologies.org/ontology/construct/SpinnerFlask,biopharma,spinner flask,True,1,1,74,0,7,0,7,0,6,0,14.0
+https://spec.industrialontologies.org/ontology/construct/TravelProcess,supplychain,travel process,True,1,1,109,2,4,2,2,0,2,0,14.0
+https://spec.industrialontologies.org/ontology/construct/Ion,biopharma,ion,True,3,1,81,1,43,0,0,43,29,0,14.75
+https://spec.industrialontologies.org/ontology/construct/MolecularToxin,biopharma,molecular toxin,True,2,1,76,0,20,0,5,15,13,0,14.75
+https://spec.industrialontologies.org/ontology/construct/BiologicalActivity,biopharma,biological activity,True,1,1,64,1,6,1,5,0,3,0,15.0
+https://spec.industrialontologies.org/ontology/construct/BufferingCapability,biopharma,buffering capability,True,2,1,140,2,4,2,2,0,2,0,15.0
+https://spec.industrialontologies.org/ontology/construct/ControlCapability,biopharma,control capability,True,9,1,180,1,2,1,1,0,1,0,15.0
+https://spec.industrialontologies.org/ontology/construct/DepthFilter,biopharma,depth filter,True,1,1,56,1,6,1,5,0,4,0,15.0
+https://spec.industrialontologies.org/ontology/construct/GroupOfPersons,core,group of persons,True,1,1,62,0,7,1,6,0,5,1,15.0
+https://spec.industrialontologies.org/ontology/construct/InputMaterialAttribute,biopharma,input material attribute,True,2,1,88,0,7,0,7,0,2,0,15.0
+https://spec.industrialontologies.org/ontology/construct/Lipopolysaccharide,biopharma,lipopolysaccharide,True,1,1,63,2,11,3,0,8,4,0,15.0
+https://spec.industrialontologies.org/ontology/construct/MaintenanceActivity,maintenance,maintenance activity,True,1,1,72,1,6,1,5,0,3,0,15.0
+https://spec.industrialontologies.org/ontology/construct/PurificationProcess,biopharma,purification process,True,4,1,102,0,6,0,6,0,6,0,15.0
+https://spec.industrialontologies.org/ontology/construct/SolutionSaturationConcentration,biopharma,solution saturation concentration,True,2,1,66,0,7,0,7,0,4,0,15.0
+https://spec.industrialontologies.org/ontology/construct/ThawingCapability,biopharma,thawing capability,True,2,1,110,2,4,2,2,0,2,0,15.0
+https://spec.industrialontologies.org/ontology/construct/UndesireableDisposition,maintenance,undesirable disposition,True,3,1,102,2,4,1,3,0,2,0,15.0
+https://spec.industrialontologies.org/ontology/construct/Carrier,supplychain,carrier,True,1,1,115,2,34,1,0,33,22,0,15.25
+https://spec.industrialontologies.org/ontology/construct/ChromatographySystem,biopharma,chromatography system,True,3,1,106,0,7,0,7,0,6,0,16.0
+https://spec.industrialontologies.org/ontology/construct/DispositionToFail,maintenance,disposition to fail,True,1,1,69,2,5,2,3,0,2,0,16.0
+https://spec.industrialontologies.org/ontology/construct/FluidFlowOrientation,biopharma,fluid flow orientation,True,3,1,91,2,4,2,2,0,2,0,16.0
+https://spec.industrialontologies.org/ontology/construct/GrowthFactor,biopharma,growth factor,True,1,1,64,0,8,0,8,0,6,0,16.0
+https://spec.industrialontologies.org/ontology/construct/MaterialWithdrawalSourceRole,biopharma,material withdrawal source role,True,1,1,91,2,5,2,3,0,2,0,16.0
+https://spec.industrialontologies.org/ontology/construct/WorkingVolume,biopharma,working volume,True,1,1,62,0,8,0,8,0,4,0,16.0
+https://spec.industrialontologies.org/ontology/construct/Solvent,biopharma,solvent,True,1,1,87,3,42,0,0,42,29,0,16.5
+https://spec.industrialontologies.org/ontology/construct/AcceptanceCriteria,biopharma,acceptance criteria,True,1,1,60,1,7,1,6,0,6,0,17.0
+https://spec.industrialontologies.org/ontology/construct/Certificate,certification,certificate,True,3,2,218,5,12,0,0,12,6,0,17.0
+https://spec.industrialontologies.org/ontology/construct/MasterRecipe,biopharma,master recipe,True,1,1,74,1,7,1,6,0,4,0,17.0
+https://spec.industrialontologies.org/ontology/construct/SiteRecipe,biopharma,site recipe,True,1,1,95,1,7,1,6,0,5,0,17.0
+https://spec.industrialontologies.org/ontology/construct/SpecializedCultureMedium,biopharma,specialized culture medium,True,4,1,118,0,7,0,7,0,4,0,17.0
+https://spec.industrialontologies.org/ontology/construct/CriticalQualityAttribute,biopharma,critical quality attribute,True,1,1,64,0,9,0,9,0,4,0,18.0
+https://spec.industrialontologies.org/ontology/construct/CriticalQualityAttributeSpecification,biopharma,critical quality attribute specification,True,1,1,70,2,6,2,4,0,2,0,18.0
+https://spec.industrialontologies.org/ontology/construct/InfectedHostCell,biopharma,infected host cell,True,1,1,107,2,6,2,4,0,2,0,18.0
+https://spec.industrialontologies.org/ontology/construct/MeasurementInformationContentEntity,core,measurement information content entity,True,1,1,168,2,6,2,4,0,3,0,18.0
+https://spec.industrialontologies.org/ontology/construct/MixingFunction,biopharma,mixing function,True,1,1,90,2,6,2,4,0,2,0,18.0
+https://spec.industrialontologies.org/ontology/construct/PortionOfWater,biopharma,portion of water,True,2,1,72,0,8,1,7,0,5,0,18.0
+https://spec.industrialontologies.org/ontology/construct/RecipePhase,biopharma,recipe phase,True,1,1,162,1,7,2,5,0,3,0,18.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProcessOperation,biopharma,recipe process operation,True,1,1,100,2,6,2,4,0,3,0,18.0
+https://spec.industrialontologies.org/ontology/construct/SeedBioreactor,biopharma,seed bioreactor,True,1,1,57,0,9,0,9,0,7,0,18.0
+https://spec.industrialontologies.org/ontology/construct/ChemicalSubstanceMaterial,biopharma,chemical substance material,True,3,1,89,0,8,1,7,0,4,0,19.0
+https://spec.industrialontologies.org/ontology/construct/ClonedCellLine,biopharma,cloned cell line,True,1,1,58,2,6,3,3,0,3,0,19.0
+https://spec.industrialontologies.org/ontology/construct/InputMaterialAttributeSpecification,biopharma,input material attribute specification,True,2,1,162,2,6,2,4,0,2,0,19.0
+https://spec.industrialontologies.org/ontology/construct/MaterialResourceRole,core,material resource role,True,2,2,130,2,5,2,3,0,2,0,19.0
+https://spec.industrialontologies.org/ontology/construct/MembraneFilter,biopharma,membrane filter,True,1,1,56,2,7,1,6,0,6,0,19.0
+https://spec.industrialontologies.org/ontology/construct/MolecularToxinRole,biopharma,molecular toxin role,True,2,1,86,2,6,2,4,0,2,0,19.0
+https://spec.industrialontologies.org/ontology/construct/ProductionLine,biopharma,production line,True,1,1,53,1,8,1,7,0,4,0,19.0
+https://spec.industrialontologies.org/ontology/construct/WaterMolecule,biopharma,water molecule,True,1,1,54,1,8,1,7,0,5,0,19.0
+https://spec.industrialontologies.org/ontology/construct/Fraction,biopharma,fraction,True,6,1,147,0,23,0,5,18,12,0,19.5
+https://spec.industrialontologies.org/ontology/construct/Change,supplychain,change,True,1,1,51,0,79,0,0,79,59,0,19.75
+https://spec.industrialontologies.org/ontology/construct/Customer,core,customer,True,1,1,117,4,47,0,0,47,33,0,19.75
+https://spec.industrialontologies.org/ontology/construct/CellBank,biopharma,cell bank,True,3,1,74,0,9,0,9,0,6,0,20.0
+https://spec.industrialontologies.org/ontology/construct/CellCultureExpansionProcess,biopharma,cell culture expansion process,True,2,1,134,1,8,1,7,0,5,0,20.0
+https://spec.industrialontologies.org/ontology/construct/DissolutionRole,biopharma,dissolution role,True,3,1,106,2,6,2,4,0,2,0,20.0
+https://spec.industrialontologies.org/ontology/construct/FreightForwardingService,supplychain,freight forwarding service,True,1,1,102,2,7,2,5,0,4,0,20.0
+https://spec.industrialontologies.org/ontology/construct/InoculationProcess,biopharma,inoculation process,True,3,1,201,2,6,2,4,0,2,0,20.0
+https://spec.industrialontologies.org/ontology/construct/MaintenanceState,maintenance,maintenance state,True,4,1,121,3,5,1,4,0,3,0,20.0
+https://spec.industrialontologies.org/ontology/construct/MaintenanceStrategy,maintenance,maintenance strategy,True,1,1,72,1,8,2,6,0,2,0,20.0
+https://spec.industrialontologies.org/ontology/construct/MeasurementCapability,core,measurement capability,True,1,1,110,2,7,2,5,0,4,0,20.0
+https://spec.industrialontologies.org/ontology/construct/MolecularMessengerRole,biopharma,molecular messenger role,True,3,1,113,2,6,2,4,0,2,0,20.0
+https://spec.industrialontologies.org/ontology/construct/StorageFacility,supplychain,storage facility,True,2,1,83,1,8,1,7,0,6,0,20.0
+https://spec.industrialontologies.org/ontology/construct/ActionSpecification,core,action specification,True,1,1,99,3,7,1,6,0,5,0,21.0
+https://spec.industrialontologies.org/ontology/construct/CertifyingBody,certification,certifying body,True,1,1,84,2,8,1,7,0,5,0,21.0
+https://spec.industrialontologies.org/ontology/construct/ConsignorRole,supplychain,consignor role,True,1,1,259,3,6,3,3,0,2,0,21.0
+https://spec.industrialontologies.org/ontology/construct/GeneralRecipe,biopharma,general recipe,True,1,1,79,1,9,1,8,0,7,1,21.0
+https://spec.industrialontologies.org/ontology/construct/InoculumRole,biopharma,inoculum role,True,1,1,128,3,6,3,3,0,3,0,21.0
+https://spec.industrialontologies.org/ontology/construct/MaterialComponentRole,core,material component role,True,2,2,135,2,6,2,4,0,2,0,21.0
+https://spec.industrialontologies.org/ontology/construct/Pressure,biopharma,pressure,True,2,1,110,0,47,0,5,42,35,0,21.5
+https://spec.industrialontologies.org/ontology/construct/TargetValueExpression,biopharma,target value expression,True,2,1,75,1,21,1,6,14,15,2,21.5
+https://spec.industrialontologies.org/ontology/construct/Viable,biopharma,viable,True,1,1,108,3,51,1,0,50,31,0,21.5
+https://spec.industrialontologies.org/ontology/construct/AttestingProcess,certification,attesting process,True,1,1,162,3,7,2,5,0,4,0,22.0
+https://spec.industrialontologies.org/ontology/construct/CertificateGrantingProcess,certification,certificate granting process,True,1,1,131,2,8,2,6,0,5,0,22.0
+https://spec.industrialontologies.org/ontology/construct/ControlRecipe,biopharma,control recipe,True,1,1,110,1,9,2,7,0,5,0,22.0
+https://spec.industrialontologies.org/ontology/construct/ViableCellDensity,biopharma,viable cell density,True,1,1,64,0,11,0,11,0,10,0,22.0
+https://spec.industrialontologies.org/ontology/construct/CellPopulationProliferation,biopharma,cell population proliferation,True,1,1,58,1,10,1,9,0,4,0,23.0
+https://spec.industrialontologies.org/ontology/construct/CulturedCell,biopharma,cultured cell,True,1,1,66,1,10,1,9,0,5,0,23.0
+https://spec.industrialontologies.org/ontology/construct/FreightForwardingProcess,supplychain,freight forwarding process,True,1,1,102,3,7,3,4,0,3,0,23.0
+https://spec.industrialontologies.org/ontology/construct/ProcessCell,biopharma,process cell,True,1,1,124,1,10,1,9,0,6,0,23.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainPlanSpecification,supplychain,supply chain plan specification,True,1,1,145,3,7,3,4,0,3,0,23.0
+https://spec.industrialontologies.org/ontology/construct/GlycosylatedResidue,biopharma,glycosylated residue,True,4,1,117,2,9,2,5,2,2,0,23.5
+https://spec.industrialontologies.org/ontology/construct/CustomerRole,core,customer role,True,2,2,123,2,7,3,4,0,3,0,24.0
+https://spec.industrialontologies.org/ontology/construct/FailureEvent,maintenance,failure event,True,1,1,69,2,9,2,7,0,6,0,24.0
+https://spec.industrialontologies.org/ontology/construct/FucoseResidue,biopharma,fucose residue,True,1,1,78,2,9,2,7,0,3,0,24.0
+https://spec.industrialontologies.org/ontology/construct/MaterialImpurityRole,biopharma,material impurity role,True,9,1,228,2,5,2,3,0,2,0,24.0
+https://spec.industrialontologies.org/ontology/construct/ShakeFlask,biopharma,shake flask,True,1,1,51,0,12,0,12,0,11,0,24.0
+https://spec.industrialontologies.org/ontology/construct/ViralInactivation,biopharma,viral inactivation,True,1,1,52,0,12,0,12,0,12,0,24.0
+https://spec.industrialontologies.org/ontology/construct/ConsumableRole,core,consumable role,True,2,2,204,2,8,2,6,0,2,0,25.0
+https://spec.industrialontologies.org/ontology/construct/ManufacturingCapability,biopharma,manufacturing capability,True,1,1,272,3,8,3,5,0,5,0,25.0
+https://spec.industrialontologies.org/ontology/construct/Mass,biopharma,mass,True,4,1,120,0,60,0,4,56,33,0,25.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProcessStage,biopharma,recipe process stage,True,1,1,106,3,8,3,5,0,4,0,25.0
+https://spec.industrialontologies.org/ontology/construct/GlycoconjugatedResidue,biopharma,glycoconjugated residue,True,6,1,139,2,9,2,5,2,2,0,25.5
+https://spec.industrialontologies.org/ontology/construct/Shipment,supplychain,shipment,True,1,1,208,4,71,0,0,71,34,0,25.75
+https://spec.industrialontologies.org/ontology/construct/MaterialImpurity,biopharma,material impurity,True,1,1,57,0,13,0,13,0,6,0,26.0
+https://spec.industrialontologies.org/ontology/construct/MixingCapability,biopharma,mixing capability,True,2,1,130,3,8,3,5,0,3,0,26.0
+https://spec.industrialontologies.org/ontology/construct/Volume,biopharma,volume,True,2,1,73,0,52,0,7,45,31,0,26.25
+https://spec.industrialontologies.org/ontology/construct/DioxygenMolecule,biopharma,dioxygen molecule,True,1,1,91,3,9,3,6,0,5,0,27.0
+https://spec.industrialontologies.org/ontology/construct/FailureProcess,maintenance,failure process,True,1,1,78,3,9,3,6,0,4,0,27.0
+https://spec.industrialontologies.org/ontology/construct/MaterialFunctionalInducer,biopharma,material functional inducer,True,4,1,117,0,12,0,12,0,4,0,27.0
+https://spec.industrialontologies.org/ontology/construct/PackagingProcess,supplychain,packaging process,True,1,1,95,2,10,3,7,0,4,0,27.0
+https://spec.industrialontologies.org/ontology/construct/Antibody,biopharma,antibody,True,3,1,71,0,102,0,0,102,102,0,27.5
+https://spec.industrialontologies.org/ontology/construct/GeospatialLocation,supplychain,geospatial location,True,1,1,101,1,12,2,10,0,6,0,28.0
+https://spec.industrialontologies.org/ontology/construct/MaterialStateSpecification,core,material state specification,True,1,1,96,3,10,2,8,0,3,0,28.0
+https://spec.industrialontologies.org/ontology/construct/TraceableResourceUnit,supplychain,traceable resource unit,True,1,1,69,1,13,0,13,0,7,0,28.0
+https://spec.industrialontologies.org/ontology/construct/ModifiedAminoAcidResidue,biopharma,modified amino acid residue,True,9,1,174,2,9,2,5,2,2,0,28.5
+https://spec.industrialontologies.org/ontology/construct/Temperature,biopharma,temperature,True,1,1,54,0,114,0,0,114,95,0,28.5
+https://spec.industrialontologies.org/ontology/construct/Facility,supplychain,facility,True,3,1,109,2,32,1,7,24,21,0,29.0
+https://spec.industrialontologies.org/ontology/construct/NutrientFeed,biopharma,nutrient feed,True,1,1,71,1,13,1,12,0,9,0,29.0
+https://spec.industrialontologies.org/ontology/construct/ProteinSizeVariantClassifier,biopharma,protein size variant classifier,True,3,1,176,3,9,3,6,0,3,0,29.0
+https://spec.industrialontologies.org/ontology/construct/SupplyRelationship,supplychain,supply relationship,True,1,1,100,4,10,1,9,0,6,0,29.0
+https://spec.industrialontologies.org/ontology/construct/CellCultureHoldingFunction,biopharma,cell culture holding function,True,1,1,64,2,12,2,10,0,6,0,30.0
+https://spec.industrialontologies.org/ontology/construct/MaterialAdditionTargetRole,biopharma,material addition target role,True,1,1,122,4,9,4,5,0,4,0,30.0
+https://spec.industrialontologies.org/ontology/construct/PerformanceIndicatorSpecification,biopharma,performance indicator specification,True,2,1,133,3,10,3,7,0,3,0,30.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalArea,biopharma,physical area,True,1,1,184,3,11,3,8,0,4,0,31.0
+https://spec.industrialontologies.org/ontology/construct/ReceivingProcess,supplychain,receiving process,True,1,1,113,3,11,3,8,0,7,0,31.0
+https://spec.industrialontologies.org/ontology/construct/ChromatographyProcess,biopharma,chromatography process,True,5,1,106,0,14,0,14,0,12,0,32.0
+https://spec.industrialontologies.org/ontology/construct/GalactoseResidue,biopharma,galactose residue,True,1,1,78,2,13,2,11,0,6,0,32.0
+https://spec.industrialontologies.org/ontology/construct/LogisticsServiceProviderRole,supplychain,logistics service provider role,True,1,1,180,4,10,4,6,0,4,0,32.0
+https://spec.industrialontologies.org/ontology/construct/MonitoringProcess,biopharma,monitoring process,True,5,1,288,3,10,2,8,0,5,0,32.0
+https://spec.industrialontologies.org/ontology/construct/Lot,supplychain,lot,True,1,1,167,4,88,1,0,87,66,0,32.75
+https://spec.industrialontologies.org/ontology/construct/ViabilityStatus,biopharma,viability status,True,3,1,194,6,64,1,0,63,33,0,32.75
+https://spec.industrialontologies.org/ontology/construct/LocationRole,supplychain,location role,True,3,1,170,4,10,3,7,0,4,0,33.0
+https://spec.industrialontologies.org/ontology/construct/RecipeOperation,biopharma,recipe operation,True,1,1,232,2,13,3,10,0,8,0,33.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalUnit,biopharma,physical unit,True,1,1,222,3,12,4,8,0,6,0,34.0
+https://spec.industrialontologies.org/ontology/construct/ProductionBioreactor,biopharma,production bioreactor,True,1,1,57,0,17,0,17,0,15,0,34.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProcedure,biopharma,recipe procedure,True,1,1,238,3,12,4,8,0,8,0,34.0
+https://spec.industrialontologies.org/ontology/construct/SialicAcidResidue,biopharma,sialic acid residue,True,2,1,99,3,12,3,9,0,4,0,34.0
+https://spec.industrialontologies.org/ontology/construct/SizeVariantClassifier,biopharma,size variant classifier,True,4,1,204,3,11,3,8,0,3,0,34.0
+https://spec.industrialontologies.org/ontology/construct/DeoxyribonucleicAcid,biopharma,deoxyribonucleic acid,True,1,1,122,5,10,5,5,0,5,0,35.0
+https://spec.industrialontologies.org/ontology/construct/LimitValueExpression,biopharma,limit value expression,True,8,1,162,3,11,0,11,0,5,3,35.0
+https://spec.industrialontologies.org/ontology/construct/RecipeUnitProcedure,biopharma,recipe unit procedure,True,1,1,295,3,12,5,7,0,5,0,35.0
+https://spec.industrialontologies.org/ontology/construct/RibonucleicAcid,biopharma,ribonucleic acid,True,1,1,122,5,10,5,5,0,5,0,35.0
+https://spec.industrialontologies.org/ontology/construct/ViralClearance,biopharma,viral clearance,True,4,1,93,0,16,0,16,0,15,0,35.0
+https://spec.industrialontologies.org/ontology/construct/BiologicalSequence,biopharma,biological sequence,True,3,1,116,2,14,2,12,0,6,1,36.0
+https://spec.industrialontologies.org/ontology/construct/BusinessFunction,core,business function,True,2,2,156,3,12,3,9,0,4,0,36.0
+https://spec.industrialontologies.org/ontology/construct/FiltrationProcess,biopharma,filtration process,True,7,1,185,2,12,2,10,0,8,0,36.0
+https://spec.industrialontologies.org/ontology/construct/LogisticUnit,supplychain,logistic unit,True,1,1,91,2,15,2,13,0,5,0,36.0
+https://spec.industrialontologies.org/ontology/construct/SeedTrain,biopharma,seed train,True,1,1,117,2,16,1,15,0,13,0,37.0
+https://spec.industrialontologies.org/ontology/construct/SellingBusinessProcess,core,offering for sale business process,True,1,1,294,8,10,1,9,0,8,0,37.0
+https://spec.industrialontologies.org/ontology/construct/AminoAcidResidue,biopharma,amino acid residue,True,10,1,196,2,13,2,9,2,5,0,37.5
+https://spec.industrialontologies.org/ontology/construct/TransportationService,supplychain,transportation service,True,1,1,91,2,16,2,14,0,7,0,38.0
+https://spec.industrialontologies.org/ontology/construct/Peptide,biopharma,peptide,True,2,1,184,11,63,0,0,63,23,0,38.75
+https://spec.industrialontologies.org/ontology/construct/ElectricCharge,biopharma,electric charge,True,2,1,61,0,19,0,19,0,9,0,39.0
+https://spec.industrialontologies.org/ontology/construct/MaterialFunctionalInducerRole,biopharma,material functional inducer role,True,4,1,131,4,12,4,8,0,4,0,39.0
+https://spec.industrialontologies.org/ontology/construct/ProductionConsumable,biopharma,production consumable,True,1,1,160,3,15,3,12,0,6,0,39.0
+https://spec.industrialontologies.org/ontology/construct/ProteinChargeVariantClassifier,biopharma,protein charge variant classifier,True,4,1,158,4,12,4,8,0,4,0,39.0
+https://spec.industrialontologies.org/ontology/construct/SpecializedCultureMediumFunction,biopharma,specialized culture medium function,True,4,1,131,4,12,4,8,0,4,0,39.0
+https://spec.industrialontologies.org/ontology/construct/TemporalInstantValueExpression,core,temporal instant value expression,True,1,1,63,6,13,1,12,0,10,0,39.0
+https://spec.industrialontologies.org/ontology/construct/Identifier,core,identifier,True,7,3,345,8,29,1,2,26,16,0,39.5
+https://spec.industrialontologies.org/ontology/construct/MaterialRemovalProcess,biopharma,material removal process,True,2,1,287,5,12,5,7,0,6,0,40.0
+https://spec.industrialontologies.org/ontology/construct/Filter,biopharma,filter,True,3,1,89,3,47,2,9,36,30,0,41.0
+https://spec.industrialontologies.org/ontology/construct/GaseousAggregateState,biopharma,gaseous aggregate state,True,1,1,161,5,13,5,8,0,7,0,41.0
+https://spec.industrialontologies.org/ontology/construct/Concentration,biopharma,concentration,True,6,1,138,0,69,0,11,58,52,0,41.5
+https://spec.industrialontologies.org/ontology/construct/MaintainableMaterialItem,core,maintainable material item,True,1,1,90,5,14,4,10,0,6,0,42.0
+https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator,biopharma,performance indicator,True,2,1,98,2,19,0,19,0,7,0,43.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalSite,biopharma,physical site,True,1,1,116,3,16,5,11,0,6,0,43.0
+https://spec.industrialontologies.org/ontology/construct/Flask,biopharma,flask,True,4,1,115,0,44,0,17,27,23,0,43.75
+https://spec.industrialontologies.org/ontology/construct/CellCultureHoldingCapability,biopharma,cell culture holding capability,True,6,1,177,5,12,5,7,0,5,0,44.0
+https://spec.industrialontologies.org/ontology/construct/ElectricalQuality,biopharma,electrical quality,True,5,1,102,0,20,0,20,0,7,0,44.0
+https://spec.industrialontologies.org/ontology/construct/MaintenanceProcess,maintenance,maintenance process,True,2,1,133,2,18,3,15,0,8,0,44.0
+https://spec.industrialontologies.org/ontology/construct/ProteinAggregate,biopharma,protein aggregate,True,1,1,123,4,16,4,12,0,8,0,44.0
+https://spec.industrialontologies.org/ontology/construct/StationaryPhase,biopharma,stationary phase,True,1,1,82,2,19,2,17,0,9,0,44.0
+https://spec.industrialontologies.org/ontology/construct/PhysicalSize,biopharma,physical size,True,7,1,128,0,98,0,8,90,59,2,44.5
+https://spec.industrialontologies.org/ontology/construct/MaterialSample,biopharma,material sample,True,2,1,216,4,16,4,12,0,9,0,45.0
+https://spec.industrialontologies.org/ontology/construct/MobilePhase,biopharma,mobile phase,True,1,1,62,1,21,1,20,0,11,0,45.0
+https://spec.industrialontologies.org/ontology/construct/StorageProcess,supplychain,storage process,True,1,1,105,4,16,5,11,0,8,0,45.0
+https://spec.industrialontologies.org/ontology/construct/BufferSolution,biopharma,buffer solution,True,1,1,57,0,23,0,23,0,22,0,46.0
+https://spec.industrialontologies.org/ontology/construct/ParticulateForm,biopharma,particulate form,True,3,1,163,6,13,6,7,0,7,0,46.0
+https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification,biopharma,process parameter specification,True,3,1,163,4,16,4,12,0,5,0,46.0
+https://spec.industrialontologies.org/ontology/construct/Event,core,event,True,2,2,139,9,40,2,6,32,20,0,47.0
+https://spec.industrialontologies.org/ontology/construct/MaterialForm,biopharma,material form,True,4,1,177,6,13,6,7,0,6,0,47.0
+https://spec.industrialontologies.org/ontology/construct/ShipmentPreparationProcess,supplychain,shipment preparation process,True,1,1,277,5,15,7,8,0,6,0,47.0
+https://spec.industrialontologies.org/ontology/construct/BioreactorVessel,biopharma,bioreactor vessel,True,1,1,79,1,22,2,20,0,18,0,48.0
+https://spec.industrialontologies.org/ontology/construct/ChromatographyColumn,biopharma,chromatography column,True,1,1,51,0,24,0,24,0,23,0,48.0
+https://spec.industrialontologies.org/ontology/construct/EquipmentRole,core,equipment role,True,4,3,204,4,15,3,12,0,4,0,48.0
+https://spec.industrialontologies.org/ontology/construct/FlowRate,biopharma,flow rate,True,5,1,99,0,22,0,22,0,14,0,48.0
+https://spec.industrialontologies.org/ontology/construct/InorganicMolecularEntity,biopharma,inorganic molecular entity,True,3,1,119,4,17,4,13,0,10,0,48.0
+https://spec.industrialontologies.org/ontology/construct/MaterialComponent,core,material component,True,1,1,134,4,18,4,14,0,7,0,48.0
+https://spec.industrialontologies.org/ontology/construct/CellDensity,biopharma,cell density,True,4,1,116,0,23,0,23,0,12,0,49.0
+https://spec.industrialontologies.org/ontology/construct/TraceableResourceUnitRole,supplychain,traceable resource unit role,True,6,1,265,6,13,6,7,0,6,0,49.0
+https://spec.industrialontologies.org/ontology/construct/SupplyChainProcess,supplychain,supply chain process,True,1,1,232,5,17,6,11,0,7,0,50.0
+https://spec.industrialontologies.org/ontology/construct/CommercialServiceAgreement,core,commercial service agreement,True,2,2,201,4,17,6,11,0,13,0,51.0
+https://spec.industrialontologies.org/ontology/construct/ProductionCultureProcess,biopharma,production culture process,True,1,1,129,3,21,3,18,0,13,0,51.0
+https://spec.industrialontologies.org/ontology/construct/BuyingBusinessProcess,core,buying business process,True,1,1,302,6,16,8,8,0,8,0,52.0
+https://spec.industrialontologies.org/ontology/construct/NumberDensity,biopharma,number density,True,5,1,127,0,24,0,24,0,13,0,52.0
+https://spec.industrialontologies.org/ontology/construct/Consumable,core,consumable,True,2,2,179,3,47,4,12,31,20,1,52.75
+https://spec.industrialontologies.org/ontology/construct/LiquidAggregateState,biopharma,liquid aggregate state,True,1,1,188,7,16,7,9,0,9,0,53.0
+https://spec.industrialontologies.org/ontology/construct/DesignSpecification,core,design specification,True,1,1,158,6,18,6,12,0,9,0,54.0
+https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification,biopharma,quality attribute specification,True,2,1,181,6,18,5,13,0,5,0,54.0
+https://spec.industrialontologies.org/ontology/construct/MaterialContainmentCapability,core,material containment capability,True,8,2,221,6,14,6,8,0,6,0,55.0
+https://spec.industrialontologies.org/ontology/construct/ChargeVariantClassifier,biopharma,charge variant classifier,True,5,1,186,4,20,4,16,0,4,0,56.0
+https://spec.industrialontologies.org/ontology/construct/DesignedFunction,core,designed function,True,5,2,170,6,16,6,10,0,6,0,56.0
+https://spec.industrialontologies.org/ontology/construct/SupplyingBusinessProcess,core,supplying business process,True,1,1,311,8,16,8,8,0,8,0,56.0
+https://spec.industrialontologies.org/ontology/construct/BuyerRole,core,buyer role,True,1,1,414,5,19,9,10,0,6,0,57.0
+https://spec.industrialontologies.org/ontology/construct/OutputObjectiveSpecification,core,output objective specification,True,3,2,237,6,18,5,13,0,5,0,57.0
+https://spec.industrialontologies.org/ontology/construct/WorkUnit,biopharma,work unit,True,4,1,312,5,20,6,14,0,9,0,59.0
+https://spec.industrialontologies.org/ontology/construct/MaterialProductRole,core,material product role,True,1,1,470,4,21,10,11,0,4,0,60.0
+https://spec.industrialontologies.org/ontology/construct/MaterialAdditionProcess,biopharma,material addition process,True,9,1,593,7,16,7,9,0,7,0,61.0
+https://spec.industrialontologies.org/ontology/construct/QualityAttribute,biopharma,quality attribute,True,2,1,90,0,30,0,30,0,11,1,61.0
+https://spec.industrialontologies.org/ontology/construct/Agreement,core,agreement,True,4,2,266,5,35,6,12,17,19,0,61.25
+https://spec.industrialontologies.org/ontology/construct/Density,biopharma,density,True,9,1,199,0,47,0,24,23,19,0,61.75
+https://spec.industrialontologies.org/ontology/construct/ServiceProvider,core,service provider,True,1,1,67,1,31,1,30,0,14,0,65.0
+https://spec.industrialontologies.org/ontology/construct/SolidAggregateState,biopharma,solid aggregate state,True,1,1,243,9,19,9,10,0,10,0,65.0
+https://spec.industrialontologies.org/ontology/construct/LogisticsService,supplychain,logistics service,True,1,1,120,5,26,5,21,0,11,0,67.0
+https://spec.industrialontologies.org/ontology/construct/ProteinFragment,biopharma,protein fragment,True,1,1,158,7,24,7,17,0,11,0,69.0
+https://spec.industrialontologies.org/ontology/construct/NucleicAcid,biopharma,nucleic acid,True,3,1,145,5,24,10,14,0,9,0,70.0
+https://spec.industrialontologies.org/ontology/construct/BatchRun,biopharma,batch run,True,1,1,126,3,30,5,25,0,10,0,71.0
+https://spec.industrialontologies.org/ontology/construct/BiomanufacturingProductionProcess,biopharma,biomanufacturing production process,True,3,1,188,5,27,5,22,0,16,0,71.0
+https://spec.industrialontologies.org/ontology/construct/MaterialSamplingProcess,biopharma,material sampling process,True,2,1,282,7,24,8,16,0,8,0,71.0
+https://spec.industrialontologies.org/ontology/construct/ProductProductionProcess,core,product production process,True,1,1,288,8,25,8,17,0,13,0,74.0
+https://spec.industrialontologies.org/ontology/construct/InputSpecification,core,input specification,True,3,2,555,9,22,9,13,0,10,0,75.0
+https://spec.industrialontologies.org/ontology/construct/GeospatialSite,supplychain,geospatial site,True,2,1,216,8,26,8,18,0,10,0,77.0
+https://spec.industrialontologies.org/ontology/construct/MolecularEntityPopulation,biopharma,molecular entity population,True,8,1,354,7,25,7,18,0,12,1,78.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProceduralElement,biopharma,recipe procedural element,True,5,1,524,4,29,8,21,0,12,0,78.0
+https://spec.industrialontologies.org/ontology/construct/ServiceProviderRole,core,service provider role,True,3,2,290,5,29,6,23,0,8,0,78.0
+https://spec.industrialontologies.org/ontology/construct/TransportProcess,supplychain,transport process,True,1,1,213,8,28,8,20,0,13,0,80.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProcess,biopharma,recipe process,True,1,1,123,3,37,4,33,0,12,0,84.0
+https://spec.industrialontologies.org/ontology/construct/WorkCenter,biopharma,work center,True,5,1,257,6,31,6,25,0,13,0,84.0
+https://spec.industrialontologies.org/ontology/construct/CellLine,biopharma,cell line,True,2,1,88,5,37,5,32,0,14,0,90.0
+https://spec.industrialontologies.org/ontology/construct/ProcessParameter,biopharma,process parameter,True,3,1,122,2,42,0,42,0,18,1,90.0
+https://spec.industrialontologies.org/ontology/construct/RequirementSpecification,core,requirement specification,True,3,3,238,8,30,8,22,0,16,0,90.0
+https://spec.industrialontologies.org/ontology/construct/RecipeProcessElement,biopharma,recipe process element,True,5,1,333,4,36,7,29,0,9,0,91.0
+https://spec.industrialontologies.org/ontology/construct/Bioreactor,biopharma,bioreactor,True,3,1,147,3,175,0,23,152,127,0,92.0
+https://spec.industrialontologies.org/ontology/construct/MonosaccharideResidue,biopharma,monosaccharide residue,True,6,1,184,7,38,7,31,0,11,0,102.0
+https://spec.industrialontologies.org/ontology/construct/MeasurementProcess,core,measurement process,True,2,2,408,11,34,11,23,0,15,0,104.0
+https://spec.industrialontologies.org/ontology/construct/CulturedCellPopulation,biopharma,cultured cell population,True,3,1,145,7,41,7,34,0,16,0,105.0
+https://spec.industrialontologies.org/ontology/construct/Supplier,core,supplier,True,3,2,298,10,118,2,27,89,62,0,106.25
+https://spec.industrialontologies.org/ontology/construct/AminoAcid,biopharma,amino acid,True,3,1,75,1,52,1,51,0,34,0,109.0
+https://spec.industrialontologies.org/ontology/construct/MaterialLocationChangeProcess,core,material location change process,True,6,3,615,11,34,11,23,0,17,0,110.0
+https://spec.industrialontologies.org/ontology/construct/PieceOfEquipment,core,piece of equipment,True,2,2,296,12,39,11,25,3,19,0,110.75
+https://spec.industrialontologies.org/ontology/construct/FluidAggregateState,biopharma,fluid aggregate state,True,3,1,374,14,34,15,19,0,16,0,113.0
+https://spec.industrialontologies.org/ontology/construct/Solution,biopharma,solution,True,2,1,158,13,183,0,23,160,90,1,113.0
+https://spec.industrialontologies.org/ontology/construct/Person,core,person,True,2,2,1296,39,167,0,0,167,60,1,122.75
+https://spec.industrialontologies.org/ontology/construct/SupplierRole,core,supplier role,True,4,2,537,10,44,13,31,0,15,0,126.0
+https://spec.industrialontologies.org/ontology/construct/RawMaterial,core,raw material,True,1,1,206,4,61,4,57,0,48,1,134.0
+https://spec.industrialontologies.org/ontology/construct/TransferredMaterialRole,biopharma,transferred material role,True,1,1,490,18,40,18,22,0,20,0,134.0
+https://spec.industrialontologies.org/ontology/construct/ProcessIntermediateMaterial,biopharma,process intermediate material,True,1,1,416,16,48,15,33,0,19,0,143.0
+https://spec.industrialontologies.org/ontology/construct/Recipe,biopharma,recipe,True,5,1,256,5,127,24,19,84,28,5,145.0
+https://spec.industrialontologies.org/ontology/construct/ObjectiveSpecification,core,objective specification,True,5,3,488,14,48,18,30,0,17,0,150.0
+https://spec.industrialontologies.org/ontology/construct/Protein,biopharma,protein,True,5,1,416,22,405,2,0,403,201,2,154.75
+https://spec.industrialontologies.org/ontology/construct/CommercialService,core,commercial service,True,2,2,284,12,61,12,49,0,28,0,161.0
+https://spec.industrialontologies.org/ontology/construct/CellPopulation,biopharma,cell population,True,6,1,356,13,79,13,66,0,32,0,202.0
+https://spec.industrialontologies.org/ontology/construct/AggregateState,biopharma,aggregate state,True,5,1,557,20,71,24,47,0,21,0,210.0
+https://spec.industrialontologies.org/ontology/construct/Cell,biopharma,cell,True,5,1,321,12,622,6,13,603,317,0,222.75
+https://spec.industrialontologies.org/ontology/construct/BusinessOrganization,core,business organization,True,3,3,1076,26,99,30,58,11,36,0,266.75
+https://spec.industrialontologies.org/ontology/construct/MaterialProduct,core,material product,True,1,1,557,28,95,24,71,0,45,0,270.0
+https://spec.industrialontologies.org/ontology/construct/Organization,core,organization,True,5,4,1505,46,254,31,65,158,76,3,364.5
+https://spec.industrialontologies.org/ontology/construct/OrganizedGroupOfAgents,core,organized group of agents,True,7,4,1596,47,255,31,66,158,76,3,370.5
+https://spec.industrialontologies.org/ontology/construct/GroupOfAgents,core,group of agents,True,9,4,1710,50,266,34,73,159,81,3,401.75
+https://spec.industrialontologies.org/ontology/construct/CellCulture,biopharma,cell culture,True,1,1,350,17,294,17,277,0,203,0,639.0

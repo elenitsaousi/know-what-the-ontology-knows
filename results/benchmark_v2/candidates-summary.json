@@ -1,0 +1,126 @@
+{
+  "SAREF": {
+    "clean": 135,
+    "eligible": 73,
+    "hard": 36,
+    "easy": 37,
+    "hard_fraction": 0.493,
+    "not_eligible": {
+      "subtree contains a pilot or heldout-v1 class": 43,
+      "no complete same-lobe sibling for the controls": 17,
+      "no named direct superclass": 2
+    },
+    "by_lobe": {
+      "SAREF4AGRI": {
+        "hard": 6,
+        "easy": 3
+      },
+      "SAREF4AUTO": {
+        "hard": 17,
+        "easy": 1
+      },
+      "SAREF4BLDG": {
+        "hard": 3,
+        "easy": 14
+      },
+      "SAREF4CITY": {
+        "hard": 0,
+        "easy": 2
+      },
+      "SAREF4EHAW": {
+        "hard": 2,
+        "easy": 1
+      },
+      "SAREF4ENER": {
+        "hard": 2,
+        "easy": 2
+      },
+      "SAREF4ENVI": {
+        "hard": 1,
+        "easy": 3
+      },
+      "SAREF4GRID": {
+        "hard": 1,
+        "easy": 0
+      },
+      "SAREF4LIFT": {
+        "hard": 2,
+        "easy": 2
+      },
+      "SAREF4WATR": {
+        "hard": 1,
+        "easy": 7
+      },
+      "SAREF4WEAR": {
+        "hard": 1,
+        "easy": 2
+      }
+    }
+  },
+  "FIBO": {
+    "clean": 722,
+    "eligible": 648,
+    "hard": 435,
+    "easy": 213,
+    "hard_fraction": 0.671,
+    "not_eligible": {
+      "no complete same-lobe sibling for the controls": 64,
+      "no English definition": 10
+    },
+    "by_lobe": {
+      "BE": {
+        "hard": 18,
+        "easy": 27
+      },
+      "DER": {
+        "hard": 70,
+        "easy": 47
+      },
+      "FBC": {
+        "hard": 52,
+        "easy": 64
+      },
+      "IND": {
+        "hard": 22,
+        "easy": 18
+      },
+      "LOAN": {
+        "hard": 10,
+        "easy": 7
+      },
+      "SEC": {
+        "hard": 263,
+        "easy": 50
+      }
+    }
+  },
+  "IOF": {
+    "clean": 251,
+    "eligible": 208,
+    "hard": 99,
+    "easy": 109,
+    "hard_fraction": 0.476,
+    "not_eligible": {
+      "no complete same-lobe sibling for the controls": 35,
+      "no named direct superclass": 8
+    },
+    "by_lobe": {
+      "biopharma": {
+        "hard": 89,
+        "easy": 95
+      },
+      "core": {
+        "hard": 4,
+        "easy": 1
+      },
+      "maintenance": {
+        "hard": 0,
+        "easy": 3
+      },
+      "supplychain": {
+        "hard": 6,
+        "easy": 10
+      }
+    }
+  }
+}

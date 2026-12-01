@@ -1,0 +1,1233 @@
+{
+  "created_at": "2026-10-16T08:56:55.749533+00:00",
+  "seed": 0,
+  "options": {
+    "saref": {
+      "usable_x": 120,
+      "pairs": 24,
+      "quota": 25
+    },
+    "fibo-fbc-20261001": {
+      "usable_x": 153,
+      "pairs": 5,
+      "quota": 5
+    },
+    "fibo-sec-20261001": {
+      "usable_x": 369,
+      "pairs": 4,
+      "quota": 4
+    },
+    "fibo-der-20261001": {
+      "usable_x": 129,
+      "pairs": 4,
+      "quota": 4
+    },
+    "fibo-be-20261001": {
+      "usable_x": 60,
+      "pairs": 4,
+      "quota": 4
+    },
+    "fibo-ind-20261001": {
+      "usable_x": 33,
+      "pairs": 4,
+      "quota": 4
+    },
+    "fibo-loan-20261001": {
+      "usable_x": 19,
+      "pairs": 4,
+      "quota": 4
+    },
+    "iof-202603": {
+      "usable_x": 343,
+      "pairs": 25,
+      "quota": 25
+    }
+  },
+  "pairs": [
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "x": "https://saref.etsi.org/saref4agri/EatingActivitySensor",
+      "positive": {
+        "y": "https://saref.etsi.org/core/FeatureOfInterest",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4wear/WearableDevice",
+        "sibling_of": "https://saref.etsi.org/core/Sensor",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "x": "https://saref.etsi.org/saref4lift/StatisticsObservation",
+      "positive": {
+        "y": "https://saref.etsi.org/core/ProcedureExecution",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/core/OperationExecution",
+        "sibling_of": "https://saref.etsi.org/core/Observation",
+        "ancestor_distance": 1
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "x": "https://saref.etsi.org/saref4auto/RoadSideUnit",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4auto/AutomotiveEntity",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4auto/TrafficParticipant",
+        "sibling_of": "https://saref.etsi.org/saref4auto/AutomotiveDevice",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "x": "https://saref.etsi.org/saref4envi/WasteTreatmentDevice",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4syst/System",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4lift/SmartLiftEdgeControlUnit",
+        "sibling_of": "https://saref.etsi.org/core/Device",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "x": "https://saref.etsi.org/saref4ener/EventStateConsume",
+      "positive": {
+        "y": "https://saref.etsi.org/core/State",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4ener/OperationMode",
+        "sibling_of": "https://saref.etsi.org/saref4ener/LoadControlEventState",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "x": "https://saref.etsi.org/saref4wear/CommunicatingFunction",
+      "positive": {
+        "y": "https://saref.etsi.org/core/Function",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4envi/WasteProcessingFunction",
+        "sibling_of": "https://saref.etsi.org/saref4wear/NotifyingFunction",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "x": "https://saref.etsi.org/saref4ehaw/Patient",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4ehaw/HealthActor",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4envi/WasteProducer",
+        "sibling_of": "https://saref.etsi.org/saref4ehaw/HealthActor",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "x": "https://saref.etsi.org/saref4bldg/ElectricMotor",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4bldg/BuildingDevice",
+        "distance": 4
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4wear/PowerSupply",
+        "sibling_of": "https://saref.etsi.org/saref4bldg/BuildingDevice",
+        "ancestor_distance": 4
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "x": "https://saref.etsi.org/saref4grid/SpecialDayEntry",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4grid/CosemOperationInput",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4grid/SelectiveAccess",
+        "sibling_of": "https://saref.etsi.org/saref4grid/CosemOperationInput",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "x": "https://saref.etsi.org/saref4watr/MicrobialProperty",
+      "positive": {
+        "y": "https://saref.etsi.org/core/Property",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4auto/BooleanProperty",
+        "sibling_of": "https://saref.etsi.org/saref4watr/WaterProperty",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "x": "https://saref.etsi.org/saref4lift/SmartLiftCarService",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4syst/Connection",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4ehaw/CommunicationNetwork",
+        "sibling_of": "https://saref.etsi.org/saref4lift/PossibleSmartLiftCarService",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "x": "https://saref.etsi.org/saref4envi/WaterEmissionKind",
+      "positive": {
+        "y": "https://saref.etsi.org/core/FeatureKind",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4envi/ContainerKind",
+        "sibling_of": "https://saref.etsi.org/saref4envi/EmissionKind",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "x": "https://saref.etsi.org/saref4ener/OperationModeProfile",
+      "positive": {
+        "y": "https://saref.etsi.org/core/Profile",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4ener/PowerProfile",
+        "sibling_of": "https://saref.etsi.org/saref4ener/FlexibilityProfile",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "x": "https://saref.etsi.org/saref4bldg/Lamp",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4bldg/DistributionDevice",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4bldg/ShadingDevice",
+        "sibling_of": "https://saref.etsi.org/saref4bldg/DistributionDevice",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "x": "https://saref.etsi.org/saref4watr/Sea",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4watr/WaterAsset",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4envi/FinalWaste",
+        "sibling_of": "https://saref.etsi.org/saref4watr/WaterAsset",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "x": "https://saref.etsi.org/saref4lift/ThreePhaseConnectionPoint",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4syst/ConnectionPoint",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4lift/DoorConnectionPoint",
+        "sibling_of": "https://saref.etsi.org/saref4lift/ElectricalConnectionPoint",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "x": "https://saref.etsi.org/saref4envi/ResidentialBuilding",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4envi/Perimeter",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4watr/Water",
+        "sibling_of": "https://saref.etsi.org/saref4envi/Perimeter",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "x": "https://saref.etsi.org/saref4ener/Incentive",
+      "positive": {
+        "y": "https://saref.etsi.org/core/Observation",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/core/CommandExecution",
+        "sibling_of": "https://saref.etsi.org/core/Observation",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "x": "https://saref.etsi.org/saref4bldg/Coil",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4bldg/BuildingObject",
+        "distance": 5
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4envi/WasteCollectionVehicle",
+        "sibling_of": "https://saref.etsi.org/core/Device",
+        "ancestor_distance": 5
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "x": "https://saref.etsi.org/saref4watr/BacterialProperty",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4watr/WaterProperty",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4grid/EnergyAndPowerProperty",
+        "sibling_of": "https://saref.etsi.org/saref4watr/WaterProperty",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "x": "https://saref.etsi.org/saref4envi/WasteTreatmentTask",
+      "positive": {
+        "y": "https://saref.etsi.org/core/Task",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4ehaw/BanApplicationTask",
+        "sibling_of": "https://saref.etsi.org/saref4envi/WasteProcessingTask",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "x": "https://saref.etsi.org/saref4bldg/Transformer",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4bldg/DistributionFlowDevice",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4bldg/DistributionControlDevice",
+        "sibling_of": "https://saref.etsi.org/saref4bldg/DistributionFlowDevice",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "x": "https://saref.etsi.org/saref4bldg/EnergyConversionDevice",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4bldg/PhysicalObject",
+        "distance": 5
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4bldg/BuildingSpace",
+        "sibling_of": "https://saref.etsi.org/saref4bldg/PhysicalObject",
+        "ancestor_distance": 5
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "x": "https://saref.etsi.org/saref4envi/IncineratorWithRecovery",
+      "positive": {
+        "y": "https://saref.etsi.org/saref4envi/WasteProcessingDevice",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://saref.etsi.org/saref4bldg/VibrationIsolator",
+        "sibling_of": "https://saref.etsi.org/saref4envi/WasteProcessingDevice",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/TransactionDepositAccount",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/FinancialProduct",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/InvestmentAccount",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/DepositAccount",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/LetterOfCreditGuaranty",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/Guaranty",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Debt",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/Guaranty",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/NewYorkArticleXIIInvestmentCompany",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/FinancialServiceProvider",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/AccountProvider",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/FinancialServiceProvider",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CommittedCreditFacility",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/UnderwritingArrangement",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/FederalBranchOfForeignBankingOrganization",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/OfficeOfAForeignBank",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/Exchange",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/OfficeOfAForeignBank",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableAuctionRateIncomeRegisteredShare",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredShare",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PartiallyPaidShare",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredShare",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableParticipatingRegisteredShare",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/Share",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/TradableFundUnit",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/Share",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ImplicitFullFaithCreditBond",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/TradableDebtInstrument",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ConvertibleSecurity",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/TradableDebtInstrument",
+        "ancestor_distance": 3
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/GeneralObligationMunicipalBond",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/GovernmentIssuedDebtSecurity",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CertificateOfParticipation",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/GovernmentIssuedDebtSecurity",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ShortMiniFutureCertificate",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ExoticOption",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ConstantLeverageCertificate",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ExoticOption",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/EquityFuture",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/SecurityBasedDerivative",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityDerivative",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/SecurityBasedDerivative",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/CorrelationSwap",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/Swap",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/Forward",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/Swap",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityPriceReturnSwap",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/EquityDerivative",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/DebtInstrumentDerivative",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/EquityDerivative",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/DomesticUltimateParent",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/SignificantShareholder",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/Partnerships/Partnerships/Partner",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/TotalOwner",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControllingInterestParty",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwner",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/BeneficialOwner",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwner",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/TribalEntity",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentBody",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NotForProfitOrganization",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/GovernmentBody",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/AlternativeDataProvider",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/Publisher",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/Publisher",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/AverageDailyEarnings",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/EconomicIndicator",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/ReferenceIndex",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/EconomicIndicator",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/EmployedPopulationPartTimeForEconomicReasons",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/CivilianNonInstitutionalPopulation",
+        "distance": 4
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/EnterprisePopulation",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/CivilianNonInstitutionalPopulation",
+        "ancestor_distance": 4
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotSellRate",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/MarketRate",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/DailyAverageMarketRate",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/QuotedExchangeRate",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/EmployedPopulationPartTime",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/CivilianLaborForce",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/CAEconomicIndicators/CanadianHouseholdsConsumersUniverse",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/EconomicIndicators/CivilianLaborForce",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAuthenticationValue2",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationCodeValue",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/MagneticStripeVerificationCodeValue",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ThreeDigitVerificationCodeValue",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/SecuredConsumerLoan",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionLoan",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/HomeEquityLineOfCredit",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/SecuredLoan",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/StudentLoan",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/SecuredLoan",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "x": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ReverseMortgageLoan",
+      "positive": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/CollateralizedLoan",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/GuaranteedLoan",
+        "sibling_of": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/CollateralizedLoan",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "certification",
+      "x": "https://spec.industrialontologies.org/ontology/construct/CertifyingBody",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/GroupOfAgents",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/System",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/GroupOfAgents",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "x": "https://spec.industrialontologies.org/ontology/construct/TemporalInstantValueExpression",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/InformationContentEntity",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/BiologicalSequence",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/InformationContentEntity",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/EquilibriumSaturationConcentration",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Concentration",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Adhesion",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/Concentration",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "x": "https://spec.industrialontologies.org/ontology/construct/Carrier",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Agent",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MolecularEntity",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/Agent",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "maintenance",
+      "x": "https://spec.industrialontologies.org/ontology/construct/FailedState",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MaterialState",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/PlannedProcess",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MaterialState",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "x": "https://spec.industrialontologies.org/ontology/construct/ServiceProviderRole",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/AgentRole",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/ProtectiveAgentRole",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/AgentRole",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/MassFlowRate",
+      "positive": {
+        "y": "http://purl.obolibrary.org/obo/BFO_0000144",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/LossOfRole",
+        "sibling_of": "http://purl.obolibrary.org/obo/BFO_0000144",
+        "ancestor_distance": 3
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "x": "https://spec.industrialontologies.org/ontology/construct/Wagon",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MaterialArtifact",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Cell",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MaterialArtifact",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "x": "https://spec.industrialontologies.org/ontology/construct/MaterialContainmentFunction",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Capability",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/EmulsionPropensity",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/Capability",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/SuspensionCellCultureHoldingFunction",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MaterialContainmentCapability",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Wettability",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MaterialContainmentCapability",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "x": "https://spec.industrialontologies.org/ontology/construct/IntegratedCarrierBusinessOrganization",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/OrganizedGroupOfAgents",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Industry",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/OrganizedGroupOfAgents",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/YieldPerSubstrate",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/ProcessCharacteristic",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/TotalMaterialAdded",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/PlannedProcessYield",
+        "ancestor_distance": 1
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "x": "https://spec.industrialontologies.org/ontology/construct/DistributionCenter",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/EngineeredSystem",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/SupplyChainSystem",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/Facility",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/WorkingVolume",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/PhysicalSize",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/PhysicalStructure",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/PhysicalSize",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "x": "https://spec.industrialontologies.org/ontology/construct/LogisticsService",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/BusinessProcess",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/ChromatographyProcess",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/BusinessProcess",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/Radius",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MorphologicalQuality",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Age",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MorphologicalQuality",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/PerfusionCultureProcessOperatingMode",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/ContinuousProcessOperatingMode",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/FedBatchProcessOperatingMode",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/ContinuousProcessOperatingMode",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/ProteinFreeCultureMedium",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MixedMaterial",
+        "distance": 3
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MaterialProduct",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MixedMaterial",
+        "ancestor_distance": 3
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/ProteinHighMolecularWeightPopulation",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MolecularEntityPopulation",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/GroupOfPersons",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MolecularEntityPopulation",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/NumberFraction",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Ratio",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Density",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/Ratio",
+        "ancestor_distance": 2
+      },
+      "split": "pilot"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/LiquidTransferCapability",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MaterialTransferCapability",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/Foamability",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/MaterialTransferCapability",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/SiteRecipe",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/PlanSpecification",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/DirectiveInformationContentEntity",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/PlanSpecification",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/ProteinHighMolecularWeightVariantClassifier",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/SizeVariantClassifier",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/CatalogNumber",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/SizeVariantClassifier",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/GlycoconjugatedResidue",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/AminoAcidResidue",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/NGlycanMoiety",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/AminoAcidResidue",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "x": "https://spec.industrialontologies.org/ontology/construct/TotalCellDensity",
+      "positive": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/NumberDensity",
+        "distance": 2
+      },
+      "negative": {
+        "y": "https://spec.industrialontologies.org/ontology/construct/MassDensity",
+        "sibling_of": "https://spec.industrialontologies.org/ontology/construct/NumberDensity",
+        "ancestor_distance": 2
+      },
+      "split": "heldout"
+    }
+  ],
+  "sha256_pairs": "c6c04610b35fbb01140ce1c9371da026780ac5002883c9dbc2c1c99616c7aad9"
+}

@@ -1,0 +1,50 @@
+{
+  "prereg": "docs/gpt51_amendment.md",
+  "provider": "openai",
+  "model": "gpt-5.1",
+  "note": "The run pins the model string returned by `check` (results/models_api_v2/check.json).",
+  "openai_package": "3.35.1",
+  "endpoint": "chat.completions",
+  "benchmarks": {
+    "v2-heldout-template": "results/benchmark-v2-heldout.template.jsonl",
+    "v2-heldout-natural": "results/benchmark-v2-heldout.natural.jsonl"
+  },
+  "seeds": [
+    0
+  ],
+  "primary_seed": 0,
+  "settings_preference": {
+    "reasoning_effort": [
+      "none",
+      "low"
+    ],
+    "temperature": 0,
+    "seed": 0
+  },
+  "prices_per_million": {
+    "date": "2026-10-19",
+    "source": "OpenAI pricing page",
+    "standard": {
+      "input": 1.25,
+      "cached_input": 0.125,
+      "output": 10.0
+    },
+    "batch": {
+      "input": 0.625,
+      "cached_input": 0.0625,
+      "output": 5.0
+    }
+  },
+  "max_usd": 20,
+  "estimate": {
+    "reasoning_margin": 0.5
+  },
+  "tiktoken": {
+    "encoding": "o200k_base",
+    "cache_dir": "data/tiktoken",
+    "file": "fb374d419588a4632f3f557e76b4b70aebbca790",
+    "sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+    "tiktoken": "0.14.0"
+  },
+  "path_note": "folder names v2-heldout-* under results/models_api_v2 so that the benchmark-v2 report code applies unchanged"
+}

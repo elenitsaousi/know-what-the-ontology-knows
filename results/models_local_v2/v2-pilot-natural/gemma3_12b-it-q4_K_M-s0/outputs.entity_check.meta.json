@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/models_local_v2.py",
+    "run",
+    "--plan",
+    "docs/benchmark_v2_pilot_plan.json"
+  ],
+  "started_at": "2026-10-16T14:06:43+00:00",
+  "code_version": {
+    "commit": "8a53a1ec5c38e6a36f452120b898e5d52fbe4d35",
+    "tag": "benchmark-v2",
+    "dirty": false
+  },
+  "source_system": "text_rag",
+  "source_outputs": "outputs.jsonl",
+  "answers": 80,
+  "seed": 0,
+  "models": {
+    "gemma3:12b-it-q4_K_M": {
+      "provider": "ollama",
+      "model": "gemma3:12b-it-q4_K_M",
+      "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "details": {
+        "parent_model": "dhiltgen/gemma3:12b-it-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3",
+          "clip"
+        ],
+        "parameter_size": "11.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3840
+      },
+      "ollama_version": "0.35.1",
+      "options": {
+        "temperature": 0,
+        "seed": 0
+      },
+      "format": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "cited_iris": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimed_supported": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "answer",
+          "abstained",
+          "cited_iris",
+          "claimed_supported"
+        ]
+      }
+    }
+  },
+  "verifier": {
+    "system": "text_rag+entity_check",
+    "verifier": "entity existence of cited IRIs in the reduced registry",
+    "labels": "FULL all exist, PARTIAL some, NONE none or no citation (-> abstention)"
+  }
+}

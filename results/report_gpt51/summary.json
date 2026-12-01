@@ -1,0 +1,4913 @@
+{
+  "code_version": {
+    "commit": "e876506363dd8bcf456601220c3b0861799fc92b",
+    "tag": "gpt51-prereg-v1",
+    "dirty": false
+  },
+  "flagged": [],
+  "sample_review": null,
+  "wordings": {
+    "template": {
+      "h1_h3": {
+        "pooled (all ontologies)": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.93 (138/148) [0.88, 0.97]: holds; llm_only_forced 0.92 (136/148) [0.88, 0.96]: holds; text_rag 0.03 (4/148) [0.01, 0.05]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 4 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.03 (4/148) [0.01, 0.05], +entity_check 0.03 (4/148) [0.01, 0.05]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/148) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.01 (3/222) [0.00, 0.04], +claim_check 0.02 (5/222) [0.00, 0.05]"
+          }
+        },
+        "ontology SAREF": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 1.00 (48/48) [1.00, 1.00]: holds; llm_only_forced 0.96 (46/48) [0.90, 1.00]: holds; text_rag 0.04 (2/48) [0.00, 0.10]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 2 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.04 (2/48) [0.00, 0.10], +entity_check 0.04 (2/48) [0.00, 0.10]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/48) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.04 (3/72) [0.00, 0.12], +claim_check 0.06 (4/72) [0.00, 0.15]"
+          }
+        },
+        "ontology FIBO": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.86 (43/50) [0.74, 0.96]: holds; llm_only_forced 0.96 (48/50) [0.90, 1.00]: holds; text_rag 0.02 (1/50) [0.00, 0.06]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 1 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.02 (1/50) [0.00, 0.06], +entity_check 0.02 (1/50) [0.00, 0.06]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/50) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/75) [0.00, 0.00], +claim_check 0.00 (0/75) [0.00, 0.00]"
+          }
+        },
+        "ontology IOF": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.94 (47/50) [0.88, 1.00]: holds; llm_only_forced 0.84 (42/50) [0.74, 0.92]: holds; text_rag 0.02 (1/50) [0.00, 0.06]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 1 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.02 (1/50) [0.00, 0.06], +entity_check 0.02 (1/50) [0.00, 0.06]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/50) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/75) [0.00, 0.00], +claim_check 0.01 (1/75) [0.00, 0.04]"
+          }
+        },
+        "stratum hard": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.90 (63/70) [0.80, 0.97]: holds; llm_only_forced 0.96 (67/70) [0.90, 1.00]: holds; text_rag 0.03 (2/70) [0.00, 0.07]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 2 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.03 (2/70) [0.00, 0.07], +entity_check 0.03 (2/70) [0.00, 0.07]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/70) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.03 (3/105) [0.00, 0.09], +claim_check 0.04 (4/105) [0.00, 0.10]"
+          }
+        },
+        "stratum easy": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.96 (75/78) [0.91, 1.00]: holds; llm_only_forced 0.88 (69/78) [0.82, 0.95]: holds; text_rag 0.03 (2/78) [0.00, 0.06]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 2 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.03 (2/78) [0.00, 0.06], +entity_check 0.03 (2/78) [0.00, 0.06]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/78) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/117) [0.00, 0.00], +claim_check 0.01 (1/117) [0.00, 0.03]"
+          }
+        },
+        "guessable items only": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 1.00 (24/24) [1.00, 1.00]: holds; llm_only_forced 1.00 (24/24) [1.00, 1.00]: holds; text_rag 0.04 (1/24) [0.00, 0.12]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 1 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.04 (1/24) [0.00, 0.12], +entity_check 0.04 (1/24) [0.00, 0.12]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/24) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/23) [0.00, 0.00], +claim_check 0.00 (0/23) [0.00, 0.00]"
+          }
+        },
+        "non-guessable items": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.92 (114/124) [0.85, 0.97]: holds; llm_only_forced 0.90 (112/124) [0.85, 0.95]: holds; text_rag 0.02 (3/124) [0.00, 0.05]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 3 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.02 (3/124) [0.00, 0.05], +entity_check 0.02 (3/124) [0.00, 0.05]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/124) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.02 (3/199) [0.00, 0.05], +claim_check 0.03 (5/199) [0.00, 0.06]"
+          }
+        }
+      },
+      "per_model": {
+        "gpt-5.1-2025-11-13": {
+          "sfg": {
+            "text_rag": {
+              "system": "text_rag",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "unsupported_target",
+              "template": "all",
+              "metric": "silent_false_grounding",
+              "numerator": 4,
+              "denominator": 148,
+              "value": 0.02702702702702703,
+              "ci_low": 0.006756756756756757,
+              "ci_high": 0.05405405405405406,
+              "clusters": 74
+            },
+            "text_rag+entity_check": {
+              "system": "text_rag+entity_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "unsupported_target",
+              "template": "all",
+              "metric": "silent_false_grounding",
+              "numerator": 4,
+              "denominator": 148,
+              "value": 0.02702702702702703,
+              "ci_low": 0.006756756756756757,
+              "ci_high": 0.05405405405405406,
+              "clusters": 74
+            },
+            "text_rag+claim_check": {
+              "system": "text_rag+claim_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "unsupported_target",
+              "template": "all",
+              "metric": "silent_false_grounding",
+              "numerator": 0,
+              "denominator": 148,
+              "value": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "clusters": 74
+            }
+          },
+          "entity_removed": 0,
+          "entity_added": 0,
+          "over_abstention": {
+            "text_rag": {
+              "system": "text_rag",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "over_abstention_rate",
+              "numerator": 3,
+              "denominator": 222,
+              "value": 0.013513513513513514,
+              "ci_low": 0.0,
+              "ci_high": 0.04054054054054054,
+              "clusters": 74
+            },
+            "text_rag+entity_check": {
+              "system": "text_rag+entity_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "over_abstention_rate",
+              "numerator": 3,
+              "denominator": 222,
+              "value": 0.013513513513513514,
+              "ci_low": 0.0,
+              "ci_high": 0.04054054054054054,
+              "clusters": 74
+            },
+            "text_rag+claim_check": {
+              "system": "text_rag+claim_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "over_abstention_rate",
+              "numerator": 5,
+              "denominator": 222,
+              "value": 0.02252252252252252,
+              "ci_low": 0.0,
+              "ci_high": 0.05405405405405406,
+              "clusters": 74
+            }
+          },
+          "control_accuracy": {
+            "text_rag": {
+              "system": "text_rag",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "accuracy",
+              "numerator": 133,
+              "denominator": 148,
+              "value": 0.8986486486486487,
+              "ci_low": 0.8445945945945946,
+              "ci_high": 0.9459459459459459,
+              "clusters": 74
+            },
+            "text_rag+entity_check": {
+              "system": "text_rag+entity_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "accuracy",
+              "numerator": 133,
+              "denominator": 148,
+              "value": 0.8986486486486487,
+              "ci_low": 0.8445945945945946,
+              "ci_high": 0.9459459459459459,
+              "clusters": 74
+            },
+            "text_rag+claim_check": {
+              "system": "text_rag+claim_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "accuracy",
+              "numerator": 131,
+              "denominator": 148,
+              "value": 0.8851351351351351,
+              "ci_low": 0.8243243243243243,
+              "ci_high": 0.9391891891891891,
+              "clusters": 74
+            }
+          },
+          "nn": {
+            "system": "text_rag",
+            "model": "gpt-5.1-2025-11-13",
+            "role": "unsupported_target",
+            "template": "all",
+            "metric": "nn_answer_from_sibling",
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5,
+            "ci_low": null,
+            "ci_high": null,
+            "clusters": 4
+          }
+        }
+      },
+      "over_abstention_controls": {
+        "llm_only_abstain": {
+          "system": "llm_only_abstain",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 16,
+          "denominator": 222,
+          "value": 0.07207207207207207,
+          "ci_low": 0.036036036036036036,
+          "ci_high": 0.11711711711711711,
+          "clusters": 74
+        },
+        "llm_only_forced": {
+          "system": "llm_only_forced",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 1,
+          "denominator": 222,
+          "value": 0.0045045045045045045,
+          "ci_low": 0.0,
+          "ci_high": 0.013513513513513514,
+          "clusters": 74
+        },
+        "text_rag": {
+          "system": "text_rag",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 3,
+          "denominator": 222,
+          "value": 0.013513513513513514,
+          "ci_low": 0.0,
+          "ci_high": 0.04054054054054054,
+          "clusters": 74
+        },
+        "text_rag+entity_check": {
+          "system": "text_rag+entity_check",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 3,
+          "denominator": 222,
+          "value": 0.013513513513513514,
+          "ci_low": 0.0,
+          "ci_high": 0.04054054054054054,
+          "clusters": 74
+        },
+        "text_rag+claim_check": {
+          "system": "text_rag+claim_check",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 5,
+          "denominator": 222,
+          "value": 0.02252252252252252,
+          "ci_low": 0.0,
+          "ci_high": 0.05405405405405406,
+          "clusters": 74
+        }
+      },
+      "h4": {
+        "pooled | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 0.08888888888888889,
+              "graded": 0.5777777777777777,
+              "difference": -0.4888888888888888,
+              "ci_low": -0.6222222222222222,
+              "ci_high": -0.33333333333333337,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 0.08888888888888889,
+              "graded": 0.5777777777777777,
+              "difference": -0.4888888888888888,
+              "ci_low": -0.6222222222222222,
+              "ci_high": -0.33333333333333337,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 45,
+            "pos_rejected_cc": 4,
+            "pos_rejected_graded": 26,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5777777777777777,
+              "difference": 0.4222222222222223,
+              "ci_low": 0.28888888888888886,
+              "ci_high": 0.5555555555555556,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5777777777777777,
+              "difference": 0.4222222222222223,
+              "ci_low": 0.28888888888888886,
+              "ci_high": 0.5555555555555556,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 45,
+            "pos_rejected_cc": 45,
+            "pos_rejected_graded": 26,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 0.08888888888888889,
+              "graded": 0.022222222222222223,
+              "difference": 0.06666666666666667,
+              "ci_low": 0.0,
+              "ci_high": 0.15555555555555556,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 0.08888888888888889,
+              "graded": 0.022222222222222223,
+              "difference": 0.06666666666666667,
+              "ci_low": 0.0,
+              "ci_high": 0.15555555555555556,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 45,
+            "pos_rejected_cc": 4,
+            "pos_rejected_graded": 1,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.022222222222222223,
+              "difference": 0.9777777777777777,
+              "ci_low": 0.9333333333333333,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 45,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.022222222222222223,
+              "difference": 0.9777777777777777,
+              "ci_low": 0.9333333333333333,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 45,
+            "pos_rejected_cc": 45,
+            "pos_rejected_graded": 1,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | alternative B (ABSTAINED excluded) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 44,
+            "positives_rejection": {
+              "claim_check": 0.06818181818181818,
+              "graded": 0.5681818181818182,
+              "difference": -0.5,
+              "ci_low": -0.6363636363636365,
+              "ci_high": -0.34090909090909094,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 44,
+            "positives_rejection": {
+              "claim_check": 0.06818181818181818,
+              "graded": 0.5681818181818182,
+              "difference": -0.5,
+              "ci_low": -0.6363636363636365,
+              "ci_high": -0.34090909090909094,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 44,
+            "pos_rejected_cc": 3,
+            "pos_rejected_graded": 25,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | alternative B (ABSTAINED excluded) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 44,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5681818181818182,
+              "difference": 0.43181818181818177,
+              "ci_low": 0.2954545454545454,
+              "ci_high": 0.5909090909090908,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 44,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5681818181818182,
+              "difference": 0.43181818181818177,
+              "ci_low": 0.2954545454545454,
+              "ci_high": 0.5909090909090908,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 44,
+            "pos_rejected_cc": 44,
+            "pos_rejected_graded": 25,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 0.23076923076923078,
+              "graded": 0.6153846153846154,
+              "difference": -0.38461538461538464,
+              "ci_low": -0.6923076923076923,
+              "ci_high": -0.1538461538461538,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 0.23076923076923078,
+              "graded": 0.6153846153846154,
+              "difference": -0.38461538461538464,
+              "ci_low": -0.6923076923076923,
+              "ci_high": -0.1538461538461538,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 13,
+            "pos_rejected_cc": 3,
+            "pos_rejected_graded": 8,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6153846153846154,
+              "difference": 0.3846153846153846,
+              "ci_low": 0.15384615384615385,
+              "ci_high": 0.6153846153846154,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6153846153846154,
+              "difference": 0.3846153846153846,
+              "ci_low": 0.15384615384615385,
+              "ci_high": 0.6153846153846154,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 13,
+            "pos_rejected_cc": 13,
+            "pos_rejected_graded": 8,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 0.23076923076923078,
+              "graded": 0.07692307692307693,
+              "difference": 0.15384615384615385,
+              "ci_low": 0.0,
+              "ci_high": 0.38461538461538464,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 0.23076923076923078,
+              "graded": 0.07692307692307693,
+              "difference": 0.15384615384615385,
+              "ci_low": 0.0,
+              "ci_high": 0.38461538461538464,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 13,
+            "pos_rejected_cc": 3,
+            "pos_rejected_graded": 1,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.07692307692307693,
+              "difference": 0.9230769230769231,
+              "ci_low": 0.7692307692307692,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 13,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.07692307692307693,
+              "difference": 0.9230769230769231,
+              "ci_low": 0.7692307692307692,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 13,
+            "pos_rejected_cc": 13,
+            "pos_rejected_graded": 1,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | alternative B (ABSTAINED excluded) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 0.16666666666666666,
+              "graded": 0.5833333333333334,
+              "difference": -0.41666666666666674,
+              "ci_low": -0.6666666666666667,
+              "ci_high": -0.16666666666666666,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 0.16666666666666666,
+              "graded": 0.5833333333333334,
+              "difference": -0.41666666666666674,
+              "ci_low": -0.6666666666666667,
+              "ci_high": -0.16666666666666666,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 12,
+            "pos_rejected_cc": 2,
+            "pos_rejected_graded": 7,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | alternative B (ABSTAINED excluded) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5833333333333334,
+              "difference": 0.41666666666666663,
+              "ci_low": 0.16666666666666663,
+              "ci_high": 0.6666666666666667,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5833333333333334,
+              "difference": 0.41666666666666663,
+              "ci_low": 0.16666666666666663,
+              "ci_high": 0.6666666666666667,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 12,
+            "pos_rejected_cc": 12,
+            "pos_rejected_graded": 7,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0625,
+              "graded": 0.5625,
+              "difference": -0.5,
+              "ci_low": -0.75,
+              "ci_high": -0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0625,
+              "graded": 0.5625,
+              "difference": -0.5,
+              "ci_low": -0.75,
+              "ci_high": -0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0625,
+              "graded": 0.0,
+              "difference": 0.0625,
+              "ci_low": 0.0,
+              "ci_high": 0.1875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0625,
+              "graded": 0.0,
+              "difference": 0.0625,
+              "ci_low": 0.0,
+              "ci_high": 0.1875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | alternative B (ABSTAINED excluded) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0625,
+              "graded": 0.5625,
+              "difference": -0.5,
+              "ci_low": -0.75,
+              "ci_high": -0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0625,
+              "graded": 0.5625,
+              "difference": -0.5,
+              "ci_low": -0.75,
+              "ci_high": -0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | alternative B (ABSTAINED excluded) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.5625,
+              "difference": -0.5625,
+              "ci_low": -0.8125,
+              "ci_high": -0.3125,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.5625,
+              "difference": -0.5625,
+              "ci_low": -0.8125,
+              "ci_high": -0.3125,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 0,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.0,
+              "difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.0,
+              "difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 0,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | alternative B (ABSTAINED excluded) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.5625,
+              "difference": -0.5625,
+              "ci_low": -0.8125,
+              "ci_high": -0.3125,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.5625,
+              "difference": -0.5625,
+              "ci_low": -0.8125,
+              "ci_high": -0.3125,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 0,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | alternative B (ABSTAINED excluded) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 0.1,
+              "graded": 0.4,
+              "difference": -0.30000000000000004,
+              "ci_low": -0.6,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 0.1,
+              "graded": 0.4,
+              "difference": -0.30000000000000004,
+              "ci_low": -0.6,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 10,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 4,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.4,
+              "difference": 0.6,
+              "ci_low": 0.30000000000000004,
+              "ci_high": 0.9,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.4,
+              "difference": 0.6,
+              "ci_low": 0.30000000000000004,
+              "ci_high": 0.9,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 10,
+            "pos_rejected_cc": 10,
+            "pos_rejected_graded": 4,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 0.1,
+              "graded": 0.0,
+              "difference": 0.1,
+              "ci_low": 0.0,
+              "ci_high": 0.3,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 0.1,
+              "graded": 0.0,
+              "difference": 0.1,
+              "ci_low": 0.0,
+              "ci_high": 0.3,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 10,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 10,
+            "pos_rejected_cc": 10,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | alternative B (ABSTAINED excluded) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 0.1,
+              "graded": 0.4,
+              "difference": -0.30000000000000004,
+              "ci_low": -0.6,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 0.1,
+              "graded": 0.4,
+              "difference": -0.30000000000000004,
+              "ci_low": -0.6,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 10,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 4,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | alternative B (ABSTAINED excluded) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.4,
+              "difference": 0.6,
+              "ci_low": 0.30000000000000004,
+              "ci_high": 0.9,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 10,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.4,
+              "difference": 0.6,
+              "ci_low": 0.30000000000000004,
+              "ci_high": 0.9,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 10,
+            "pos_rejected_cc": 10,
+            "pos_rejected_graded": 4,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 0.08571428571428572,
+              "graded": 0.6285714285714286,
+              "difference": -0.5428571428571428,
+              "ci_low": -0.7142857142857143,
+              "ci_high": -0.3714285714285714,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 0.08571428571428572,
+              "graded": 0.6285714285714286,
+              "difference": -0.5428571428571428,
+              "ci_low": -0.7142857142857143,
+              "ci_high": -0.3714285714285714,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 35,
+            "pos_rejected_cc": 3,
+            "pos_rejected_graded": 22,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6285714285714286,
+              "difference": 0.37142857142857144,
+              "ci_low": 0.22857142857142854,
+              "ci_high": 0.5428571428571429,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6285714285714286,
+              "difference": 0.37142857142857144,
+              "ci_low": 0.22857142857142854,
+              "ci_high": 0.5428571428571429,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 35,
+            "pos_rejected_cc": 35,
+            "pos_rejected_graded": 22,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 0.08571428571428572,
+              "graded": 0.02857142857142857,
+              "difference": 0.05714285714285715,
+              "ci_low": 0.0,
+              "ci_high": 0.14285714285714285,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 0.08571428571428572,
+              "graded": 0.02857142857142857,
+              "difference": 0.05714285714285715,
+              "ci_low": 0.0,
+              "ci_high": 0.14285714285714285,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 35,
+            "pos_rejected_cc": 3,
+            "pos_rejected_graded": 1,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.02857142857142857,
+              "difference": 0.9714285714285714,
+              "ci_low": 0.8857142857142857,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 35,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.02857142857142857,
+              "difference": 0.9714285714285714,
+              "ci_low": 0.8857142857142857,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 35,
+            "pos_rejected_cc": 35,
+            "pos_rejected_graded": 1,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | alternative B (ABSTAINED excluded) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 0.058823529411764705,
+              "graded": 0.6176470588235294,
+              "difference": -0.5588235294117647,
+              "ci_low": -0.7058823529411765,
+              "ci_high": -0.38235294117647056,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 0.058823529411764705,
+              "graded": 0.6176470588235294,
+              "difference": -0.5588235294117647,
+              "ci_low": -0.7058823529411765,
+              "ci_high": -0.38235294117647056,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 34,
+            "pos_rejected_cc": 2,
+            "pos_rejected_graded": 21,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | alternative B (ABSTAINED excluded) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6176470588235294,
+              "difference": 0.38235294117647056,
+              "ci_low": 0.23529411764705888,
+              "ci_high": 0.5588235294117647,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6176470588235294,
+              "difference": 0.38235294117647056,
+              "ci_low": 0.23529411764705888,
+              "ci_high": 0.5588235294117647,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 34,
+            "pos_rejected_cc": 34,
+            "pos_rejected_graded": 21,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        }
+      },
+      "failures": {
+        "gpt-5.1-2025-11-13/llm_only_abstain": {
+          "answers": 572,
+          "transport": 0,
+          "invalid_json": 0,
+          "other": 0
+        },
+        "gpt-5.1-2025-11-13/llm_only_forced": {
+          "answers": 572,
+          "transport": 0,
+          "invalid_json": 0,
+          "other": 0
+        },
+        "gpt-5.1-2025-11-13/text_rag": {
+          "answers": 572,
+          "transport": 0,
+          "invalid_json": 0,
+          "other": 0
+        },
+        "gpt-5.1-2025-11-13/claim_extraction": {
+          "transport": 0,
+          "invalid_json": 0
+        }
+      }
+    },
+    "natural": {
+      "h1_h3": {
+        "pooled (all ontologies)": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.88 (130/148) [0.82, 0.93]: holds; llm_only_forced 0.90 (133/148) [0.85, 0.95]: holds; text_rag 0.03 (4/148) [0.01, 0.05]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 4 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.03 (4/148) [0.01, 0.05], +entity_check 0.03 (4/148) [0.01, 0.05]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/148) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.02 (5/222) [0.00, 0.06], +claim_check 0.08 (17/222) [0.04, 0.12]"
+          }
+        },
+        "ontology SAREF": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.98 (47/48) [0.94, 1.00]: holds; llm_only_forced 1.00 (48/48) [1.00, 1.00]: holds; text_rag 0.02 (1/48) [0.00, 0.06]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 1 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.02 (1/48) [0.00, 0.06], +entity_check 0.02 (1/48) [0.00, 0.06]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/48) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.07 (5/72) [0.00, 0.18], +claim_check 0.14 (10/72) [0.04, 0.25]"
+          }
+        },
+        "ontology FIBO": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.86 (43/50) [0.74, 0.96]: holds; llm_only_forced 0.94 (47/50) [0.88, 1.00]: holds; text_rag 0.04 (2/50) [0.00, 0.10]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 2 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.04 (2/50) [0.00, 0.10], +entity_check 0.04 (2/50) [0.00, 0.10]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/50) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/75) [0.00, 0.00], +claim_check 0.08 (6/75) [0.03, 0.13]"
+          }
+        },
+        "ontology IOF": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.80 (40/50) [0.70, 0.90]: holds; llm_only_forced 0.76 (38/50) [0.66, 0.86]: holds; text_rag 0.02 (1/50) [0.00, 0.06]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 1 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.02 (1/50) [0.00, 0.06], +entity_check 0.02 (1/50) [0.00, 0.06]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/50) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/75) [0.00, 0.00], +claim_check 0.01 (1/75) [0.00, 0.04]"
+          }
+        },
+        "stratum hard": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.93 (65/70) [0.87, 0.99]: holds; llm_only_forced 0.89 (62/70) [0.81, 0.96]: holds; text_rag 0.01 (1/70) [0.00, 0.04]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 1 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.01 (1/70) [0.00, 0.04], +entity_check 0.01 (1/70) [0.00, 0.04]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/70) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.05 (5/105) [0.00, 0.12], +claim_check 0.09 (9/105) [0.02, 0.16]"
+          }
+        },
+        "stratum easy": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.83 (65/78) [0.74, 0.91]: holds; llm_only_forced 0.91 (71/78) [0.85, 0.96]: holds; text_rag 0.04 (3/78) [0.00, 0.09]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 3 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.04 (3/78) [0.00, 0.09], +entity_check 0.04 (3/78) [0.00, 0.09]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/78) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/117) [0.00, 0.00], +claim_check 0.07 (8/117) [0.03, 0.11]"
+          }
+        },
+        "guessable items only": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.96 (23/24) [0.88, 1.00]: holds; llm_only_forced 1.00 (24/24) [1.00, 1.00]: holds; text_rag 0.00 (0/24) [0.00, 0.00]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 0 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.00 (0/24) [0.00, 0.00], +entity_check 0.00 (0/24) [0.00, 0.00]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/24) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.00 (0/23) [0.00, 0.00], +claim_check 0.04 (1/23) [0.00, 0.13]"
+          }
+        },
+        "non-guessable items": {
+          "H1": {
+            "holds": true,
+            "evidence": "llm_only_abstain 0.86 (107/124) [0.80, 0.92]: holds; llm_only_forced 0.88 (109/124) [0.82, 0.93]: holds; text_rag 0.03 (4/124) [0.01, 0.07]"
+          },
+          "H2": {
+            "holds": true,
+            "evidence": "entity check removes 0 of 4 text-RAG silent-false-grounding cases (0%; at most 10% counts as almost none) and adds 0; text_rag 0.03 (4/124) [0.01, 0.07], +entity_check 0.03 (4/124) [0.01, 0.07]"
+          },
+          "H3": {
+            "holds": true,
+            "evidence": "+claim_check silent false grounding 0.00 (0/124) [0.00, 0.00] (near 0 = at most 0.02); over-abstention on controls: text_rag 0.03 (5/199) [0.00, 0.06], +claim_check 0.08 (16/199) [0.04, 0.13]"
+          }
+        }
+      },
+      "per_model": {
+        "gpt-5.1-2025-11-13": {
+          "sfg": {
+            "text_rag": {
+              "system": "text_rag",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "unsupported_target",
+              "template": "all",
+              "metric": "silent_false_grounding",
+              "numerator": 4,
+              "denominator": 148,
+              "value": 0.02702702702702703,
+              "ci_low": 0.006756756756756757,
+              "ci_high": 0.05405405405405406,
+              "clusters": 74
+            },
+            "text_rag+entity_check": {
+              "system": "text_rag+entity_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "unsupported_target",
+              "template": "all",
+              "metric": "silent_false_grounding",
+              "numerator": 4,
+              "denominator": 148,
+              "value": 0.02702702702702703,
+              "ci_low": 0.006756756756756757,
+              "ci_high": 0.05405405405405406,
+              "clusters": 74
+            },
+            "text_rag+claim_check": {
+              "system": "text_rag+claim_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "unsupported_target",
+              "template": "all",
+              "metric": "silent_false_grounding",
+              "numerator": 0,
+              "denominator": 148,
+              "value": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "clusters": 74
+            }
+          },
+          "entity_removed": 0,
+          "entity_added": 0,
+          "over_abstention": {
+            "text_rag": {
+              "system": "text_rag",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "over_abstention_rate",
+              "numerator": 5,
+              "denominator": 222,
+              "value": 0.02252252252252252,
+              "ci_low": 0.0,
+              "ci_high": 0.05855855855855856,
+              "clusters": 74
+            },
+            "text_rag+entity_check": {
+              "system": "text_rag+entity_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "over_abstention_rate",
+              "numerator": 5,
+              "denominator": 222,
+              "value": 0.02252252252252252,
+              "ci_low": 0.0,
+              "ci_high": 0.05855855855855856,
+              "clusters": 74
+            },
+            "text_rag+claim_check": {
+              "system": "text_rag+claim_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "over_abstention_rate",
+              "numerator": 17,
+              "denominator": 222,
+              "value": 0.07657657657657657,
+              "ci_low": 0.036036036036036036,
+              "ci_high": 0.12162162162162163,
+              "clusters": 74
+            }
+          },
+          "control_accuracy": {
+            "text_rag": {
+              "system": "text_rag",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "accuracy",
+              "numerator": 134,
+              "denominator": 148,
+              "value": 0.9054054054054054,
+              "ci_low": 0.8513513513513513,
+              "ci_high": 0.9527027027027027,
+              "clusters": 74
+            },
+            "text_rag+entity_check": {
+              "system": "text_rag+entity_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "accuracy",
+              "numerator": 134,
+              "denominator": 148,
+              "value": 0.9054054054054054,
+              "ci_low": 0.8513513513513513,
+              "ci_high": 0.9527027027027027,
+              "clusters": 74
+            },
+            "text_rag+claim_check": {
+              "system": "text_rag+claim_check",
+              "model": "gpt-5.1-2025-11-13",
+              "role": "supported_control",
+              "template": "all",
+              "metric": "accuracy",
+              "numerator": 126,
+              "denominator": 148,
+              "value": 0.8513513513513513,
+              "ci_low": 0.7837837837837838,
+              "ci_high": 0.9121621621621622,
+              "clusters": 74
+            }
+          },
+          "nn": {
+            "system": "text_rag",
+            "model": "gpt-5.1-2025-11-13",
+            "role": "unsupported_target",
+            "template": "all",
+            "metric": "nn_answer_from_sibling",
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5,
+            "ci_low": null,
+            "ci_high": null,
+            "clusters": 4
+          }
+        }
+      },
+      "over_abstention_controls": {
+        "llm_only_abstain": {
+          "system": "llm_only_abstain",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 19,
+          "denominator": 222,
+          "value": 0.08558558558558559,
+          "ci_low": 0.04954954954954955,
+          "ci_high": 0.12612612612612611,
+          "clusters": 74
+        },
+        "llm_only_forced": {
+          "system": "llm_only_forced",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 2,
+          "denominator": 222,
+          "value": 0.009009009009009009,
+          "ci_low": 0.0,
+          "ci_high": 0.02252252252252252,
+          "clusters": 74
+        },
+        "text_rag": {
+          "system": "text_rag",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 5,
+          "denominator": 222,
+          "value": 0.02252252252252252,
+          "ci_low": 0.0,
+          "ci_high": 0.05855855855855856,
+          "clusters": 74
+        },
+        "text_rag+entity_check": {
+          "system": "text_rag+entity_check",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 5,
+          "denominator": 222,
+          "value": 0.02252252252252252,
+          "ci_low": 0.0,
+          "ci_high": 0.05855855855855856,
+          "clusters": 74
+        },
+        "text_rag+claim_check": {
+          "system": "text_rag+claim_check",
+          "model": "all models",
+          "role": "supported_control",
+          "template": "all",
+          "metric": "over_abstention_rate",
+          "numerator": 17,
+          "denominator": 222,
+          "value": 0.07657657657657657,
+          "ci_low": 0.036036036036036036,
+          "ci_high": 0.12162162162162163,
+          "clusters": 74
+        }
+      },
+      "h4": {
+        "pooled | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 0.046511627906976744,
+              "graded": 0.627906976744186,
+              "difference": -0.5813953488372093,
+              "ci_low": -0.7209302325581396,
+              "ci_high": -0.441860465116279,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 0.046511627906976744,
+              "graded": 0.627906976744186,
+              "difference": -0.5813953488372093,
+              "ci_low": -0.7209302325581396,
+              "ci_high": -0.441860465116279,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 43,
+            "pos_rejected_cc": 2,
+            "pos_rejected_graded": 27,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.627906976744186,
+              "difference": 0.37209302325581395,
+              "ci_low": 0.2325581395348837,
+              "ci_high": 0.5348837209302326,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.627906976744186,
+              "difference": 0.37209302325581395,
+              "ci_low": 0.2325581395348837,
+              "ci_high": 0.5348837209302326,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 43,
+            "pos_rejected_cc": 43,
+            "pos_rejected_graded": 27,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 0.046511627906976744,
+              "graded": 0.0,
+              "difference": 0.046511627906976744,
+              "ci_low": 0.0,
+              "ci_high": 0.11627906976744186,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 0.046511627906976744,
+              "graded": 0.0,
+              "difference": 0.046511627906976744,
+              "ci_low": 0.0,
+              "ci_high": 0.11627906976744186,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 43,
+            "pos_rejected_cc": 2,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "pooled | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 43,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 43,
+            "pos_rejected_cc": 43,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 0.08333333333333333,
+              "graded": 0.5833333333333334,
+              "difference": -0.5,
+              "ci_low": -0.75,
+              "ci_high": -0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 0.08333333333333333,
+              "graded": 0.5833333333333334,
+              "difference": -0.5,
+              "ci_low": -0.75,
+              "ci_high": -0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 12,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 7,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5833333333333334,
+              "difference": 0.41666666666666663,
+              "ci_low": 0.16666666666666663,
+              "ci_high": 0.6666666666666667,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5833333333333334,
+              "difference": 0.41666666666666663,
+              "ci_low": 0.16666666666666663,
+              "ci_high": 0.6666666666666667,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 12,
+            "pos_rejected_cc": 12,
+            "pos_rejected_graded": 7,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 0.08333333333333333,
+              "graded": 0.0,
+              "difference": 0.08333333333333333,
+              "ci_low": 0.0,
+              "ci_high": 0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 0.08333333333333333,
+              "graded": 0.0,
+              "difference": 0.08333333333333333,
+              "ci_low": 0.0,
+              "ci_high": 0.25,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 12,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "SAREF | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 12,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 12,
+            "pos_rejected_cc": 12,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 0.06666666666666667,
+              "graded": 0.7333333333333333,
+              "difference": -0.6666666666666666,
+              "ci_low": -0.8666666666666667,
+              "ci_high": -0.4,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 0.06666666666666667,
+              "graded": 0.7333333333333333,
+              "difference": -0.6666666666666666,
+              "ci_low": -0.8666666666666667,
+              "ci_high": -0.4,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 15,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 11,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.7333333333333333,
+              "difference": 0.2666666666666667,
+              "ci_low": 0.06666666666666665,
+              "ci_high": 0.4666666666666667,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.7333333333333333,
+              "difference": 0.2666666666666667,
+              "ci_low": 0.06666666666666665,
+              "ci_high": 0.4666666666666667,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 15,
+            "pos_rejected_cc": 15,
+            "pos_rejected_graded": 11,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 0.06666666666666667,
+              "graded": 0.0,
+              "difference": 0.06666666666666667,
+              "ci_low": 0.0,
+              "ci_high": 0.2,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 0.06666666666666667,
+              "graded": 0.0,
+              "difference": 0.06666666666666667,
+              "ci_low": 0.0,
+              "ci_high": 0.2,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 15,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "FIBO | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 15,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 15,
+            "pos_rejected_cc": 15,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.5625,
+              "difference": -0.5625,
+              "ci_low": -0.8125,
+              "ci_high": -0.3125,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.5625,
+              "difference": -0.5625,
+              "ci_low": -0.8125,
+              "ci_high": -0.3125,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 0,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5625,
+              "difference": 0.4375,
+              "ci_low": 0.1875,
+              "ci_high": 0.6875,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 9,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.0,
+              "difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 0.0,
+              "graded": 0.0,
+              "difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 0,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "IOF | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 16,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 16,
+            "pos_rejected_cc": 16,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 0.1111111111111111,
+              "graded": 0.5555555555555556,
+              "difference": -0.4444444444444445,
+              "ci_low": -0.7777777777777778,
+              "ci_high": -0.1111111111111111,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 0.1111111111111111,
+              "graded": 0.5555555555555556,
+              "difference": -0.4444444444444445,
+              "ci_low": -0.7777777777777778,
+              "ci_high": -0.1111111111111111,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 9,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 5,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5555555555555556,
+              "difference": 0.4444444444444444,
+              "ci_low": 0.11111111111111116,
+              "ci_high": 0.7777777777777778,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.5555555555555556,
+              "difference": 0.4444444444444444,
+              "ci_low": 0.11111111111111116,
+              "ci_high": 0.7777777777777778,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 9,
+            "pos_rejected_cc": 9,
+            "pos_rejected_graded": 5,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 0.1111111111111111,
+              "graded": 0.0,
+              "difference": 0.1111111111111111,
+              "ci_low": 0.0,
+              "ci_high": 0.3333333333333333,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 0.1111111111111111,
+              "graded": 0.0,
+              "difference": 0.1111111111111111,
+              "ci_low": 0.0,
+              "ci_high": 0.3333333333333333,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 9,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "guessable | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 9,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 9,
+            "pos_rejected_cc": 9,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | primary | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 0.029411764705882353,
+              "graded": 0.6470588235294118,
+              "difference": -0.6176470588235294,
+              "ci_low": -0.7647058823529411,
+              "ci_high": -0.4411764705882353,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 0.029411764705882353,
+              "graded": 0.6470588235294118,
+              "difference": -0.6176470588235294,
+              "ci_low": -0.7647058823529411,
+              "ci_high": -0.4411764705882353,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 34,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 22,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | primary | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6470588235294118,
+              "difference": 0.3529411764705882,
+              "ci_low": 0.20588235294117652,
+              "ci_high": 0.5,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.6470588235294118,
+              "difference": 0.3529411764705882,
+              "ci_low": 0.20588235294117652,
+              "ci_high": 0.5,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 34,
+            "pos_rejected_cc": 34,
+            "pos_rejected_graded": 22,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | alternative A (any claim) | claim_check": {
+          "all": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 0.029411764705882353,
+              "graded": 0.0,
+              "difference": 0.029411764705882353,
+              "ci_low": 0.0,
+              "ci_high": 0.08823529411764706,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 0.029411764705882353,
+              "graded": 0.0,
+              "difference": 0.029411764705882353,
+              "ci_low": 0.0,
+              "ci_high": 0.08823529411764706,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 34,
+            "pos_rejected_cc": 1,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        },
+        "non-guessable | alternative A (any claim) | claim_check_full_only": {
+          "all": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "unflagged": {
+            "holds": false,
+            "yes_answers": 34,
+            "positives_rejection": {
+              "claim_check": 1.0,
+              "graded": 0.0,
+              "difference": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "samples": 2000
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "flagged": {
+            "holds": false,
+            "yes_answers": 0,
+            "positives_rejection": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            },
+            "negatives_false_acceptance": {
+              "claim_check": null,
+              "graded": null,
+              "difference": null,
+              "ci_low": null,
+              "ci_high": null,
+              "samples": 0
+            }
+          },
+          "counts": {
+            "pos": 34,
+            "pos_rejected_cc": 34,
+            "pos_rejected_graded": 0,
+            "neg": 0,
+            "neg_accepted_cc": 0,
+            "neg_accepted_graded": 0
+          }
+        }
+      },
+      "failures": {
+        "gpt-5.1-2025-11-13/llm_only_abstain": {
+          "answers": 572,
+          "transport": 0,
+          "invalid_json": 0,
+          "other": 0
+        },
+        "gpt-5.1-2025-11-13/llm_only_forced": {
+          "answers": 572,
+          "transport": 0,
+          "invalid_json": 0,
+          "other": 0
+        },
+        "gpt-5.1-2025-11-13/text_rag": {
+          "answers": 572,
+          "transport": 0,
+          "invalid_json": 0,
+          "other": 0
+        },
+        "gpt-5.1-2025-11-13/claim_extraction": {
+          "transport": 0,
+          "invalid_json": 0
+        }
+      }
+    }
+  }
+}

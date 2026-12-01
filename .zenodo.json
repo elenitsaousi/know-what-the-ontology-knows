@@ -1,0 +1,51 @@
+{
+  "title": "Know What the Ontology Knows: code and benchmark",
+  "upload_type": "software",
+  "description": "<p>Code, benchmark files, pre-registrations, amendments and evaluation reports for the paper <em>Know What the Ontology Knows: Auditing and Verifying the Ontology Grounding of LLM Answers under Controlled Knowledge Removal</em>. The work uses deletion-based questions over FIBO, SAREF and IOF; LLM-only and text-RAG systems on five open models and GPT-5.1; and an entity check, a claim check and graded provenance. The raw model outputs, registries, FIBO files and a git bundle are archived as a separate Zenodo record (CC BY 4.0).</p>",
+  "notes": "Licences: code and documentation MIT; benchmark and data files (results/, docs/*.json, docs/*.txt) CC BY 4.0. The benchmark is derived from SAREF (BSD-3-Clause, ETSI), FIBO (MIT, EDM Council) and IOF (MIT, Industrial Ontologies Foundry); their licences also apply to the content taken from them.",
+  "creators": [
+    {
+      "name": "Tsaousi, Eleni",
+      "affiliation": "Harokopio University of Athens"
+    },
+    {
+      "name": "Bonik, Marta",
+      "affiliation": "Infineon Technologies AG"
+    },
+    {
+      "name": "Stefanidou, Artemis",
+      "affiliation": "Harokopio University of Athens"
+    },
+    {
+      "name": "Dimitrakopoulos, George",
+      "affiliation": "Harokopio University of Athens"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "ontologies",
+    "large language models",
+    "grounding",
+    "verification",
+    "abstention",
+    "benchmark",
+    "FIBO",
+    "SAREF",
+    "Industrial Ontologies Foundry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/elenitsaousi/know-what-the-ontology-knows",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24730878",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}

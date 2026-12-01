@@ -1,0 +1,14 @@
+# SAREF pilot ablation roots: one class per snapshot, one snapshot per extension.
+# Chosen from results/candidates-saref.csv: subtree size 1, no collateral damage,
+# no identifier or phrase residual mentions. Used by src.benchmark.
+https://saref.etsi.org/saref4agri/Pluviometer
+https://saref.etsi.org/saref4bldg/Burner
+https://saref.etsi.org/saref4watr/Aquifer
+https://saref.etsi.org/saref4envi/CompostBin
+https://saref.etsi.org/saref4lift/AlarmSignal
+https://saref.etsi.org/saref4ehaw/HealthActuator
+https://saref.etsi.org/saref4wear/ControllingFunction
+https://saref.etsi.org/saref4city/PublicAdministration
+https://saref.etsi.org/saref4ener/LoadControlStateData
+https://saref.etsi.org/saref4grid/RegularDayProfile
+https://saref.etsi.org/saref4auto/ClusterJoin

@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/models_local_v2.py",
+    "run",
+    "--plan",
+    "docs/benchmark_v2_heldout_plan.json"
+  ],
+  "started_at": "2026-10-18T05:21:14+00:00",
+  "code_version": {
+    "commit": "f36bdcf3b92a111e8d28120db8a0548695f37b08",
+    "tag": "benchmark-v2-op1",
+    "dirty": false
+  },
+  "source_system": "text_rag",
+  "source_outputs": "outputs.jsonl",
+  "answers": 572,
+  "seed": 0,
+  "models": {
+    "qwen2.5:14b-instruct-q4_K_M": {
+      "provider": "ollama",
+      "model": "qwen2.5:14b-instruct-q4_K_M",
+      "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "14.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 5120
+      },
+      "ollama_version": "0.35.1",
+      "options": {
+        "temperature": 0,
+        "seed": 0
+      },
+      "format": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "cited_iris": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimed_supported": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "answer",
+          "abstained",
+          "cited_iris",
+          "claimed_supported"
+        ]
+      }
+    }
+  },
+  "verifier": {
+    "system": "text_rag+entity_check",
+    "verifier": "entity existence of cited IRIs in the reduced registry",
+    "labels": "FULL all exist, PARTIAL some, NONE none or no citation (-> abstention)"
+  }
+}

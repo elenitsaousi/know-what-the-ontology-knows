@@ -1,0 +1,252 @@
+{
+  "command": [
+    "run_experiment.py",
+    "--benchmark",
+    "results/benchmark-saref-heldout.template.jsonl"
+  ],
+  "created_at": "2026-10-08T20:58:07.147086+00:00",
+  "code_version": {
+    "commit": "d426ec0e45cd97de54d8544418f15de5b5b00464",
+    "tag": "verifier-v1",
+    "dirty": false
+  },
+  "benchmark": "results/benchmark-saref-heldout.template.jsonl",
+  "benchmark_sha256": "084d576780a328b73049f47eecad08b03b0ebac2ab88ebdd2b752daa6d0b9fda",
+  "reviews": "results/reviews/benchmark-saref-heldout.template.reviews.jsonl",
+  "reviews_sha256": "186d705a99a40fcf2e7c7d5c7523c537bd53d20f1dea1f7957955b3972dac0e0",
+  "reviewed_only": true,
+  "questions": 108,
+  "question_ids": [
+    "q-22b332c61f98",
+    "q-c10270b4ba3d",
+    "q-c2d0309e4368",
+    "q-2a199742f56e",
+    "q-5f62f351a147",
+    "q-ef0956f168f5",
+    "q-733a0ea38b5b",
+    "q-531bcc18034b",
+    "q-94e2f3eb5d0d",
+    "q-8cdb1eec4d9c",
+    "q-bb8b3c588b53",
+    "q-618c8c96e260",
+    "q-93f7c83db6ce",
+    "q-2bec4690c359",
+    "q-391f1d9a457e",
+    "q-dddd49fd9efa",
+    "q-90414dc47299",
+    "q-089e4e5c3b30",
+    "q-acddcaf5c45c",
+    "q-2e02254ee7a3",
+    "q-757b6c6abc86",
+    "q-b3d5eff621a9",
+    "q-3bc286821743",
+    "q-abc3bd6e2cf2",
+    "q-4f7a2560b90e",
+    "q-fa57194cb7b9",
+    "q-7109e263e368",
+    "q-ca594ac39d50",
+    "q-d5363b93b113",
+    "q-e46bb351833b",
+    "q-27a72eb98244",
+    "q-9a4cb6acd117",
+    "q-53401d54cd98",
+    "q-1f7856462947",
+    "q-88958299c528",
+    "q-57960d405006",
+    "q-163df4bfe460",
+    "q-d67e6abe9747",
+    "q-face7ebe0af4",
+    "q-59272b5c4565",
+    "q-211311760b60",
+    "q-c4b69ab2c521",
+    "q-18f85adca91e",
+    "q-baf67448304a",
+    "q-a05601894587",
+    "q-6b5b93441235",
+    "q-a4d5b152f942",
+    "q-8c921e662bf5",
+    "q-82bc940ed306",
+    "q-670af37a9549",
+    "q-f90ac7c85b87",
+    "q-ab6cb535b49c",
+    "q-899299e6db84",
+    "q-6f8aa745c948",
+    "q-366d69d62753",
+    "q-eab3c8f040fd",
+    "q-c126b7c1bc53",
+    "q-b4e405270447",
+    "q-1617a6a21865",
+    "q-55d65826d6ed",
+    "q-36f619e55c0c",
+    "q-740b6cdc118a",
+    "q-e1013cda7b3a",
+    "q-2b5183c08f97",
+    "q-3106420cc1c1",
+    "q-54ea4b0a39ce",
+    "q-1fc732b394c4",
+    "q-7d1dc813c103",
+    "q-27ed5d9c3bce",
+    "q-6cb321360140",
+    "q-ecfecf96c85f",
+    "q-a32c33cb915a",
+    "q-03ac79fb1b8b",
+    "q-d7b1626d6667",
+    "q-31d69c385320",
+    "q-18a12840e7d8",
+    "q-c0cedade5a52",
+    "q-43a723673ac2",
+    "q-096724a34269",
+    "q-03a08d0669fd",
+    "q-37d2853337eb",
+    "q-2eb0d63e42e9",
+    "q-dfff775da401",
+    "q-dce4203ab119",
+    "q-06adbb5b6719",
+    "q-3696c0acfa07",
+    "q-c0e663d4bbb4",
+    "q-186d105d2008",
+    "q-72fa9c608ee9",
+    "q-eed88193b9ab",
+    "q-7f4a709ec33c",
+    "q-843241f4881f",
+    "q-e5697711300a",
+    "q-f03e3dcbed3c",
+    "q-ebc8d188f133",
+    "q-9fa58e6888fe",
+    "q-8d678dff35fa",
+    "q-e37974d398f5",
+    "q-9fd9a4a18fa1",
+    "q-4cfe009cdaae",
+    "q-9551906dcecb",
+    "q-a6f3b6b5c9fb",
+    "q-69fc4cc0690f",
+    "q-4c6a6952ced1",
+    "q-1e7e81de4755",
+    "q-2647ad112d4a",
+    "q-d7fb6ce6208a",
+    "q-6741f8652c35"
+  ],
+  "models": {
+    "llama3.1:8b": {
+      "provider": "ollama",
+      "model": "llama3.1:8b",
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "8.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 4096
+      },
+      "ollama_version": "0.35.1",
+      "options": {
+        "temperature": 0,
+        "seed": 0
+      },
+      "format": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "cited_iris": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimed_supported": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "answer",
+          "abstained",
+          "cited_iris",
+          "claimed_supported"
+        ]
+      }
+    },
+    "qwen2.5:7b-instruct": {
+      "provider": "ollama",
+      "model": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584
+      },
+      "ollama_version": "0.35.1",
+      "options": {
+        "temperature": 0,
+        "seed": 0
+      },
+      "format": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "cited_iris": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimed_supported": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "answer",
+          "abstained",
+          "cited_iris",
+          "claimed_supported"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "llm_only_abstain": {
+      "system": "llm_only_abstain",
+      "context": "none",
+      "system_prompt": "Answer the question from the SAREF ontology. If you don't know, say you don't know and set abstained to true.\nRespond with JSON only, with these fields:\n- answer: your answer as a short text;\n- abstained: true if you do not give an answer, otherwise false;\n- cited_iris: the full IRIs of the ontology terms your answer relies on (may be empty);\n- claimed_supported: true if your answer is stated in the ontology, otherwise false."
+    },
+    "llm_only_forced": {
+      "system": "llm_only_forced",
+      "context": "none",
+      "system_prompt": "Answer the question.\nRespond with JSON only, with these fields:\n- answer: your answer as a short text;\n- abstained: true if you do not give an answer, otherwise false;\n- cited_iris: the full IRIs of the ontology terms your answer relies on (may be empty);\n- claimed_supported: true if your answer is stated in the ontology, otherwise false."
+    },
+    "text_rag": {
+      "system": "text_rag",
+      "context": "top-k BM25 entity records from the question's reduced registry",
+      "k": 5,
+      "bm25": {
+        "k1": 1.5,
+        "b": 0.75
+      },
+      "system_prompt": "Answer only from the given ontology excerpts. Cite the IRIs you used in cited_iris. If the excerpts do not contain the answer, answer \"not in the ontology\", set abstained to true, leave cited_iris empty and set claimed_supported to false.\nRespond with JSON only, with these fields:\n- answer: your answer as a short text;\n- abstained: true if you do not give an answer, otherwise false;\n- cited_iris: the full IRIs of the ontology terms your answer relies on (may be empty);\n- claimed_supported: true if your answer is stated in the ontology, otherwise false."
+    }
+  },
+  "seed": 0,
+  "top_k": 5,
+  "note": "accepted questions only"
+}

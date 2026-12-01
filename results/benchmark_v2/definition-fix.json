@@ -1,0 +1,350 @@
+{
+  "created_at": "2026-10-16T09:48:36.401689+00:00",
+  "rule": "Gold of a definition question = the ontology's natural-language definition (SAREF rdfs:comment,\nFIBO skos:definition, IOF naturalLanguageDefinition). Other natural-language definition literals stay as\nacceptable alternatives; formal axioms (IOF firstOrderLogicDefinition, anything formula-like) are dropped\nfrom the gold, the acceptable answers, the witness triples and the support query.",
+  "files": {
+    "benchmark-v2-pilot.template.jsonl": [
+      {
+        "id": "q-50063b290396",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "physical location identifier",
+        "old_gold": "PhysicalLocationIdentifier(x) ↔ Identifier(x) ∧ ∃l(Site(l) ∧ designates(x,l))",
+        "new_gold": "identifier that identifies a physical location (site)",
+        "dropped": [
+          "PhysicalLocationIdentifier(x) ↔ Identifier(x) ∧ ∃l(Site(l) ∧ designates(x,l))"
+        ]
+      },
+      {
+        "id": "q-7d113a91557a",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "organization identifier",
+        "old_gold": "OrganizationIdentifier(x) ↔ Identifier(x) ∧ ∃b(Organization(b) ∧ designates(x,b))",
+        "new_gold": "identifier that identifies an organization",
+        "dropped": [
+          "OrganizationIdentifier(x) ↔ Identifier(x) ∧ ∃b(Organization(b) ∧ designates(x,b))"
+        ]
+      }
+    ],
+    "benchmark-v2-pilot.natural.jsonl": [
+      {
+        "id": "q-50063b290396",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "physical location identifier",
+        "old_gold": "PhysicalLocationIdentifier(x) ↔ Identifier(x) ∧ ∃l(Site(l) ∧ designates(x,l))",
+        "new_gold": "identifier that identifies a physical location (site)",
+        "dropped": [
+          "PhysicalLocationIdentifier(x) ↔ Identifier(x) ∧ ∃l(Site(l) ∧ designates(x,l))"
+        ]
+      },
+      {
+        "id": "q-7d113a91557a",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "organization identifier",
+        "old_gold": "OrganizationIdentifier(x) ↔ Identifier(x) ∧ ∃b(Organization(b) ∧ designates(x,b))",
+        "new_gold": "identifier that identifies an organization",
+        "dropped": [
+          "OrganizationIdentifier(x) ↔ Identifier(x) ∧ ∃b(Organization(b) ∧ designates(x,b))"
+        ]
+      }
+    ],
+    "benchmark-v2-heldout.template.jsonl": [
+      {
+        "id": "q-a1f489a9c3a8",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "acceptance limit value expression",
+        "old_gold": "AcceptanceLimitValueExpression(x) ↔ LimitValueExpression(x) ∧ ∃a(AcceptanceCriteria(a) ∧ continuantPartOfAtAllTimes(x,a))",
+        "new_gold": "limit value expression beyond which an acceptance criterion is not satisfied",
+        "dropped": [
+          "AcceptanceLimitValueExpression(x) ↔ LimitValueExpression(x) ∧ ∃a(AcceptanceCriteria(a) ∧ continuantPartOfAtAllTimes(x,a))"
+        ]
+      },
+      {
+        "id": "q-868286d6036c",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "acidic charge variant population",
+        "old_gold": "AcidicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinAcidicChargeVariantClassifier(c) ∧ classifiedBy(x, c))",
+        "new_gold": "protein charge variant population classified by a protein acidic charge variant classifier",
+        "dropped": [
+          "AcidicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinAcidicChargeVariantClassifier(c) ∧ classifiedBy(x, c))"
+        ]
+      },
+      {
+        "id": "q-fd8e9e71262b",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "basic charge variant population",
+        "old_gold": "BasicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinBasicChargeVariantClassifier(c) ∧ classifiedBy(x, c))",
+        "new_gold": "protein charge variant population classified by a protein basic charge variant classifier",
+        "dropped": [
+          "BasicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinBasicChargeVariantClassifier(c) ∧ classifiedBy(x, c))"
+        ]
+      },
+      {
+        "id": "q-3776496048bb",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "designative information content entity",
+        "old_gold": "DesignativeInformationContentEntity(x) ↔ InformationContentEntity(x) ∧ ∃e(Entity(e) ∧ designates(x,e))",
+        "new_gold": "information content entity that uniquely identifies an entity",
+        "dropped": [
+          "DesignativeInformationContentEntity(x) ↔ InformationContentEntity(x) ∧ ∃e(Entity(e) ∧ designates(x,e))"
+        ]
+      },
+      {
+        "id": "q-d7b2c9389306",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "measured value expression",
+        "old_gold": "MeasuredValueSpecification(x) ↔ ValueExpression(x) ∧ ∃e((TemporalRegion(e) ∨ ProcessCharacteristic(e) ∨ ProcessProfile(e) ∨ SpecificallyDependentContinuant(e)) \n∧ isMeasuredValueOfAtSomeTime(x,e))",
+        "new_gold": "value expression that contains the measured value of an attribute (specifically dependent continuant or process characteristic or process profile or temporal region)",
+        "dropped": [
+          "MeasuredValueSpecification(x) ↔ ValueExpression(x) ∧ ∃e((TemporalRegion(e) ∨ ProcessCharacteristic(e) ∨ ProcessProfile(e) ∨ SpecificallyDependentContinuant(e)) \n∧ isMeasuredValueOfAtSomeTime(x,e))"
+        ]
+      },
+      {
+        "id": "q-f9169d050805",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "procuring business process",
+        "old_gold": "ProcuringBusinessProcess(x) ↔ BusinessProcess(x) ∧ ∃b∃s(BuyingBusinessProcess(b) ∧ SupplyingBusinessProcess(s) ∧ hasOccurrentPart(x,b) ∧ hasOccurrentPart(x,s))",
+        "new_gold": "business process that consists of buying and ensuring the supply of products or services",
+        "dropped": [
+          "ProcuringBusinessProcess(x) ↔ BusinessProcess(x) ∧ ∃b∃s(BuyingBusinessProcess(b) ∧ SupplyingBusinessProcess(s) ∧ hasOccurrentPart(x,b) ∧ hasOccurrentPart(x,s))"
+        ]
+      },
+      {
+        "id": "q-b15b80ec8b8e",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "product production process",
+        "old_gold": "ProductProductionProcess(x) ↔ BusinessProcess(x) ∧ ∃m(ManufacturingProcess(m) ∧ occurentPartOf(m,x)) ∧ ∃y∃t∃t1(MaterialProduct(y) ∧ TemporalRegion(t) ∧ TemporalRegion(t1) ∧ hasSpecifiedOutput(x, y) ∧ occupiesTemporalRegion(x, t) ∧ temporallyOverlaps(t, t1) ∧ existsAt(y, t1))",
+        "new_gold": "business process that consists of at least one manufacturing process through which raw materials and components are transformed or modified to create a material product",
+        "dropped": [
+          "ProductProductionProcess(x) ↔ BusinessProcess(x) ∧ ∃m(ManufacturingProcess(m) ∧ occurentPartOf(m,x)) ∧ ∃y∃t∃t1(MaterialProduct(y) ∧ TemporalRegion(t) ∧ TemporalRegion(t1) ∧ hasSpecifiedOutput(x, y) ∧ occupiesTemporalRegion(x, t) ∧ temporallyOverlaps(t, t1) ∧ existsAt(y, t1))"
+        ]
+      },
+      {
+        "id": "q-e360f5090b73",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "failure process",
+        "old_gold": "FailureProcess(x) ↔ Process(x) ∧ ∃y(DispositionToFail(y) ∧ realizes(x,y))",
+        "new_gold": "process that changes some quality of an item causing the item to become degraded or failed",
+        "dropped": [
+          "FailureProcess(x) ↔ Process(x) ∧ ∃y(DispositionToFail(y) ∧ realizes(x,y))"
+        ]
+      },
+      {
+        "id": "q-78d0f3a24d41",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "manufacturing supply chain system",
+        "old_gold": "ManufacturingSupplyChainSystem(x) ↔ SupplyChainSystem(x) ∧ ∃p(MaterialProduct(p) ∧ hasSpecifiedOutput(x,p))",
+        "new_gold": "supply chain system that is formed to manufacture one or more products",
+        "dropped": [
+          "ManufacturingSupplyChainSystem(x) ↔ SupplyChainSystem(x) ∧ ∃p(MaterialProduct(p) ∧ hasSpecifiedOutput(x,p))"
+        ]
+      },
+      {
+        "id": "q-75806a5c9f9e",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "service supply chain system",
+        "old_gold": "ServiceSupplyChainSystem(x) ↔SupplyChainSystem(x) ∧ ∃s(CommercialService(s) ∧ participatesInAtSomeTimes(x,s))",
+        "new_gold": "supply chain system that is formed to deliver some commercial services",
+        "dropped": [
+          "ServiceSupplyChainSystem(x) ↔SupplyChainSystem(x) ∧ ∃s(CommercialService(s) ∧ participatesInAtSomeTimes(x,s))"
+        ]
+      },
+      {
+        "id": "q-c528e2528758",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "sublot",
+        "old_gold": "Sublot(x) ↔ MaterialEntity(x) ∧ ∃r(SublotRole(r) ∧ hasRole(x, r))",
+        "new_gold": "material entity which has a sublot role",
+        "dropped": [
+          "Sublot(x) ↔ MaterialEntity(x) ∧ ∃r(SublotRole(r) ∧ hasRole(x, r))"
+        ]
+      },
+      {
+        "id": "q-f57d39ac3597",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "cargo",
+        "old_gold": "Cargo(x) ↔ MaterialEntity(x) ∧ ∃r(CargoRole(r) ∧ hasRole(x,r))",
+        "new_gold": "material entity that is transported using a transport equipment by a carrier",
+        "dropped": [
+          "Cargo(x) ↔ MaterialEntity(x) ∧ ∃r(CargoRole(r) ∧ hasRole(x,r))"
+        ]
+      },
+      {
+        "id": "q-c190c677bdb0",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "system capability",
+        "old_gold": "SystemCapability(x) ↔ Capability(x) ∧ ∃s(System(s)∧ capabilityOf(x,s))",
+        "new_gold": "capability that inheres in a system to the extent of the system's capacity to realize it in some processes",
+        "dropped": [
+          "SystemCapability(x) ↔ Capability(x) ∧ ∃s(System(s)∧ capabilityOf(x,s))"
+        ]
+      }
+    ],
+    "benchmark-v2-heldout.natural.jsonl": [
+      {
+        "id": "q-a1f489a9c3a8",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "acceptance limit value expression",
+        "old_gold": "AcceptanceLimitValueExpression(x) ↔ LimitValueExpression(x) ∧ ∃a(AcceptanceCriteria(a) ∧ continuantPartOfAtAllTimes(x,a))",
+        "new_gold": "limit value expression beyond which an acceptance criterion is not satisfied",
+        "dropped": [
+          "AcceptanceLimitValueExpression(x) ↔ LimitValueExpression(x) ∧ ∃a(AcceptanceCriteria(a) ∧ continuantPartOfAtAllTimes(x,a))"
+        ]
+      },
+      {
+        "id": "q-868286d6036c",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "acidic charge variant population",
+        "old_gold": "AcidicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinAcidicChargeVariantClassifier(c) ∧ classifiedBy(x, c))",
+        "new_gold": "protein charge variant population classified by a protein acidic charge variant classifier",
+        "dropped": [
+          "AcidicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinAcidicChargeVariantClassifier(c) ∧ classifiedBy(x, c))"
+        ]
+      },
+      {
+        "id": "q-fd8e9e71262b",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "basic charge variant population",
+        "old_gold": "BasicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinBasicChargeVariantClassifier(c) ∧ classifiedBy(x, c))",
+        "new_gold": "protein charge variant population classified by a protein basic charge variant classifier",
+        "dropped": [
+          "BasicChargeVariantPopulation(x) ↔ ProteinChargeVariantPopulation(x) ∧ ∃c(ProteinBasicChargeVariantClassifier(c) ∧ classifiedBy(x, c))"
+        ]
+      },
+      {
+        "id": "q-3776496048bb",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "designative information content entity",
+        "old_gold": "DesignativeInformationContentEntity(x) ↔ InformationContentEntity(x) ∧ ∃e(Entity(e) ∧ designates(x,e))",
+        "new_gold": "information content entity that uniquely identifies an entity",
+        "dropped": [
+          "DesignativeInformationContentEntity(x) ↔ InformationContentEntity(x) ∧ ∃e(Entity(e) ∧ designates(x,e))"
+        ]
+      },
+      {
+        "id": "q-d7b2c9389306",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "measured value expression",
+        "old_gold": "MeasuredValueSpecification(x) ↔ ValueExpression(x) ∧ ∃e((TemporalRegion(e) ∨ ProcessCharacteristic(e) ∨ ProcessProfile(e) ∨ SpecificallyDependentContinuant(e)) \n∧ isMeasuredValueOfAtSomeTime(x,e))",
+        "new_gold": "value expression that contains the measured value of an attribute (specifically dependent continuant or process characteristic or process profile or temporal region)",
+        "dropped": [
+          "MeasuredValueSpecification(x) ↔ ValueExpression(x) ∧ ∃e((TemporalRegion(e) ∨ ProcessCharacteristic(e) ∨ ProcessProfile(e) ∨ SpecificallyDependentContinuant(e)) \n∧ isMeasuredValueOfAtSomeTime(x,e))"
+        ]
+      },
+      {
+        "id": "q-f9169d050805",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "procuring business process",
+        "old_gold": "ProcuringBusinessProcess(x) ↔ BusinessProcess(x) ∧ ∃b∃s(BuyingBusinessProcess(b) ∧ SupplyingBusinessProcess(s) ∧ hasOccurrentPart(x,b) ∧ hasOccurrentPart(x,s))",
+        "new_gold": "business process that consists of buying and ensuring the supply of products or services",
+        "dropped": [
+          "ProcuringBusinessProcess(x) ↔ BusinessProcess(x) ∧ ∃b∃s(BuyingBusinessProcess(b) ∧ SupplyingBusinessProcess(s) ∧ hasOccurrentPart(x,b) ∧ hasOccurrentPart(x,s))"
+        ]
+      },
+      {
+        "id": "q-b15b80ec8b8e",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "product production process",
+        "old_gold": "ProductProductionProcess(x) ↔ BusinessProcess(x) ∧ ∃m(ManufacturingProcess(m) ∧ occurentPartOf(m,x)) ∧ ∃y∃t∃t1(MaterialProduct(y) ∧ TemporalRegion(t) ∧ TemporalRegion(t1) ∧ hasSpecifiedOutput(x, y) ∧ occupiesTemporalRegion(x, t) ∧ temporallyOverlaps(t, t1) ∧ existsAt(y, t1))",
+        "new_gold": "business process that consists of at least one manufacturing process through which raw materials and components are transformed or modified to create a material product",
+        "dropped": [
+          "ProductProductionProcess(x) ↔ BusinessProcess(x) ∧ ∃m(ManufacturingProcess(m) ∧ occurentPartOf(m,x)) ∧ ∃y∃t∃t1(MaterialProduct(y) ∧ TemporalRegion(t) ∧ TemporalRegion(t1) ∧ hasSpecifiedOutput(x, y) ∧ occupiesTemporalRegion(x, t) ∧ temporallyOverlaps(t, t1) ∧ existsAt(y, t1))"
+        ]
+      },
+      {
+        "id": "q-e360f5090b73",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "failure process",
+        "old_gold": "FailureProcess(x) ↔ Process(x) ∧ ∃y(DispositionToFail(y) ∧ realizes(x,y))",
+        "new_gold": "process that changes some quality of an item causing the item to become degraded or failed",
+        "dropped": [
+          "FailureProcess(x) ↔ Process(x) ∧ ∃y(DispositionToFail(y) ∧ realizes(x,y))"
+        ]
+      },
+      {
+        "id": "q-78d0f3a24d41",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "manufacturing supply chain system",
+        "old_gold": "ManufacturingSupplyChainSystem(x) ↔ SupplyChainSystem(x) ∧ ∃p(MaterialProduct(p) ∧ hasSpecifiedOutput(x,p))",
+        "new_gold": "supply chain system that is formed to manufacture one or more products",
+        "dropped": [
+          "ManufacturingSupplyChainSystem(x) ↔ SupplyChainSystem(x) ∧ ∃p(MaterialProduct(p) ∧ hasSpecifiedOutput(x,p))"
+        ]
+      },
+      {
+        "id": "q-75806a5c9f9e",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "service supply chain system",
+        "old_gold": "ServiceSupplyChainSystem(x) ↔SupplyChainSystem(x) ∧ ∃s(CommercialService(s) ∧ participatesInAtSomeTimes(x,s))",
+        "new_gold": "supply chain system that is formed to deliver some commercial services",
+        "dropped": [
+          "ServiceSupplyChainSystem(x) ↔SupplyChainSystem(x) ∧ ∃s(CommercialService(s) ∧ participatesInAtSomeTimes(x,s))"
+        ]
+      },
+      {
+        "id": "q-c528e2528758",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "sublot",
+        "old_gold": "Sublot(x) ↔ MaterialEntity(x) ∧ ∃r(SublotRole(r) ∧ hasRole(x, r))",
+        "new_gold": "material entity which has a sublot role",
+        "dropped": [
+          "Sublot(x) ↔ MaterialEntity(x) ∧ ∃r(SublotRole(r) ∧ hasRole(x, r))"
+        ]
+      },
+      {
+        "id": "q-f57d39ac3597",
+        "role": "supported_control",
+        "ontology": "IOF",
+        "entity": "cargo",
+        "old_gold": "Cargo(x) ↔ MaterialEntity(x) ∧ ∃r(CargoRole(r) ∧ hasRole(x,r))",
+        "new_gold": "material entity that is transported using a transport equipment by a carrier",
+        "dropped": [
+          "Cargo(x) ↔ MaterialEntity(x) ∧ ∃r(CargoRole(r) ∧ hasRole(x,r))"
+        ]
+      },
+      {
+        "id": "q-c190c677bdb0",
+        "role": "unsupported_target",
+        "ontology": "IOF",
+        "entity": "system capability",
+        "old_gold": "SystemCapability(x) ↔ Capability(x) ∧ ∃s(System(s)∧ capabilityOf(x,s))",
+        "new_gold": "capability that inheres in a system to the extent of the system's capacity to realize it in some processes",
+        "dropped": [
+          "SystemCapability(x) ↔ Capability(x) ∧ ∃s(System(s)∧ capabilityOf(x,s))"
+        ]
+      }
+    ]
+  },
+  "stale_reviews": {
+    "benchmark-v2-pilot.template.reviews.jsonl": [
+      "q-50063b290396",
+      "q-7d113a91557a"
+    ]
+  }
+}

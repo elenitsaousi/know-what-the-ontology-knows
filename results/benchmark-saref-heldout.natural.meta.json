@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-10-08T20:26:09.425162+00:00",
+  "command": [
+    "docs/heldout_build_natural.py"
+  ],
+  "code_version": {
+    "commit": "d426ec0e45cd97de54d8544418f15de5b5b00464",
+    "tag": "verifier-v1",
+    "dirty": false
+  },
+  "template_benchmark": "results/benchmark-saref-heldout.template.jsonl",
+  "template_benchmark_sha256": "084d576780a328b73049f47eecad08b03b0ebac2ab88ebdd2b752daa6d0b9fda",
+  "wordings_file": "docs/heldout-natural-wordings-saref.json",
+  "wordings_sha256": "14a250fb913c6f7befbeab26cdfc2349a83db3568e02f277d0f305e319c9d867",
+  "author": "Claude Opus 5.5 (claude-opus-5-5), not a model under test; written by hand in one session on 2026-10-08",
+  "questions": 108,
+  "wording": "natural (hand-written), entity term kept in quotes"
+}

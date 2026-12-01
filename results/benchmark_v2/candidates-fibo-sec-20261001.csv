@@ -1,0 +1,561 @@
+root,lobe,label,has_definition,subtree_size,lobes_spanned,removed_triples,collateral_subjects,residual_literals,residual_identifier,residual_phrase,residual_word,residual_subjects,residual_in_header,score
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/AutoAssetBackedSecurity,SEC,auto asset-backed security,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/BondPool,SEC,bond pool,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/ConsumerAssetBackedSecurity,SEC,consumer asset-backed security,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/CreditCardAssetBackedSecurity,SEC,credit card asset-backed security,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/FullyAmortizingAssetBackedSecurity,SEC,fully amortizing asset-backed security,True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/HomeEquityLoanAssetBackedSecurity,SEC,home equity loan asset-backed security,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/StudentLoanAssetBackedSecurity,SEC,student loan asset-backed security,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondInsurance,SEC,bond insurance,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondRegistrar,SEC,bond registrar,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondWithPartialCall,SEC,bond with partial call,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondWithPublishedSinkingFund,SEC,bond with published sinking fund,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CallableConvertibleBond,SEC,callable convertible bond,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CertificateOfObligation,SEC,certificate of obligation,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CertificateOfParticipation,SEC,certificate of participation,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ConventionalGilt,SEC,conventional gilt,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/EquityLinkedBond,SEC,equity linked bond,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/FirstRegularCouponDate,SEC,first regular coupon date,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/GeneralObligationMunicipalBond,SEC,general obligation municipal bond,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/GreenBond,SEC,green bond,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ImplicitFullFaithCreditBond,SEC,implicit full faith credit bond,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/LastRegularCouponDate,SEC,last regular coupon date,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ListedBond,SEC,listed bond,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MakeWholeCall,SEC,make whole call,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MandatoryConvertibleBond,SEC,mandatory convertible bond,True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MunicipalNote,SEC,municipal note,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/PerpetualBond,SEC,perpetual bond,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/RedemptionSchedule,SEC,redemption schedule,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/RegulatoryCall,SEC,regulatory call,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/RemarketableBond,SEC,remarketable bond,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SpecialAssessmentBond,SEC,special assessment bond,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SpecialObligationBond,SEC,special obligation bond,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SpecialTaxBond,SEC,special tax bond,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/StepUpBond,SEC,step up bond,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/StripBond,SEC,strip bond,True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/TaxAllocationBond,SEC,tax allocation bond,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/TreasuryInflationProtectedSecurity,SEC,treasury inflation-protected security,True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/TreasuryNote,SEC,treasury note,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/MakeWholeFeature,SEC,make whole feature,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/NonTradableDebtInstrument,SEC,non-tradable debt instrument,True,1,1,370,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PrincipalOnlyStrip,SEC,principal-only strip,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/CanaryExerciseTerms,SEC,canary exercise terms,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/AbsolutePrepaymentRate,SEC,absolute prepayment rate,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DefaultRate,SEC,default rate,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/StructuredFinanceWithoutPrincipalProtection,SEC,structured finance without principal protection,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageCoupon,SEC,weighted average coupon,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageLife,SEC,weighted average life,True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageRemainingTerm,SEC,weighted average remaining term,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/EurodollarDeposit,SEC,eurodollar deposit,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/RepurchaseAgreement,SEC,repurchase agreement,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/EuropeanDepositaryReceipt,SEC,European depositary receipt,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/HongKongDepositaryReceipt,SEC,Hong Kong depositary receipt,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/IndianDepositoryReceipt,SEC,Indian depositary receipt,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/JapaneseDepositaryReceipt,SEC,Japanese depositary receipt,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/LuxembourgDepositaryReceipt,SEC,Luxembourg depositary receipt,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/OffshoreDepositaryReceipt,SEC,offshore depositary receipt,True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/PrivatelyPlacedDepositaryReceipt,SEC,privately placed depositary receipt,True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/UnsponsoredDepositaryReceipt,SEC,unsponsored depositary receipt,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedFullyPaidRegisteredShare,SEC,"common, enhanced voting, restricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedNilPaidRegisteredShare,SEC,"common, enhanced voting, restricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedPartlyPaidRegisteredShare,SEC,"common, enhanced voting, restricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedFullyPaidRegisteredShare,SEC,"common, enhanced voting, unrestricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedNilPaidRegisteredShare,SEC,"common, enhanced voting, unrestricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedPartlyPaidRegisteredShare,SEC,"common, enhanced voting, unrestricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedFullyPaidRegisteredShare,SEC,"common, non-voting, restricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedNilPaidRegisteredShare,SEC,"common, non-voting, restricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedPartlyPaidRegisteredShare,SEC,"common, non-voting, restricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedFullyPaidRegisteredShare,SEC,"common, non-voting, unrestricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedNilPaidRegisteredShare,SEC,"common, non-voting, unrestricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedPartlyPaidRegisteredShare,SEC,"common, non-voting, unrestricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedFullyPaidRegisteredShare,SEC,"common, restricted voting, restricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedNilPaidRegisteredShare,SEC,"common, restricted voting, restricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedPartlyPaidRegisteredShare,SEC,"common, restricted voting, restricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedFullyPaidRegisteredShare,SEC,"common, restricted voting, unrestricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedNilPaidRegisteredShare,SEC,"common, restricted voting, unrestricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedPartlyPaidRegisteredShare,SEC,"common, restricted voting, unrestricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedFullyPaidRegisteredShare,SEC,"common, voting, restricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedNilPaidRegisteredShare,SEC,"common, voting, restricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedPartlyPaidRegisteredShare,SEC,"common, voting, restricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedFullyPaidRegisteredShare,SEC,"common, voting, unrestricted, fully-paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedNilPaidRegisteredShare,SEC,"common, voting, unrestricted, nil paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedPartlyPaidRegisteredShare,SEC,"common, voting, unrestricted, partly paid, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableCumulativeRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableParticipatingRegisteredShare,SEC,"preferred, enhanced voting, exchangeable, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableCumulativeRegisteredShare,SEC,"preferred, enhanced voting, extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, extendable, normal income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableParticipatingRegisteredShare,SEC,"preferred, enhanced voting, extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, perpetual, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, perpetual, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, perpetual, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualCumulativeRegisteredShare,SEC,"preferred, enhanced voting, perpetual, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, perpetual, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, perpetual, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualParticipatingRegisteredShare,SEC,"preferred, enhanced voting, perpetual, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable, adjustable income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable, auction rate income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable, cumulative participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableCumulativeRegisteredShare,SEC,"preferred, enhanced voting, redeemable, cumulative, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableCumulativeRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, adjustable income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, auction rate income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, cumulative participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableCumulativeRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, cumulative, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, fixed income, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, normal income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable/exchangeable/extendable, participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable exchangeable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableCumulativeRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableFixedIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable, fixed income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableNormalIncomeRegisteredShare,SEC,"preferred, enhanced voting, redeemable, normal income, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableParticipatingRegisteredShare,SEC,"preferred, enhanced voting, redeemable, participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, exchangeable, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, exchangeable, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, exchangeable, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableCumulativeRegisteredShare,SEC,"preferred, non-voting, exchangeable, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableFixedIncomeRegisteredShare,SEC,"preferred, non-voting, exchangeable, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableNormalIncomeRegisteredShare,SEC,"preferred, non-voting, exchangeable, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableParticipatingRegisteredShare,SEC,"preferred, non-voting, exchangeable, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableCumulativeRegisteredShare,SEC,"preferred, non-voting, extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableFixedIncomeRegisteredShare,SEC,"preferred, non-voting, extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableNormalIncomeRegisteredShare,SEC,"preferred, non-voting, extendable, normal income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableParticipatingRegisteredShare,SEC,"preferred, non-voting, extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, perpetual, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, perpetual, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, perpetual, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualCumulativeRegisteredShare,SEC,"preferred, non-voting, perpetual, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualFixedIncomeRegisteredShare,SEC,"preferred, non-voting, perpetual, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualNormalIncomeRegisteredShare,SEC,"preferred, non-voting, perpetual, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualParticipatingRegisteredShare,SEC,"preferred, non-voting, perpetual, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable, adjustable income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable, auction rate income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable, cumulative participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableCumulativeRegisteredShare,SEC,"preferred, non-voting, redeemable, cumulative, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableCumulativeRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, adjustable income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, auction rate income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, cumulative participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableCumulativeRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, cumulative, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, fixed income, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, normal income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable/exchangeable/extendable, participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableFixedIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableNormalIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable exchangeable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableCumulativeRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableFixedIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableNormalIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableFixedIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable, fixed income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableNormalIncomeRegisteredShare,SEC,"preferred, non-voting, redeemable, normal income, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableParticipatingRegisteredShare,SEC,"preferred, non-voting, redeemable, participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, exchangeable, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, exchangeable, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, exchangeable, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableCumulativeRegisteredShare,SEC,"preferred, restricted voting, exchangeable, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, exchangeable, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, exchangeable, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableParticipatingRegisteredShare,SEC,"preferred, restricted voting, exchangeable, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableCumulativeRegisteredShare,SEC,"preferred, restricted voting, extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, extendable, normal income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableParticipatingRegisteredShare,SEC,"preferred, restricted voting, extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, perpetual, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, perpetual, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, perpetual, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualCumulativeRegisteredShare,SEC,"preferred, restricted voting, perpetual, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, perpetual, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, perpetual, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualParticipatingRegisteredShare,SEC,"preferred, restricted voting, perpetual, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable, adjustable income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable, auction rate income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable, cumulative participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableCumulativeRegisteredShare,SEC,"preferred, restricted voting, redeemable, cumulative, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableCumulativeRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, adjustable income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, auction rate income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, cumulative participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableCumulativeRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, cumulative, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, fixed income, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, normal income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable/exchangeable/extendable, participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable exchangeable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableCumulativeRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableFixedIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable, fixed income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableNormalIncomeRegisteredShare,SEC,"preferred, restricted voting, redeemable, normal income, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableParticipatingRegisteredShare,SEC,"preferred, restricted voting, redeemable, participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, voting, exchangeable, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, exchangeable, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, exchangeable, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableCumulativeRegisteredShare,SEC,"preferred, voting, exchangeable, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableFixedIncomeRegisteredShare,SEC,"preferred, voting, exchangeable, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableNormalIncomeRegisteredShare,SEC,"preferred, voting, exchangeable, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableParticipatingRegisteredShare,SEC,"preferred, voting, exchangeable, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, voting, extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableCumulativeRegisteredShare,SEC,"preferred, voting, extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableFixedIncomeRegisteredShare,SEC,"preferred, voting, extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableNormalIncomeRegisteredShare,SEC,"preferred, voting, extendable, normal income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableParticipatingRegisteredShare,SEC,"preferred, voting, extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualAdjustableIncomeRegisteredShare,SEC,"preferred, voting, perpetual, adjustable income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, perpetual, auction rate income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, perpetual, cumulative participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualCumulativeRegisteredShare,SEC,"preferred, voting, perpetual, cumulative, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualFixedIncomeRegisteredShare,SEC,"preferred, voting, perpetual, fixed income, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualNormalIncomeRegisteredShare,SEC,"preferred, voting, perpetual, normal income, registered share",True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualParticipatingRegisteredShare,SEC,"preferred, voting, perpetual, participating, registered share",True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableAdjustableIncomeRegisteredShare,SEC,"preferred, voting, redeemable, adjustable income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, redeemable, auction rate income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, redeemable, cumulative participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableCumulativeRegisteredShare,SEC,"preferred, voting, redeemable, cumulative, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableAdjustableIncomeRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableCumulativeRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, adjustable income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, auction rate income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, cumulative participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableCumulativeRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, cumulative, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, fixed income, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, normal income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableParticipatingRegisteredShare,SEC,"preferred, voting, redeemable/exchangeable/extendable, participating, registered share",True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableFixedIncomeRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableNormalIncomeRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableParticipatingRegisteredShare,SEC,"preferred, voting, redeemable exchangeable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableAdjustableIncomeRegisteredShare,SEC,"preferred, voting, redeemable extendable, adjustable income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableAuctionRateIncomeRegisteredShare,SEC,"preferred, voting, redeemable extendable, auction rate income, registered share",True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableCumulativeParticipatingRegisteredShare,SEC,"preferred, voting, redeemable extendable, cumulative participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableCumulativeRegisteredShare,SEC,"preferred, voting, redeemable extendable, cumulative, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableFixedIncomeRegisteredShare,SEC,"preferred, voting, redeemable extendable, fixed income, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableNormalIncomeRegisteredShare,SEC,"preferred, voting, redeemable extendable, normal income, registered share",True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableParticipatingRegisteredShare,SEC,"preferred, voting, redeemable extendable, participating, registered share",True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableFixedIncomeRegisteredShare,SEC,"preferred, voting, redeemable, fixed income, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableNormalIncomeRegisteredShare,SEC,"preferred, voting, redeemable, normal income, registered share",True,1,1,361,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableParticipatingRegisteredShare,SEC,"preferred, voting, redeemable, participating, registered share",True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ConvertibleCommonShare,SEC,convertible common share,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ConvertiblePreferredShare,SEC,convertible preferred share,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/HardRetractablePreferredShare,SEC,hard retractable preferred share,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PrecedenceRight,SEC,precedence right,True,1,1,353,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PrivatelyHeldShare,SEC,privately held share,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ShareYield,SEC,share yield,True,1,1,365,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/SpecialDividend,SEC,special dividend,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/VariableInterestEntityShare,SEC,variable interest entity share,True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/AlignedCommunityInvestmentFund,SEC,aligned community investment fund,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/DiversifiedCommunityInvestmentFund,SEC,diversified community investment fund,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundAdministrator,SEC,fund administrator,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundOfFunds,SEC,fund of funds,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundPosition,SEC,fund position,True,1,1,373,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/NonTradableFundUnit,SEC,non-tradable fund unit,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/SovereignWealthFund,SEC,sovereign wealth fund,True,1,1,356,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/MixedBasket,SEC,mixed basket,True,1,1,364,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/MiFIDRegulatedSecurity,SEC,MiFID regulated security,True,1,1,363,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/NorthAmericanSecurities/USSecuritiesRestrictions/BlueSkyLaw,SEC,blue sky law,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/DateReturnedBySettlementDateRule,SEC,date returned by settlement date rule,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/DateReturnedByTradingDateRule,SEC,date returned by trading date rule,True,1,1,357,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/InternationalMoneyMarketAustralianDollarTradingDateRule,SEC,International Money Market (IMM) Australian Dollar (AUD) trading date rule,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/InternationalMoneyMarketCanadianDollarTradingDateRule,SEC,International Money Market (IMM) Canadian Dollar (CAD) trading date rule,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/InternationalMoneyMarketNewZealandDollarTradingDateRule,SEC,International Money Market (IMM) New Zealand Dollar (NZD) trading date rule,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/InternationalMoneyMarketSettlementDateRule,SEC,International Money Market (IMM) settlement date rule,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/ScheduledCalculationPeriodEndEvent,SEC,scheduled calculation period end event,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/ScheduledCalculationPeriodStartEvent,SEC,scheduled calculation period start event,True,1,1,354,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/USTreasuryBillDate,SEC,US Treasury bill date,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/FundFamily,SEC,fund family,True,1,1,362,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/InstrumentPoolAsAsset,SEC,instrument pool as asset,True,1,1,370,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/GlobalIndustryClassificationStandardsClassifier,SEC,Global Industry Classification Standards classifier,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/IndustryClassificationBenchmarkClassifier,SEC,industry classification benchmark classifier,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/InternationalSecuritiesIdentificationNumberingScheme,SEC,international securities identification numbering scheme,True,1,1,359,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/CUSIPInternationalNumberingSystemNumber,SEC,CUSIP International Numbering System (CINS) number,True,1,1,378,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/CommitteeOnUniformSecuritiesIdentificationProceduresNumber,SEC,Committee on Uniform Securities Identification Procedures (CUSIP) number,True,1,1,379,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/CommonCodeRegistryEntry,SEC,common code registry entry,True,1,1,366,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/FinancialInstrumentGlobalIdentifierRegistryEntry,SEC,Financial Instrument Global Identifier (FIGI) registry entry,True,1,1,373,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/StockExchangeDailyOfficialListCode,SEC,Stock Exchange Daily Official List (SEDOL) code,True,1,1,373,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/FirmCommitmentOffering,SEC,firm commitment offering,True,1,1,355,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/PrivateOffering,SEC,private offering,True,1,1,360,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/ContractualRestriction,SEC,contractual restriction,True,1,1,358,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/FixedCouponBond,SEC,fixed coupon bond,True,2,1,366,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/InflationLinkedBond,SEC,inflation-linked bond,True,2,1,369,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/UKGovernmentSecurity,SEC,U.K. Government security,True,2,1,365,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariablePrincipalBond,SEC,variable principal bond,True,2,1,367,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/AutoDebtPool,SEC,auto debt pool,True,1,1,367,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/ControlledAmortizationAssetBackedSecurity,SEC,controlled amortization asset-backed security,True,1,1,365,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/CreditCardAccountPool,SEC,credit card account pool,True,1,1,363,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/HomeEquityLineOfCreditPool,SEC,home equity line of credit pool,True,1,1,361,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/AssetBackedSecurities/StudentLoanPool,SEC,student loan pool,True,1,1,361,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondVariableCoupon,SEC,bond variable coupon,True,1,1,358,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BuildAmericaBond,SEC,Build America Bond,True,1,1,354,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BulletBond,SEC,bullet bond,True,1,1,360,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MunicipalDebtFundsUsage,SEC,municipal debt funds usage,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MunicipalDebtRemarketingAgent,SEC,municipal debt remarketing agent,True,1,1,356,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/OriginalIssueDiscountBond,SEC,original issue discount bond,True,1,1,365,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/RevenueBond,SEC,revenue bond,True,1,1,356,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SinkingFundAmortizationTerms,SEC,sinking fund amortization terms,True,1,1,360,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SteppedCouponTerms,SEC,stepped coupon terms,True,1,1,361,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/TreasuryBond,SEC,treasury bond,True,1,1,355,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/UnlistedBond,SEC,unlisted bond,True,1,1,355,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariableDebtPrincipal,SEC,variable debt principal,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariableInterestCalculationFormula,SEC,variable interest calculation formula,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ZeroCouponTerms,SEC,zero coupon terms,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/CallNotificationProvision,SEC,call notification provision,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/CallWindow,SEC,call window,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/InterestOnlyStrip,SEC,interest-only strip,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PutEvent,SEC,put event,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PutNotificationProvision,SEC,put notification provision,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PutPremium,SEC,put premium,True,1,1,363,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PutWindow,SEC,put window,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/StepEvent,SEC,step event,True,1,1,358,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/Bookrunner,SEC,bookrunner,True,1,1,372,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/DocumentationAgent,SEC,documentation agent,True,1,1,371,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/FinanceSyndicateMember,SEC,finance syndicate member,True,1,1,380,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/LoanParticipationNote,SEC,loan participation note,True,1,1,363,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/SyndicationAgent,SEC,syndication agent,True,1,1,372,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/AmericanExerciseTerms,SEC,American exercise terms,True,1,1,360,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/PrepaymentSpeed,SEC,prepayment speed,True,1,1,359,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/PrincipalProtectedNote,SEC,principal protected note,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/SingleMonthlyMortality,SEC,single monthly mortality,True,1,1,356,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageLoanAge,SEC,weighted average loan age,True,1,1,357,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageMaturity,SEC,weighted average maturity,True,1,1,357,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/AmericanDepositaryReceiptLevelScheme,SEC,American depositary receipt level scheme,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/ChineseDepositaryReceipt,SEC,Chinese depositary receipt,True,1,1,359,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/ParticipatoryNote,SEC,participatory note,True,1,1,365,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/EquityConversionTerms,SEC,equity conversion terms,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/EquityPosition,SEC,equity position,True,1,1,373,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/LimitedPartnershipUnit,SEC,limited partnership unit,True,1,1,362,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/QualifiedDividend,SEC,qualified dividend,True,1,1,353,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/SoftRetractablePreferredShare,SEC,soft retractable preferred share,True,1,1,354,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/ClosedEndInvestment,SEC,closed-end investment,True,1,1,359,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/CommunityInvestmentFund,SEC,community investment fund,True,3,1,378,0,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundContract,SEC,fund contract,True,1,1,360,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundHolder,SEC,fund holder,True,1,1,371,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundHolding,SEC,fund holding,True,1,1,367,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/TradableFundUnit,SEC,tradable fund unit,True,1,1,357,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/USTreasuryBillAuctionDateRule,SEC,US Treasury bill auction date rule,True,1,1,364,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/AssetClass,SEC,asset class,True,1,1,361,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/InternationalSecuritiesIdentificationNumber,SEC,international securities identification number,True,1,1,371,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/NationalSecuritiesIdentifyingNumberRegistryEntry,SEC,national numbering agency registry entry,True,1,1,361,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/RefinitivInstrumentCode,SEC,Refinitiv instrument code,True,1,1,368,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/TelekursId,SEC,Telekurs Id,True,1,1,366,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/BestEffortsOffering,SEC,best efforts offering,True,1,1,356,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ExemptOffering,SEC,exempt offering,True,1,1,369,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ExemptTransaction,SEC,exempt transaction,True,1,1,368,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/PrivatePlacementMemorandum,SEC,private placement memorandum,True,1,1,362,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/SecurityUnderwritingArrangement,SEC,security underwriting arrangement,True,1,1,366,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/ListingService,SEC,listing service,True,1,1,372,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/InvestorsDomicileRestriction,SEC,investors' domicile restriction,True,1,1,354,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/QualifiedInvestorRestriction,SEC,qualified investor restriction,True,1,1,359,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/Drawee,SEC,drawee,True,1,1,364,1,1,0,0,1,1,0,2.25
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/Drawer,SEC,drawer,True,1,1,364,1,1,0,0,1,1,0,2.25
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/FloatingRateNote,SEC,floating rate note,True,2,1,364,0,1,0,1,0,1,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/FullFaithCreditBond,SEC,full faith credit bond,True,2,1,362,0,1,0,1,0,1,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MediumTermNote,SEC,medium term note,True,2,1,361,0,1,0,1,0,1,1,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SovereignBond,SEC,sovereign bond,True,2,1,362,0,1,0,1,0,1,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/Strip,SEC,strip,True,4,1,376,0,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/BermudanExerciseTerms,SEC,Bermudan exercise terms,True,2,1,376,1,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ShareIssuer,SEC,share issuer,True,1,1,358,0,1,1,0,0,1,1,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/AuctionDateRule,SEC,auction date rule,True,2,1,368,1,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/Margin,SEC,margin,True,1,1,358,1,5,0,0,5,3,0,3.25
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/Tranche,SEC,tranche,True,1,1,376,0,13,0,0,13,8,1,3.25
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/Valoren,SEC,Valoren,True,1,1,376,0,4,1,0,3,3,2,3.75
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/Prospectus,SEC,prospectus,True,1,1,362,1,7,0,0,7,7,1,3.75
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondWithWarrant,SEC,bond with warrant,True,1,1,355,0,2,0,2,0,1,2,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BulletPrincipalRepaymentTerms,SEC,bond bullet principal repayment terms,True,1,1,358,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/IndexLinkedBond,SEC,index-linked bond,True,3,1,383,0,1,0,1,0,1,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MunicipalDebtSourceOfFunds,SEC,municipal debt source of funds,True,1,1,358,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MunicipalTrustee,SEC,municipal trustee,True,1,1,356,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/PartialCallFeature,SEC,partial call feature,True,1,1,362,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariableCouponTerms,SEC,variable coupon terms,True,1,1,363,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariableInterestExpression,SEC,variable interest expression,True,1,1,370,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/CallPremium,SEC,call premium,True,1,1,363,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PutSchedule,SEC,put schedule,True,1,1,371,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/StepSchedule,SEC,step schedule,True,1,1,361,1,1,0,1,0,1,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/AdministrativeAgent,SEC,administrative agent,True,1,1,372,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/FinanceSyndicate,SEC,finance syndicate,True,1,1,361,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/EuropeanExerciseTerms,SEC,European exercise terms,True,1,1,364,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/CommercialPaper,SEC,commercial paper,True,1,1,362,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/SponsoredDepositaryReceipt,SEC,sponsored depositary receipt,True,3,1,373,1,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/AuctionRateDividend,SEC,auction rate dividend,True,1,1,362,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/DividendSchedule,SEC,dividend schedule,True,1,1,359,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/EquityRedemptionProvisionWithExtendableRedemptionDate,SEC,equity redemption provision with extendable redemption date,True,1,1,365,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/FixedRateDividend,SEC,fixed rate dividend,True,1,1,363,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/ExchangeTradedFund,SEC,exchange-traded fund,True,1,1,356,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundManager,SEC,fund manager,True,1,1,358,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/PrivateCreditFund,SEC,private credit fund,True,1,1,355,0,2,0,2,0,2,2,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/RealEstateInvestmentTrust,SEC,real estate investment trust,True,1,1,360,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/BasketOfIndices,SEC,market basket,True,1,1,359,0,2,0,2,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/BasketOfIndicesConstituent,SEC,basket Of indices constituent,True,1,1,383,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/BasketOfSecurities,SEC,basket of securities,True,1,1,358,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/SecuritiesBasketConstituent,SEC,securities basket constituent,True,1,1,377,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/FloatingRateNoteDate,SEC,floating-rate note date,True,1,1,359,0,2,0,2,0,2,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/FloatingRateNoteDateRule,SEC,floating-rate note date rule,True,1,1,359,1,1,0,1,0,1,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/PoolConstituent,SEC,pool constituent,True,1,1,363,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/SecuritiesPool,SEC,securities pool,True,1,1,357,0,2,0,2,0,1,2,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/ClassificationOfFinancialInstrumentsCodeScheme,SEC,classification of financial instruments code scheme,True,1,1,366,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/EuroclearClearstreamCommonCode,SEC,Euroclear Clearstream common code,True,1,1,393,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ExemptIssuer,SEC,exempt issuer,True,1,1,368,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/SecurityUnderwriter,SEC,security underwriter,True,1,1,379,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/IndividualInvestor,SEC,individual investor,True,1,1,358,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/TradingRestriction,SEC,trading restriction,True,1,1,355,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/AmortizingBond,SEC,amortizing bond,True,2,1,363,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondCoupon,SEC,bond coupon,True,2,1,369,2,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/FixedCouponTerms,SEC,fixed coupon terms,True,2,1,375,2,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/UnsecuredBond,SEC,unsecured bond,True,4,1,375,1,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PubliclyIssuedDebt,SEC,publicly issued debt,True,2,1,371,2,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/UnitizedFund,SEC,unitized fund,True,2,1,362,0,2,0,2,0,2,1,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/SettlementDateRule,SEC,settlement date rule,True,2,1,363,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/SecuritiesPoolConstituent,SEC,,False,1,1,352,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/Custodian,SEC,custodian,True,1,1,382,2,5,0,0,5,4,0,5.25
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ListedSecurityIdentifier,SEC,listed security identifier,True,3,1,420,0,4,1,0,3,3,2,5.75
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CallableBond,SEC,callable bond,True,3,1,380,1,1,0,1,0,1,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ConvertibleBond,SEC,convertible bond,True,3,1,374,0,2,0,2,0,2,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ExtraordinaryRedemptionProvision,SEC,extraordinary redemption provision,True,1,1,360,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/RateBasisConvention,SEC,rate basis convention,True,1,1,361,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/RedemptionPayment,SEC,redemption payment,True,1,1,355,1,2,0,2,0,2,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SecuredBond,SEC,secured bond,True,5,1,380,1,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/LeadArranger,SEC,lead arranger,True,1,1,380,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DistributedLoans/SyndicatedLoan,SEC,syndicated loan,True,1,1,373,0,3,0,3,0,3,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DetachmentPoint,SEC,detachment point,True,1,1,367,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/BankersAcceptance,SEC,bankers' acceptance,True,1,1,366,0,3,0,3,0,3,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/AdjustableRateDividend,SEC,adjustable rate dividend,True,1,1,373,1,2,0,2,0,2,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PricePerShare,SEC,price per share,True,1,1,360,0,3,0,3,0,3,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/NonprofitFund,SEC,nonprofit fund,True,1,1,360,0,3,0,3,0,2,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/UnitTrust,SEC,unit trust,True,1,1,355,0,3,0,3,0,2,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/OfferingStatement,SEC,offering statement,True,1,1,354,0,3,0,3,0,3,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/LegalHoldingRestriction,SEC,legal holding restriction,True,3,1,369,2,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CorporateBond,SEC,corporate bond,True,2,1,370,0,3,0,3,0,3,1,7.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/FullyIndexedInterestRate,SEC,fully-indexed interest rate,True,2,1,377,2,1,0,1,0,1,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/LegalFundStructure,SEC,legal fund structure,True,1,1,369,2,1,1,0,0,1,1,7.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/TradingDateRule,SEC,trading date rule,True,4,1,379,1,1,0,1,0,1,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondConversionTerms,SEC,bond conversion terms,True,1,1,367,3,1,0,1,0,1,1,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/IssuedDebt,SEC,issued debt,True,3,1,383,2,1,0,1,0,1,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/AttachmentPoint,SEC,attachment point,True,1,1,368,2,2,0,2,0,2,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/GlobalDepositaryReceipt,SEC,global depositary receipt,True,7,1,417,0,1,0,1,0,1,1,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ListedShare,SEC,listed share,True,1,1,361,2,2,0,2,0,2,1,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/HedgeFund,SEC,hedge fund,True,1,1,354,0,4,0,4,0,4,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/PensionFund,SEC,pension fund,True,1,1,355,0,4,0,4,0,4,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/PrivateEquityFund,SEC,private equity fund,True,1,1,357,1,3,0,3,0,3,2,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/EuropeanSecurities/EUSecuritiesRestrictions/BaselIIIDesignation,SEC,Basel III Designation,True,1,1,369,4,0,0,0,0,0,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/NationalSecuritiesIdentifyingNumberRegistry,SEC,National Securities Identifying Number registry,True,1,1,373,3,1,0,1,0,1,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariableCouponBond,SEC,variable coupon bond,True,4,1,378,1,2,0,2,0,2,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ZeroCouponBond,SEC,zero coupon bond,True,2,1,379,0,4,0,4,0,4,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/AssetBackedSecurity,SEC,asset-backed security,True,8,1,431,0,1,0,1,0,1,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ConvertibleSecurity,SEC,convertible security,True,6,1,395,0,2,0,2,0,2,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondAmortizationPaymentTerms,SEC,bond amortization payment terms,True,3,1,390,4,0,0,0,0,0,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/PartialCall,SEC,partial call,True,1,1,353,0,5,0,5,0,5,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/PartialRedemptionAllocationConvention,SEC,partial redemption allocation convention,True,1,1,365,4,1,0,1,0,1,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/CallSchedule,SEC,call schedule,True,1,1,371,1,4,0,4,0,4,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/DividendDistributionMethod,SEC,dividend distribution method,True,1,1,363,4,1,0,1,0,1,1,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/NilPaidShare,SEC,nil paid share,True,9,1,453,0,1,0,1,0,1,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/OrdinaryDividend,SEC,ordinary dividend,True,1,1,390,4,1,0,1,0,1,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/FinancialInstrumentClassificationScheme,SEC,financial instrument classification scheme,True,3,1,393,4,0,0,0,0,0,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DebtPoolStatisticalMeasure,SEC,debt pool statistical measure,True,10,1,438,1,0,0,0,0,0,0,11.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/CollectiveInvestmentVehicle,SEC,,False,1,1,352,0,3,0,3,0,2,1,11.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/TreasuryBill,SEC,treasury bill,True,1,1,370,0,6,0,6,0,4,1,12.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/FullyPaidShare,SEC,fully paid share,True,9,1,453,0,2,0,2,0,2,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PartiallyPaidShare,SEC,partially paid share,True,9,1,453,0,2,0,2,0,1,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/SharePaymentStatus,SEC,share payment status,True,1,1,366,5,1,0,1,0,1,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentificationIndividuals/FinancialInstrumentGlobalIdentifier,SEC,financial instrument global identifier,True,1,1,386,1,5,0,5,0,3,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/InstitutionalInvestor,SEC,institutional investor,True,1,1,359,0,6,0,6,0,6,1,12.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/SecurityRegistry,SEC,security registry,True,2,1,396,4,2,0,2,0,2,0,13.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/PublicOffering,SEC,public offering,True,2,1,379,0,6,0,6,0,6,0,13.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/NotificationProvision,SEC,notification provision,True,3,1,384,3,3,0,3,0,2,1,14.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/ExerciseTerms,SEC,exercise terms,True,5,1,408,1,4,0,4,0,2,2,14.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/TickerSymbol,SEC,ticker symbol,True,1,1,367,0,7,0,7,0,4,4,14.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/StructuredFinanceInstrument,SEC,structured finance instrument,True,5,1,412,0,17,0,4,13,11,2,15.25
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondPrincipalRepaymentTerms,SEC,bond principal repayment terms,True,5,1,411,6,0,0,0,0,0,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/USTreasurySecurity,SEC,U.S. Treasury security,True,5,1,398,0,6,0,6,0,4,1,16.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/VariableIncomeBond,SEC,variable income bond,True,9,1,426,1,3,0,3,0,3,1,16.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundUnit,SEC,fund unit,True,3,1,386,2,5,0,5,0,5,2,16.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/NationalSecurityIdentificationScheme,SEC,national security identification scheme,True,1,1,374,5,3,0,3,0,3,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/FinancialInstrumentShortName,SEC,financial instrument short name,True,1,1,385,4,4,0,4,0,3,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/OfferingDocument,SEC,offering document,True,4,1,410,3,10,0,3,7,8,3,16.75
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/VariableIncomeSecurity,SEC,variable income security,True,10,1,431,1,3,0,3,0,3,1,17.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/EquityRedemptionProvision,SEC,equity redemption provision,True,2,1,411,8,0,0,0,0,0,0,17.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/DebtOffering,SEC,debt offering,True,1,1,418,9,0,0,0,0,0,0,18.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/AmericanDepositaryReceiptLevel,SEC,American depositary receipt level,True,1,1,374,5,4,0,4,0,4,0,18.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/VotingRight,SEC,voting right,True,1,1,358,0,9,0,9,0,7,4,18.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ProprietarySecurityIdentificationScheme,SEC,proprietary security identification scheme,True,1,1,370,9,0,0,0,0,0,0,18.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/CallEvent,SEC,call event,True,4,1,371,2,6,0,6,0,6,0,19.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/BillOfExchange,SEC,bill of exchange,True,2,1,405,2,7,0,7,0,5,3,19.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/CouponPaymentTerms,SEC,coupon payment terms,True,5,1,423,8,0,0,0,0,0,0,20.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/PrivateFund,SEC,private fund,True,7,1,412,0,7,0,7,0,3,5,20.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/NationalNumberingAgency,SEC,national numbering agency,True,1,1,381,5,5,0,5,0,5,0,20.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ConversionTerms,SEC,conversion terms,True,3,1,397,6,3,0,3,0,2,3,20.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/ProprietarySecurityIdentifier,SEC,proprietary security identifier,True,8,1,551,2,6,1,3,2,4,3,20.5
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/SovereignDebtInstrument,SEC,sovereign debt instrument,True,9,1,433,1,6,0,6,0,4,1,22.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/MutualFund,SEC,mutual fund,True,1,1,356,1,10,0,10,0,10,0,22.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/SecurityForm,SEC,security form,True,1,1,373,7,4,0,4,0,3,4,22.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredDividend,SEC,preferred dividend,True,4,1,427,7,4,0,4,0,4,1,25.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/RelativePrice,SEC,relative price,True,1,1,367,7,6,0,6,0,3,0,26.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/DebtPool,SEC,debt pool,True,6,1,433,7,4,0,4,0,3,0,27.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/NationalSecuritiesIdentifyingNumber,SEC,National Securities Identifying Number,True,4,1,464,4,11,1,7,3,10,2,28.75
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/MunicipalBond,SEC,municipal bond,True,8,1,402,6,5,0,5,0,5,0,29.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/RedemptionEvent,SEC,redemption event,True,7,1,393,5,8,0,8,0,8,0,32.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/DepositaryReceipts/AmericanDepositaryReceipt,SEC,American depositary receipt,True,5,1,402,1,13,0,13,0,8,0,32.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/ListedSecurity,SEC,listed security,True,3,1,406,8,7,0,7,0,6,5,32.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/Listing,SEC,listing,True,1,1,458,11,29,1,0,28,20,15,32.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PrescriptiveEvent,SEC,prescriptive event,True,9,1,406,6,8,0,8,0,8,0,36.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/PutFeature,SEC,put feature,True,1,1,382,8,10,0,10,0,8,2,36.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/OpenEndInvestment,SEC,open-end investment,True,4,1,378,1,16,0,16,0,14,0,37.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/SecurityRegistryEntry,SEC,security registry entry,True,3,1,486,13,29,1,0,28,20,15,38.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/SecuritiesRegulation,SEC,securities regulation,True,2,1,392,9,10,0,10,0,10,0,39.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/TradedShortTermDebt/MoneyMarketInstrument,SEC,money market instrument,True,6,1,456,2,17,0,17,0,11,6,43.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/CallFeature,SEC,call feature,True,4,1,413,15,6,0,6,0,5,1,45.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/InstrumentPool,SEC,instrument pool,True,8,1,464,10,9,0,9,0,5,3,45.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/SecurityIdentificationScheme,SEC,security identification scheme,True,4,1,429,14,8,0,8,0,5,0,47.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/FinancialInstrumentClassificationCode,SEC,financial instrument classification code,True,1,1,393,25,0,0,0,0,0,0,50.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIdentification/FinancialInstrumentIdentificationScheme,SEC,financial instrument identification scheme,True,5,1,438,15,8,0,8,0,5,0,50.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/SecuritiesOffering,SEC,securities offering,True,7,1,535,14,8,0,8,0,8,1,50.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/ExerciseConventions/ExerciseConvention,SEC,exercise convention,True,1,1,361,5,18,8,10,0,6,11,54.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/RedeemablePreferredShareWithExtendableRedemptionDate,SEC,redeemable preferred share with extendable redemption date,True,1,1,554,28,0,0,0,0,0,0,56.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/RetractablePreferredShareWithExtendableRedemptionDate,SEC,retractable preferred share with extendable redemption date,True,1,1,554,28,0,0,0,0,0,0,56.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesRestrictions/SecuritiesRestriction,SEC,securities restriction,True,6,1,425,8,17,13,4,0,4,17,68.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesClassification/FinancialInstrumentClassifier,SEC,financial instrument classifier,True,5,1,473,36,5,0,5,0,5,0,86.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/Dividend,SEC,dividend,True,8,1,489,12,216,0,5,211,194,5,93.75
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/RedeemablePreferredShareWithExtendableMaturityDate,SEC,redeemable preferred share with extendable maturity date,True,1,1,750,56,0,0,0,0,0,0,112.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/RetractablePreferredShareWithExtendableMaturityDate,SEC,retractable preferred share with extendable maturity date,True,1,1,758,56,0,0,0,0,0,0,112.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredShareWithFixedMaturityDate,SEC,preferred share with fixed maturity date,True,3,1,777,57,0,0,0,0,0,0,116.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/RedeemablePreferredShare,SEC,redeemable preferred share,True,3,1,1355,140,0,0,0,0,0,0,282.0
+https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/RetractablePreferredShare,SEC,retractable preferred share,True,5,1,1373,140,0,0,0,0,0,0,284.0

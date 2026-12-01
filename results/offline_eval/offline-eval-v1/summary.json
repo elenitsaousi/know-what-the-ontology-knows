@@ -1,0 +1,322 @@
+{
+  "run": "offline-eval-v1",
+  "created_at": "2026-10-09T10:08:01.403078+00:00",
+  "code_version": {
+    "commit": "9afcd1913e94ac5e461e822733e88523298fcd23",
+    "tag": "offline-eval-v1",
+    "dirty": false
+  },
+  "versions": {
+    "rdflib": "7.1.4",
+    "owlrl": "7.1.4",
+    "python": "3.14.0"
+  },
+  "frozen": {
+    "k": 3,
+    "threshold": 0.0
+  },
+  "prereg": "docs/offline_eval_prereg.md",
+  "prereg_sha256": "72f4ca30a7e06d916cc3ff1000553e0534aa5bef94e6b8d115f2e689eac493b3",
+  "evaluation_set": "docs/offline_eval_set.json",
+  "evaluation_set_sha256": "121fe50b9fda0c01e98ac6884d77f1f82c6a1c3d1975dfbc43dae81b64a53ce2",
+  "sources": [
+    {
+      "name": "saref",
+      "ontology": "SAREF",
+      "root": "data/saref",
+      "candidates": "results/candidates-saref.csv",
+      "original_registry": "results/registry-saref"
+    },
+    {
+      "name": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "LOAN",
+      "lobe": "LOAN",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/",
+      "packaging_note": "FIBO release 20261001 (the release used for Table 2), repackaged without fibo/etc/ (non-ontology UML/Sparx sources); the original archive hash does not apply",
+      "candidates": "results/candidates-fibo-loan-20261001.csv",
+      "original_registry": "results/registry-fibo-loan-20261001"
+    }
+  ],
+  "valid": true,
+  "roots": 414,
+  "errors": [],
+  "results": {
+    "pooled": {
+      "i_beats_baselines": {
+        "passed": true,
+        "tests": {
+          "lobe_majority": {
+            "difference": 0.2235641438539989,
+            "ci_low": 0.17045208738914125,
+            "ci_high": 0.2774020397208803,
+            "samples": 10000
+          },
+          "nearest_k1": {
+            "difference": 0.05791887125220457,
+            "ci_low": 0.02153316106804476,
+            "ci_high": 0.09447693307342431,
+            "samples": 10000
+          }
+        }
+      },
+      "ii_monotone_bins": {
+        "passed": false,
+        "testable": true,
+        "bins": [
+          {
+            "min_confidence": 0.3333333333333333,
+            "max_confidence": 0.3333333333333333,
+            "n": 176,
+            "mean_confidence": 0.3333333333333333,
+            "precision": 0.23863636363636365
+          },
+          {
+            "min_confidence": 0.6666666666666666,
+            "max_confidence": 0.6666666666666666,
+            "n": 179,
+            "mean_confidence": 0.6666666666666666,
+            "precision": 0.5418994413407822
+          },
+          {
+            "min_confidence": 1.0,
+            "max_confidence": 1.0,
+            "n": 50,
+            "mean_confidence": 1.0,
+            "precision": 0.42
+          }
+        ]
+      },
+      "iii_coverage": {
+        "covered": 405,
+        "roots": 414,
+        "coverage": 0.9782608695652174
+      },
+      "verdict": "negative result"
+    },
+    "FIBO": {
+      "i_beats_baselines": {
+        "passed": false,
+        "tests": {
+          "lobe_majority": {
+            "difference": 0.3132530120481928,
+            "ci_low": 0.20481927710843373,
+            "ci_high": 0.42168674698795183,
+            "samples": 10000
+          },
+          "nearest_k1": {
+            "difference": -0.04178740277565962,
+            "ci_low": -0.12153614457831324,
+            "ci_high": 0.03837572512271309,
+            "samples": 10000
+          }
+        }
+      },
+      "ii_monotone_bins": {
+        "passed": false,
+        "testable": true,
+        "bins": [
+          {
+            "min_confidence": 0.3333333333333333,
+            "max_confidence": 0.3333333333333333,
+            "n": 38,
+            "mean_confidence": 0.3333333333333333,
+            "precision": 0.3684210526315789
+          },
+          {
+            "min_confidence": 0.6666666666666666,
+            "max_confidence": 1.0,
+            "n": 45,
+            "mean_confidence": 0.7481481481481481,
+            "precision": 0.28888888888888886
+          }
+        ]
+      },
+      "iii_coverage": {
+        "covered": 83,
+        "roots": 83,
+        "coverage": 1.0
+      },
+      "verdict": "negative result"
+    },
+    "SAREF": {
+      "i_beats_baselines": {
+        "passed": true,
+        "tests": {
+          "lobe_majority": {
+            "difference": 0.20156311572310523,
+            "ci_low": 0.1388886290722363,
+            "ci_high": 0.26316826481019306,
+            "samples": 10000
+          },
+          "nearest_k1": {
+            "difference": 0.08463019412802825,
+            "ci_low": 0.04487093153759819,
+            "ci_high": 0.12546551801498634,
+            "samples": 10000
+          }
+        }
+      },
+      "ii_monotone_bins": {
+        "passed": false,
+        "testable": true,
+        "bins": [
+          {
+            "min_confidence": 0.3333333333333333,
+            "max_confidence": 0.3333333333333333,
+            "n": 138,
+            "mean_confidence": 0.3333333333333333,
+            "precision": 0.2028985507246377
+          },
+          {
+            "min_confidence": 0.6666666666666666,
+            "max_confidence": 0.6666666666666666,
+            "n": 145,
+            "mean_confidence": 0.6666666666666666,
+            "precision": 0.593103448275862
+          },
+          {
+            "min_confidence": 1.0,
+            "max_confidence": 1.0,
+            "n": 39,
+            "mean_confidence": 1.0,
+            "precision": 0.48717948717948717
+          }
+        ]
+      },
+      "iii_coverage": {
+        "covered": 322,
+        "roots": 331,
+        "coverage": 0.972809667673716
+      },
+      "verdict": "negative result"
+    }
+  },
+  "per_lobe": {
+    "FIBO/LOAN": {
+      "analogical": 0.3253012048192771,
+      "lobe_majority": 0.012048192771084338,
+      "nearest_k1": 0.3670886075949367,
+      "random_parent": 0.012048192771084338,
+      "roots": 83
+    },
+    "SAREF/CORE": {
+      "analogical": 0.42857142857142855,
+      "lobe_majority": 0.0,
+      "nearest_k1": 0.5,
+      "random_parent": 0.2857142857142857,
+      "roots": 7
+    },
+    "SAREF/SAREF4AGRI": {
+      "analogical": 0.42105263157894735,
+      "lobe_majority": 0.3157894736842105,
+      "nearest_k1": 0.29411764705882354,
+      "random_parent": null,
+      "roots": 19
+    },
+    "SAREF/SAREF4AUTO": {
+      "analogical": 0.5588235294117647,
+      "lobe_majority": 0.3611111111111111,
+      "nearest_k1": 0.3333333333333333,
+      "random_parent": 0.05555555555555555,
+      "roots": 36
+    },
+    "SAREF/SAREF4BLDG": {
+      "analogical": 0.29545454545454547,
+      "lobe_majority": 0.35555555555555557,
+      "nearest_k1": 0.24390243902439024,
+      "random_parent": 0.06666666666666667,
+      "roots": 45
+    },
+    "SAREF/SAREF4CITY": {
+      "analogical": 0.0,
+      "lobe_majority": 0.0,
+      "nearest_k1": 0.0,
+      "random_parent": 0.25,
+      "roots": 8
+    },
+    "SAREF/SAREF4EHAW": {
+      "analogical": 0.4375,
+      "lobe_majority": 0.0,
+      "nearest_k1": 0.23076923076923078,
+      "random_parent": 0.1875,
+      "roots": 16
+    },
+    "SAREF/SAREF4ENER": {
+      "analogical": 0.4857142857142857,
+      "lobe_majority": 0.0,
+      "nearest_k1": 0.3103448275862069,
+      "random_parent": 0.0,
+      "roots": 38
+    },
+    "SAREF/SAREF4ENVI": {
+      "analogical": 0.48,
+      "lobe_majority": 0.28,
+      "nearest_k1": 0.38095238095238093,
+      "random_parent": 0.08,
+      "roots": 50
+    },
+    "SAREF/SAREF4GRID": {
+      "analogical": 0.6,
+      "lobe_majority": 0.16,
+      "nearest_k1": 0.5882352941176471,
+      "random_parent": 0.08,
+      "roots": 25
+    },
+    "SAREF/SAREF4INMA": {
+      "analogical": 0.2777777777777778,
+      "lobe_majority": 0.3157894736842105,
+      "nearest_k1": 0.3333333333333333,
+      "random_parent": 0.10526315789473684,
+      "roots": 19
+    },
+    "SAREF/SAREF4LIFT": {
+      "analogical": 0.3157894736842105,
+      "lobe_majority": 0.3684210526315789,
+      "nearest_k1": 0.26666666666666666,
+      "random_parent": 0.0,
+      "roots": 19
+    },
+    "SAREF/SAREF4WATR": {
+      "analogical": 0.3548387096774194,
+      "lobe_majority": 0.0,
+      "nearest_k1": 0.39285714285714285,
+      "random_parent": 0.06451612903225806,
+      "roots": 31
+    },
+    "SAREF/SAREF4WEAR": {
+      "analogical": 0.3125,
+      "lobe_majority": 0.2222222222222222,
+      "nearest_k1": 0.2727272727272727,
+      "random_parent": 0.0,
+      "roots": 18
+    }
+  },
+  "failure_samples": {
+    "FIBO": [
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/Mortgage",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCardAccount",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TargetIndicatorValue",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/IssuingFinancialInstitution",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/GuaranteedLoan",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationValue",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CommercialLoans/CommercialLoan",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ThreeDigitVerificationCodeValue",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCardProduct",
+      "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ConsumerCreditCardAgreement"
+    ],
+    "SAREF": [
+      "https://saref.etsi.org/saref4envi/CommunicationInterface",
+      "https://saref.etsi.org/saref4envi/Journey",
+      "https://saref.etsi.org/saref4agri/Platform",
+      "https://saref.etsi.org/saref4city/Facility",
+      "https://saref.etsi.org/saref4grid/SelectiveAccess",
+      "https://saref.etsi.org/saref4grid/GetOperationOutput",
+      "https://saref.etsi.org/saref4envi/FinalWaste",
+      "https://saref.etsi.org/saref4ehaw/User",
+      "https://saref.etsi.org/saref4grid/GetOperationDataOutput",
+      "https://saref.etsi.org/saref4ener/OperationMode"
+    ]
+  }
+}

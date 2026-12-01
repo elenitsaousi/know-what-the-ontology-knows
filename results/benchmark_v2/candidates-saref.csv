@@ -1,0 +1,492 @@
+root,lobe,label,has_definition,subtree_size,lobes_spanned,removed_triples,collateral_subjects,residual_literals,residual_identifier,residual_phrase,residual_word,residual_subjects,residual_in_header,score
+https://saref.etsi.org/saref4agri/EatingActivitySensor,SAREF4AGRI,Eating activity sensor,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/FarmHolding,SAREF4AGRI,Farm holding,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/Farmer,SAREF4AGRI,Farmer,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/MilkingSensor,SAREF4AGRI,Milking sensor,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/MovementActivitySensor,SAREF4AGRI,Movement activity sensor,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/Pluviometer,SAREF4AGRI,Pluviometer,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/SoilTensiometer,SAREF4AGRI,Soil tensiometer,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/WateringGun,SAREF4AGRI,Watering gun,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/WateringSystem,SAREF4AGRI,Watering system,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/WateringValve,SAREF4AGRI,Watering valve,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/WeatherStation,SAREF4AGRI,Weather station,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4agri/WeightSensor,SAREF4AGRI,Weight sensor,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/AcousticSensor,SAREF4AUTO,acoustic sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/ClusterBreakup,SAREF4AUTO,Cluster Breakup,True,1,1,40,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/ClusterJoin,SAREF4AUTO,Cluster Join,True,1,1,36,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/ClusterLeave,SAREF4AUTO,Cluster Leave,True,1,1,40,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/ConfidenceValueAt95,SAREF4AUTO,Confidence Value at 95 %,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/DecimalProperty,SAREF4AUTO,DecimalProperty,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/InductionLoopSensor,SAREF4AUTO,inductionLoop sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/ItsAggregationSensor,SAREF4AUTO,itsAggregation Sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/LidarSensor,SAREF4AUTO,lidar sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/LocalAggregationSensor,SAREF4AUTO,localAggregation sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/MonovideoSensor,SAREF4AUTO,monovideo sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/NightvisionSensor,SAREF4AUTO,nightvision sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/PlatoonBreakup,SAREF4AUTO,Platoon Breakup,True,1,1,35,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/PlatoonJoin,SAREF4AUTO,Platoon Join,True,1,1,35,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/PlatoonLeave,SAREF4AUTO,Platoon Leave,True,1,1,35,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/PmdSensor,SAREF4AUTO,pmd sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/RadarSensor,SAREF4AUTO,radar sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/SphericalCameraSensor,SAREF4AUTO,sphericalCamera sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/StereovisionSensor,SAREF4AUTO,stereovision sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/TrafficManagementCentre,SAREF4AUTO,TrafficManagementCentre,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/UltrasonicSensor,SAREF4AUTO,ultrasonic sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4auto/UwbSensor,SAREF4AUTO,uwb sensor,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/Burner,SAREF4BLDG,Burner,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/CommunicationAppliance,SAREF4BLDG,Communication appliance,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/Condenser,SAREF4BLDG,Condenser,True,1,1,54,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/DuctSilencer,SAREF4BLDG,Duct silencer,True,1,1,66,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/ElectricAppliance,SAREF4BLDG,Electric appliance,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/ElectricFlowStorageDevice,SAREF4BLDG,Electric flow storage device,True,1,1,42,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/ElectricTimeControl,SAREF4BLDG,Electric time control,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/EvaporativeCooler,SAREF4BLDG,Evaporative cooler,True,1,1,46,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/FireSuppressionTerminal,SAREF4BLDG,Fire suppression terminal,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/FlowInstrument,SAREF4BLDG,Flow instrument,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/MedicalDevice,SAREF4BLDG,Medical device,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/ProtectiveDeviceTrippingUnit,SAREF4BLDG,Protective device tripping unit,True,1,1,34,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/SanitaryTerminal,SAREF4BLDG,Sanitary terminal,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/SolarDevice,SAREF4BLDG,Solar device,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4bldg/UnitaryControlElement,SAREF4BLDG,Unitary control element,True,1,1,30,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4city/CityObject,SAREF4CITY,City object,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4city/PublicAdministration,SAREF4CITY,Public administration,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ehaw/DailyActivity,SAREF4EHAW,Daily activity,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ehaw/FunctionalDevice,SAREF4EHAW,Functional device,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ehaw/HealthActuator,SAREF4EHAW,Health actuator,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ehaw/HealthWearable,SAREF4EHAW,Health wereable,True,1,1,28,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ehaw/NocturnalActivity,SAREF4EHAW,Nocturnal activity,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ehaw/ObservationCollectionExecution,SAREF4EHAW,Observation Collection Execution,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ener/ActuatorLevel,SAREF4ENER,Actuator level,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ener/EndInterruptionInstruction,SAREF4ENER,End Interruption Instruction,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ener/EndTimeDurationDescription,SAREF4ENER,End time duration Description,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ener/LoadControlStateData,SAREF4ENER,Load control state data,True,1,1,76,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ener/ScheduleInstruction,SAREF4ENER,Schedule Instruction,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4ener/StartInterruptionInstruction,SAREF4ENER,Start Interruption Instruction,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/AnaerobicDigester,SAREF4ENVI,Anaerobic digester,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/CollectionOfBuildings,SAREF4ENVI,Collection of buildings,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/CompostBin,SAREF4ENVI,Compost bin,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/Disassembler,SAREF4ENVI,Disassembler,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/IncineratorWithRecovery,SAREF4ENVI,Incinerator with recovery,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/IncineratorWithoutRecovery,SAREF4ENVI,Incinerator without recovery,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/LandfillWithRecovery,SAREF4ENVI,Landfill with recovery,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/LandfillWithoutRecovery,SAREF4ENVI,Landfill without recovery,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/Sorter,SAREF4ENVI,Sorter,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/VermicompostBin,SAREF4ENVI,Vermicompost bin,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4envi/WasteProcessingOrganisation,SAREF4ENVI,Waste processing organisation,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4grid/GetOperationPropertyInput,SAREF4GRID,Get Operation Property Input,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4grid/RegularDayProfile,SAREF4GRID,Regular Day Profile,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4grid/SetOperationObisInput,SAREF4GRID,Set Operation Obis Input,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4grid/SetOperationObjectInput,SAREF4GRID,Set Operation Object Input,True,1,1,35,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/AlarmSignal,SAREF4LIFT,Alarm Signal,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/DirectCurrentConnectionPoint,SAREF4LIFT,Direct Current Connection Point,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/ElectricalDevice,SAREF4LIFT,Electrical device,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/FaultSignal,SAREF4LIFT,Fault signal,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/HydraulicDevice,SAREF4LIFT,Hydraulic device,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/SinglePhaseConnectionPoint,SAREF4LIFT,Single Phase Connection Point,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/SmartLiftInstallationFaultState,SAREF4LIFT,Smart lift installation fault state,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/StatisticSignal,SAREF4LIFT,Statistic signal,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/StatusSignal,SAREF4LIFT,Status signal,True,1,1,31,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4lift/ThreePhaseConnectionPoint,SAREF4LIFT,Three-Phase Connection Point,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/Aquifer,SAREF4WATR,Aquifer,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/Estuary,SAREF4WATR,Estuary,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/FireHydrant,SAREF4WATR,Fire hydrant,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/GaugingStation,SAREF4WATR,Gauging station,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/Glacier,SAREF4WATR,Glacier,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/HydroelectricPowerPlant,SAREF4WATR,Hydroelectric power plant,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/Lagoon,SAREF4WATR,Lagoon,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/Pit,SAREF4WATR,Pit,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/StorageInfrastructure,SAREF4WATR,Storage infrastructure,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4watr/Vent,SAREF4WATR,Vent,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/CommunicatingFunction,SAREF4WEAR,Communicating function,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/ControllingFunction,SAREF4WEAR,Controlling function,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/ElectricalSafetyProperty,SAREF4WEAR,Electrical safety property,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/EnvironmentProperty,SAREF4WEAR,Environment property,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/FabricWearable,SAREF4WEAR,Fabric wearable,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/MemoryStorage,SAREF4WEAR,Memory storage,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/NavigatingFunction,SAREF4WEAR,Navigating function,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4wear/TextileBasedSensor,SAREF4WEAR,Textile-based sensor,True,1,1,27,0,0,0,0,0,0,0,0.0
+https://saref.etsi.org/saref4city/District,SAREF4CITY,District,True,1,1,27,0,1,0,0,1,1,0,0.25
+https://saref.etsi.org/saref4watr/Manhole,SAREF4WATR,Manhole,True,1,1,28,0,1,0,0,1,1,0,0.25
+https://saref.etsi.org/saref4watr/Ocean,SAREF4WATR,Ocean,True,1,1,27,0,1,0,0,1,1,0,0.25
+https://saref.etsi.org/saref4watr/Reservoir,SAREF4WATR,Reservoir,True,1,1,27,0,1,0,0,1,1,0,0.25
+https://saref.etsi.org/saref4agri/Thermometer,SAREF4AGRI,Thermometer,True,1,1,27,0,2,0,0,2,2,0,0.5
+https://saref.etsi.org/saref4bldg/Interceptor,SAREF4BLDG,Interceptor,True,1,1,62,0,2,0,0,2,2,0,0.5
+https://saref.etsi.org/saref4city/Country,SAREF4CITY,Country,True,1,1,27,0,2,0,0,2,2,0,0.5
+https://saref.etsi.org/saref4envi/House,SAREF4ENVI,House,True,1,1,27,0,3,0,0,3,2,0,0.75
+https://saref.etsi.org/saref4watr/Lake,SAREF4WATR,Lake,True,1,1,27,0,3,0,0,3,3,0,0.75
+https://saref.etsi.org/saref4watr/River,SAREF4WATR,River,True,1,1,27,0,3,0,0,3,3,0,0.75
+https://saref.etsi.org/saref4watr/Sea,SAREF4WATR,Sea,True,1,1,27,0,3,0,0,3,3,1,0.75
+https://saref.etsi.org/saref4auto/RoadSideActuator,SAREF4AUTO,RoadSideActuator,True,2,1,34,0,0,0,0,0,0,0,1.0
+https://saref.etsi.org/saref4bldg/Boiler,SAREF4BLDG,Boiler,True,1,1,66,0,4,0,0,4,4,0,1.0
+https://saref.etsi.org/saref4bldg/Controller,SAREF4BLDG,Controller,True,1,1,30,0,4,0,0,4,4,0,1.0
+https://saref.etsi.org/saref4bldg/Evaporator,SAREF4BLDG,Evaporator,True,1,1,54,0,4,0,0,4,4,0,1.0
+https://saref.etsi.org/saref4envi/ShieldedLamppost,SAREF4ENVI,Lamppost,True,1,1,46,0,4,0,0,4,4,0,1.0
+https://saref.etsi.org/saref4watr/MonitoringInfrastructure,SAREF4WATR,Monitoring infrastructure,True,2,1,31,0,0,0,0,0,0,0,1.0
+https://saref.etsi.org/saref4wear/NotifyingFunction,SAREF4WEAR,Notifying function,True,2,1,31,0,0,0,0,0,0,0,1.0
+https://saref.etsi.org/saref4wear/TextileBasedWearable,SAREF4WEAR,Textile-based wearable,True,2,1,31,0,0,0,0,0,0,0,1.0
+https://saref.etsi.org/saref4wear/Software,SAREF4WEAR,Software,True,1,1,27,0,5,0,0,5,4,0,1.25
+https://saref.etsi.org/saref4bldg/Coil,SAREF4BLDG,Coil,True,1,1,58,0,7,0,0,7,5,0,1.75
+https://saref.etsi.org/saref4bldg/Fan,SAREF4BLDG,Fan,True,1,1,62,0,7,0,0,7,7,0,1.75
+https://saref.etsi.org/saref4watr/Pipe,SAREF4WATR,Pipe,True,1,1,27,0,7,0,0,7,5,0,1.75
+https://saref.etsi.org/core/CommandExecution,CORE,Command Execution,True,1,1,37,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/core/OperationExecution,CORE,Operation Execution,True,1,1,31,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4auto/IndexedPropertyValue,SAREF4AUTO,Indexed Property Value,True,1,1,31,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4auto/RoadSideSensor,SAREF4AUTO,RoadSideSensor,True,1,1,30,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4auto/TrafficLightController,SAREF4AUTO,TrafficLight,True,1,1,27,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4bldg/ElectricGenerator,SAREF4BLDG,Electric generator,True,1,1,42,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4bldg/FlowMeter,SAREF4BLDG,Flow meter,True,1,1,30,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4bldg/SwitchingDevice,SAREF4BLDG,Switching device,True,1,1,30,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4city/AccessibilityConcept,SAREF4CITY,Accessibility concept,True,1,1,28,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4ehaw/HealthSensor,SAREF4EHAW,Health sensor,True,1,1,28,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4ener/GaussianDataPoint,SAREF4ENER,Gaussian data point,True,1,1,32,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4envi/AirEmissionKind,SAREF4ENVI,Air emission kind,True,1,1,28,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4envi/SharedResidentialBuilding,SAREF4ENVI,Shared residential building,True,1,1,27,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4envi/WastePreTreatmentDevice,SAREF4ENVI,Waste pre-treatment device,True,3,1,35,0,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4grid/ActionService,SAREF4GRID,Action Service,True,1,1,27,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4grid/GetOperationDataOutput,SAREF4GRID,Get Operation Data Output,True,1,1,32,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4grid/GetOperationObjectOutput,SAREF4GRID,Get Operation Object Output,True,1,1,32,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4grid/SetOperationDataInput,SAREF4GRID,Set Operation Data Input,True,1,1,36,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4grid/SetService,SAREF4GRID,Set Service,True,1,1,27,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4grid/SimpleActionOperationInput,SAREF4GRID,Simple Action Operation Input,True,1,1,32,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4inma/ProductionEquipmentFunction,SAREF4INMA,Production equipment function,True,1,1,32,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4inma/WorkCenter,SAREF4INMA,Work center,True,1,1,35,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4lift/SmartLiftCarService,SAREF4LIFT,Smart lift car service,True,1,1,27,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4lift/SmartLiftEdgeComponent,SAREF4LIFT,Smart Lift Edge Component,True,1,1,32,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4watr/ThresholdBasedTariff,SAREF4WATR,Threshold-based tariff,True,1,1,28,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4watr/TreatmentPlant,SAREF4WATR,Treatment plant,True,1,1,27,0,1,0,1,0,1,0,2.0
+https://saref.etsi.org/saref4wear/ElectricalProperty,SAREF4WEAR,Electrical property,True,1,1,28,1,0,0,0,0,0,0,2.0
+https://saref.etsi.org/saref4agri/Parcel,SAREF4AGRI,Parcel,True,1,1,35,1,2,0,0,2,2,0,2.5
+https://saref.etsi.org/saref4bldg/Damper,SAREF4BLDG,Damper,True,1,1,82,0,10,0,0,10,10,0,2.5
+https://saref.etsi.org/saref4bldg/Lamp,SAREF4BLDG,Lamp,True,1,1,54,0,10,0,0,10,8,0,2.5
+https://saref.etsi.org/saref4wear/Policy,SAREF4WEAR,Policy,True,1,1,27,1,2,0,0,2,1,0,2.5
+https://saref.etsi.org/saref4bldg/Outlet,SAREF4BLDG,Outlet,True,1,1,30,0,11,0,0,11,7,0,2.75
+https://saref.etsi.org/saref4ehaw/Helper,SAREF4EHAW,Helper,True,1,1,28,1,3,0,0,3,3,0,2.75
+https://saref.etsi.org/core/Actuation,CORE,Actuation,True,1,1,52,1,4,0,0,4,4,0,3.0
+https://saref.etsi.org/saref4agri/Crop,SAREF4AGRI,Crop,True,1,1,43,1,4,0,0,4,4,0,3.0
+https://saref.etsi.org/saref4bldg/AirToAirHeatRecovery,SAREF4BLDG,Air to air heat recovery,True,1,1,54,0,1,1,0,0,1,0,3.0
+https://saref.etsi.org/saref4bldg/Humidifier,SAREF4BLDG,Humidifier,True,1,1,46,0,1,1,0,0,1,0,3.0
+https://saref.etsi.org/saref4city/Neighbourhood,SAREF4CITY,Neighbourhood,True,1,1,27,0,1,1,0,0,1,0,3.0
+https://saref.etsi.org/saref4ener/ActuatorSwitch,SAREF4ENER,Actuator switch,True,1,1,27,0,1,1,0,0,1,0,3.0
+https://saref.etsi.org/saref4inma/IRDI,SAREF4INMA,IRDI,True,1,1,28,1,4,0,0,4,2,0,3.0
+https://saref.etsi.org/saref4lift/PossibleSmartLiftCarService,SAREF4LIFT,Possible Smart lift car service,True,2,1,44,1,0,0,0,0,0,0,3.0
+https://saref.etsi.org/saref4envi/Windrow,SAREF4ENVI,Windrow,True,1,1,27,0,2,1,0,1,1,0,3.25
+https://saref.etsi.org/saref4ehaw/Caregiver,SAREF4EHAW,Caregiver,True,1,1,28,1,6,0,0,6,6,0,3.5
+https://saref.etsi.org/saref4inma/Factory,SAREF4INMA,Factory,True,1,1,27,0,3,1,0,2,3,1,3.5
+https://saref.etsi.org/saref4inma/UUID,SAREF4INMA,UUID,True,1,1,28,1,6,0,0,6,3,0,3.5
+https://saref.etsi.org/saref4watr/Intake,SAREF4WATR,Intake,True,1,1,27,0,3,1,0,2,3,0,3.5
+https://saref.etsi.org/saref4watr/SourceAsset,SAREF4WATR,Source asset,True,4,1,39,0,3,0,0,3,3,0,3.75
+https://saref.etsi.org/saref4auto/StringProperty,SAREF4AUTO,StringProperty,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4bldg/ShadingDevice,SAREF4BLDG,Shading device,True,1,1,50,0,2,0,2,0,1,0,4.0
+https://saref.etsi.org/saref4bldg/SpaceHeater,SAREF4BLDG,Space heater,True,1,1,46,0,2,0,2,0,2,0,4.0
+https://saref.etsi.org/saref4bldg/TransportElement,SAREF4BLDG,Transport element,True,1,1,38,0,2,0,2,0,2,0,4.0
+https://saref.etsi.org/saref4ehaw/BanHub,SAREF4EHAW,BAN hub,True,1,1,28,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4ener/AlternativesGroup,SAREF4ENER,Alternatives group,True,1,1,65,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4ener/FailsafeState,SAREF4ENER,Fail-safe state,True,1,1,27,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4ener/PEBCInstruction,SAREF4ENER,Power Envelop Based Control Instruction,True,1,1,41,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4envi/NonResidentialBuilding,SAREF4ENVI,Non-residential building,True,1,1,27,0,2,0,2,0,1,0,4.0
+https://saref.etsi.org/saref4envi/SoilEmissionKind,SAREF4ENVI,Soil emission kind,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4envi/WasteDisposalFunction,SAREF4ENVI,Waste disposal function,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4envi/WasteDisposalTask,SAREF4ENVI,Waste disposal task,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4envi/WastePreTreatmentTask,SAREF4ENVI,Waste pre-treatment task,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4envi/WaterEmissionKind,SAREF4ENVI,Water emission kind,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4grid/ActionOperation,SAREF4GRID,Action Operation,True,1,1,27,0,2,0,2,0,2,0,4.0
+https://saref.etsi.org/saref4grid/EntryDescriptor,SAREF4GRID,Entry Descriptor,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4grid/RangeDescriptor,SAREF4GRID,Range Descriptor,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4grid/SpecialDayProfile,SAREF4GRID,Special Day Profile,True,1,1,32,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4inma/MaterialCategory,SAREF4INMA,Material category,True,1,1,34,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4lift/SmartLiftEdgeControlUnit,SAREF4LIFT,Smart Lift Edge Control Unit,True,1,1,32,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4lift/StatisticsObservation,SAREF4LIFT,Statistics Observation,True,1,1,34,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4watr/ConsumptionBasedTariff,SAREF4WATR,Consumption-based tariff,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4wear/BiometricProperty,SAREF4WEAR,Biometric property,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4wear/CrowdProperty,SAREF4WEAR,Crowd property,True,1,1,29,2,0,0,0,0,0,0,4.0
+https://saref.etsi.org/saref4wear/InBodyWearable,SAREF4WEAR,In-body wearable,True,1,1,37,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4wear/NearBodyWearable,SAREF4WEAR,Near-body wearable,True,1,1,37,1,1,0,1,0,1,0,4.0
+https://saref.etsi.org/saref4auto/RoadSideUnit,SAREF4AUTO,RoadSideUnit,True,1,1,27,0,3,0,2,1,3,0,4.25
+https://saref.etsi.org/saref4watr/SinkAsset,SAREF4WATR,Sink asset,True,5,1,43,0,3,0,0,3,3,1,4.75
+https://saref.etsi.org/saref4agri/AnimalGroup,SAREF4AGRI,Animal Group,True,1,1,39,1,1,1,0,0,1,0,5.0
+https://saref.etsi.org/saref4ener/FlexRequest,SAREF4ENER,Flex request,True,1,1,70,1,1,1,0,0,1,0,5.0
+https://saref.etsi.org/saref4ener/LoadControlEventData,SAREF4ENER,Load control event data,True,1,1,75,1,1,1,0,0,1,0,5.0
+https://saref.etsi.org/saref4envi/WasteDisposalDevice,SAREF4ENVI,Waste disposal device,True,4,1,39,0,1,0,1,0,1,0,5.0
+https://saref.etsi.org/saref4envi/Itinerary,SAREF4ENVI,Itinerary,True,1,1,37,2,5,0,0,5,4,0,5.25
+https://saref.etsi.org/saref4agri/Deployment,SAREF4AGRI,Deployment,True,1,1,43,0,11,1,0,10,8,0,5.5
+https://saref.etsi.org/saref4bldg/Engine,SAREF4BLDG,Engine,True,1,1,30,0,12,1,0,11,11,0,5.75
+https://saref.etsi.org/saref4bldg/Tank,SAREF4BLDG,Tank,True,1,1,62,0,12,1,0,11,11,0,5.75
+https://saref.etsi.org/saref4inma/Site,SAREF4INMA,Site,True,1,1,35,0,12,1,0,11,12,0,5.75
+https://saref.etsi.org/saref4watr/Tank,SAREF4WATR,Tank,True,1,1,27,0,12,1,0,11,11,0,5.75
+https://saref.etsi.org/saref4bldg/AudioVisualAppliance,SAREF4BLDG,Audio visual appliance,True,1,1,34,0,2,2,0,0,2,0,6.0
+https://saref.etsi.org/saref4bldg/CooledBeam,SAREF4BLDG,Cooled beam,True,1,1,90,0,3,0,3,0,3,0,6.0
+https://saref.etsi.org/saref4bldg/ElectricMotor,SAREF4BLDG,Electric motor,True,1,1,54,0,3,0,3,0,3,0,6.0
+https://saref.etsi.org/saref4bldg/ProtectiveDevice,SAREF4BLDG,Protective device,True,1,1,30,0,3,0,3,0,2,0,6.0
+https://saref.etsi.org/saref4city/KeyPerformanceIndicatorAssessment,SAREF4CITY,Key performance indicator assessment,True,1,1,67,1,2,0,2,0,2,0,6.0
+https://saref.etsi.org/saref4ehaw/ResponsibleParty,SAREF4EHAW,Responsible party,True,1,1,28,1,2,0,2,0,1,0,6.0
+https://saref.etsi.org/saref4ener/OMBCInstruction,SAREF4ENER,Operation Mode Based Control Instruction,True,1,1,27,0,2,2,0,0,2,0,6.0
+https://saref.etsi.org/saref4ener/PowerEnvelopeConsequenceType,SAREF4ENER,Power Envelope Consequence Type,True,1,1,30,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4envi/Neighbourhood,SAREF4ENVI,Neighbourhood,True,1,1,27,0,2,2,0,0,1,0,6.0
+https://saref.etsi.org/saref4envi/WasteTreatmentTask,SAREF4ENVI,Waste treatment task,True,1,1,30,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4grid/BreakerState,SAREF4GRID,Breaker State,True,1,1,42,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4grid/GetOperationOutput,SAREF4GRID,Get Operation Output,True,3,1,45,2,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4grid/PresetAdjustingTime,SAREF4GRID,Preset Adjusting Time,True,1,1,42,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4grid/QualityProperty,SAREF4GRID,Quality Property,True,1,1,30,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4grid/SetOperation,SAREF4GRID,Set Operation,True,1,1,31,0,3,0,3,0,3,0,6.0
+https://saref.etsi.org/saref4grid/SpecialDayEntry,SAREF4GRID,Special Day Entry,True,1,1,42,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4lift/NetworkAccess,SAREF4LIFT,Network Access,True,1,1,27,0,3,0,3,0,3,0,6.0
+https://saref.etsi.org/saref4watr/TimeBasedTariff,SAREF4WATR,Time-based tariff,True,1,1,30,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4wear/EmissionProperty,SAREF4WEAR,Emission property,True,1,1,30,3,0,0,0,0,0,0,6.0
+https://saref.etsi.org/saref4wear/LivingOrganism,SAREF4WEAR,Living organism,True,1,1,38,1,2,0,2,0,2,0,6.0
+https://saref.etsi.org/saref4wear/OnBodyWearable,SAREF4WEAR,On-body wearable,True,3,1,45,1,1,0,1,0,1,0,6.0
+https://saref.etsi.org/saref4auto/RoadSideEquipment,SAREF4AUTO,RoadSideEquipment,True,5,1,49,0,2,0,1,1,2,0,6.25
+https://saref.etsi.org/saref4ehaw/Patient,SAREF4EHAW,Patient,True,1,1,28,1,17,0,0,17,16,0,6.25
+https://saref.etsi.org/saref4envi/Composter,SAREF4ENVI,Composter,True,4,1,39,0,2,1,0,1,1,0,6.25
+https://saref.etsi.org/saref4watr/Channel,SAREF4WATR,Channel,True,1,1,27,0,3,2,0,1,2,0,6.25
+https://saref.etsi.org/saref4wear/Interface,SAREF4WEAR,Interface,True,1,1,27,1,17,0,0,17,11,0,6.25
+https://saref.etsi.org/saref4bldg/Chiller,SAREF4BLDG,Chiller,True,1,1,54,0,4,2,0,2,4,0,6.5
+https://saref.etsi.org/saref4bldg/Valve,SAREF4BLDG,Valve,True,1,1,50,0,16,1,0,15,12,0,6.75
+https://saref.etsi.org/saref4watr/Valve,SAREF4WATR,Valve,True,1,1,28,0,16,1,0,15,12,0,6.75
+https://saref.etsi.org/saref4bldg/Filter,SAREF4BLDG,Filter,True,1,1,82,0,6,2,0,4,5,0,7.0
+https://saref.etsi.org/saref4bldg/Transformer,SAREF4BLDG,Transformer,True,1,1,74,0,17,1,0,16,15,1,7.0
+https://saref.etsi.org/saref4ener/PowerSequenceElement,SAREF4ENER,Power sequence element,True,1,1,28,1,2,1,1,0,2,0,7.0
+https://saref.etsi.org/saref4envi/Depot,SAREF4ENVI,Depot,True,1,1,46,3,4,0,0,4,3,0,7.0
+https://saref.etsi.org/saref4inma/ProductionEquipmentCategory,SAREF4INMA,Production equipment category,True,1,1,43,2,1,1,0,0,1,0,7.0
+https://saref.etsi.org/saref4wear/WearerProperty,SAREF4WEAR,Wearer property,True,2,1,37,3,0,0,0,0,0,0,7.0
+https://saref.etsi.org/core/Appliance,CORE,Appliance,True,1,1,28,0,18,1,0,17,15,1,7.25
+https://saref.etsi.org/saref4bldg/FlowStorageDevice,SAREF4BLDG,Flow storage device,True,3,1,87,0,11,1,0,10,10,0,7.5
+https://saref.etsi.org/saref4agri/Platform,SAREF4AGRI,Platform,True,1,1,27,0,9,2,0,7,6,0,7.75
+https://saref.etsi.org/saref4bldg/Pump,SAREF4BLDG,Pump,True,1,1,66,0,9,2,0,7,8,0,7.75
+https://saref.etsi.org/saref4watr/Pump,SAREF4WATR,Pump,True,1,1,28,0,9,2,0,7,8,0,7.75
+https://saref.etsi.org/saref4auto/IntegerProperty,SAREF4AUTO,IntegerProperty,True,1,1,31,4,0,0,0,0,0,0,8.0
+https://saref.etsi.org/saref4bldg/HeatExchanger,SAREF4BLDG,Heat exchanger,True,1,1,30,0,4,0,4,0,4,0,8.0
+https://saref.etsi.org/saref4bldg/VibrationIsolator,SAREF4BLDG,Vibration isolator,True,1,1,50,0,4,0,4,0,4,0,8.0
+https://saref.etsi.org/saref4ehaw/CommunicationNetwork,SAREF4EHAW,Communication Network,True,1,1,29,1,3,0,3,0,3,0,8.0
+https://saref.etsi.org/saref4ener/DDBCInstruction,SAREF4ENER,Demand Driven Based Control Instruction,True,1,1,38,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4ener/FRBCInstruction,SAREF4ENER,Fill Rate Based Control Instruction,True,1,1,38,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4ener/FillLevelTargetProfileElement,SAREF4ENER,Fill level target profile element,True,1,1,39,2,2,0,2,0,1,0,8.0
+https://saref.etsi.org/saref4ener/FillRateProfile,SAREF4ENER,Fill rate control,True,1,1,39,2,2,0,2,0,2,0,8.0
+https://saref.etsi.org/saref4envi/PrimaryRawResourceKind,SAREF4ENVI,Primary raw resource kind,True,1,1,32,4,0,0,0,0,0,0,8.0
+https://saref.etsi.org/saref4envi/SecondaryRawResourceKind,SAREF4ENVI,Secondary raw resource kind,True,1,1,32,4,0,0,0,0,0,0,8.0
+https://saref.etsi.org/saref4envi/WasteCollectionVehicleKind,SAREF4ENVI,Waste collection vehicle kind,True,1,1,51,3,1,0,1,0,1,0,8.0
+https://saref.etsi.org/saref4grid/DaySchedule,SAREF4GRID,Day Scheduled,True,1,1,36,2,2,0,2,0,1,0,8.0
+https://saref.etsi.org/saref4grid/GetService,SAREF4GRID,Get Service,True,1,1,27,0,4,0,4,0,4,0,8.0
+https://saref.etsi.org/saref4grid/NetworkInterface,SAREF4GRID,Network Interface,True,1,1,32,2,2,0,2,0,1,0,8.0
+https://saref.etsi.org/saref4grid/SingleScheduledAction,SAREF4GRID,Single Scheduled Action,True,1,1,32,2,2,0,2,0,1,0,8.0
+https://saref.etsi.org/saref4inma/GTIN12ID,SAREF4INMA,GTIN12ID,True,1,1,28,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4inma/GTIN13ID,SAREF4INMA,GTIN13ID,True,1,1,28,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4inma/GTIN14ID,SAREF4INMA,GTIN14ID,True,1,1,28,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4inma/GTIN8ID,SAREF4INMA,GTIN18ID,True,1,1,28,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4inma/ItemCategory,SAREF4INMA,Item category,True,1,1,56,1,2,2,0,0,2,0,8.0
+https://saref.etsi.org/saref4lift/CarStopSpace,SAREF4LIFT,Door Space,True,1,1,39,2,2,0,2,0,2,0,8.0
+https://saref.etsi.org/saref4lift/DoorConnectionPoint,SAREF4LIFT,Door Connection Point,True,1,1,39,3,1,0,1,0,1,0,8.0
+https://saref.etsi.org/saref4watr/WaterMeter,SAREF4WATR,Water meter,True,1,1,49,1,3,0,3,0,2,0,8.0
+https://saref.etsi.org/saref4wear/EnvironmentalProperty,SAREF4WEAR,Environmental property,True,1,1,30,3,1,0,1,0,1,0,8.0
+https://saref.etsi.org/saref4city/City,SAREF4CITY,City,True,1,1,27,0,11,2,0,9,9,2,8.25
+https://saref.etsi.org/saref4agri/Farm,SAREF4AGRI,Farm,True,1,1,43,2,8,1,0,7,6,0,8.75
+https://saref.etsi.org/saref4city/Agent,SAREF4CITY,Agent,True,1,1,43,2,8,1,0,7,8,1,8.75
+https://saref.etsi.org/saref4envi/ResidentialBuilding,SAREF4ENVI,Residential building,True,3,1,35,0,6,0,3,3,3,0,8.75
+https://saref.etsi.org/saref4lift/ElectricalConnectionPoint,SAREF4LIFT,Electrical Conection Point,True,4,1,41,2,1,0,1,0,1,1,9.0
+https://saref.etsi.org/saref4watr/StorageAsset,SAREF4WATR,Storage asset,True,4,1,39,0,13,1,0,12,12,0,9.0
+https://saref.etsi.org/saref4envi/WasteTreatmentDevice,SAREF4ENVI,Waste treatment device,True,7,1,51,0,2,1,0,1,1,0,9.25
+https://saref.etsi.org/saref4ener/Timer,SAREF4ENER,Timer,True,1,1,31,4,6,0,0,6,4,0,9.5
+https://saref.etsi.org/saref4envi/Lamppost,SAREF4ENVI,Lamppost,True,1,1,57,3,4,1,0,3,4,0,9.75
+https://saref.etsi.org/saref4bldg/CoolingTower,SAREF4BLDG,Cooling tower,True,1,1,62,0,5,0,5,0,5,0,10.0
+https://saref.etsi.org/saref4ener/DemandDrivenProfile,SAREF4ENER,Demand driven control,True,1,1,40,3,2,0,2,0,2,0,10.0
+https://saref.etsi.org/saref4ener/FlexOffer,SAREF4ENER,Flex offer,True,1,1,69,2,2,2,0,0,2,1,10.0
+https://saref.etsi.org/saref4ener/InterruptionInstruction,SAREF4ENER,Interruption Instruction,True,3,1,37,2,2,0,2,0,2,0,10.0
+https://saref.etsi.org/saref4ener/PowerLimitProfile,SAREF4ENER,Power limit profile,True,1,1,31,4,1,0,1,0,1,0,10.0
+https://saref.etsi.org/saref4envi/WastePreTreatmentFunction,SAREF4ENVI,Waste pre-treatment function,True,1,1,32,5,0,0,0,0,0,0,10.0
+https://saref.etsi.org/saref4envi/WasteProducer,SAREF4ENVI,Waste producer,True,1,1,38,3,2,0,2,0,2,0,10.0
+https://saref.etsi.org/saref4grid/Firmware,SAREF4GRID,Firmware,True,1,1,42,4,8,0,0,8,4,0,10.0
+https://saref.etsi.org/saref4grid/Script,SAREF4GRID,Script,True,1,1,29,2,13,1,0,12,9,0,10.0
+https://saref.etsi.org/saref4grid/ScriptTable,SAREF4GRID,Script Table,True,1,1,28,2,3,0,3,0,2,0,10.0
+https://saref.etsi.org/saref4lift/Signal,SAREF4LIFT,Signal,True,5,1,60,1,16,0,0,16,14,0,10.0
+https://saref.etsi.org/saref4watr/EnvironmentalProperty,SAREF4WATR,Environmental property,True,1,1,31,4,1,0,1,0,1,0,10.0
+https://saref.etsi.org/saref4watr/WaterFlowProperty,SAREF4WATR,Water flow property,True,1,1,35,5,0,0,0,0,0,0,10.0
+https://saref.etsi.org/saref4watr/WaterKind,SAREF4WATR,Water kind,True,1,1,35,5,0,0,0,0,0,0,10.0
+https://saref.etsi.org/saref4bldg/Compressor,SAREF4BLDG,Compressor,True,1,1,58,0,9,3,0,6,8,0,10.5
+https://saref.etsi.org/saref4bldg/FlowTreatmentDevice,SAREF4BLDG,Flow treatment device,True,4,1,170,0,8,2,0,6,7,0,10.5
+https://saref.etsi.org/saref4auto/ConfidenceValue,SAREF4AUTO,Confidence Value,True,2,1,51,2,3,0,3,0,3,0,11.0
+https://saref.etsi.org/saref4ener/IncentiveTableSlot,SAREF4ENER,Incentive table slot,True,1,1,34,1,3,3,0,0,3,0,11.0
+https://saref.etsi.org/saref4ener/LeakageBehaviourElement,SAREF4ENER,Leakage behaviour element,True,1,1,40,3,2,1,1,0,1,0,11.0
+https://saref.etsi.org/saref4ener/PowerEnvelopeProfile,SAREF4ENER,Power envelope control,True,1,1,42,3,2,1,1,0,2,0,11.0
+https://saref.etsi.org/saref4envi/EmissionKind,SAREF4ENVI,Emission kind,True,4,1,44,4,0,0,0,0,0,0,11.0
+https://saref.etsi.org/saref4auto/AutomotiveDevice,SAREF4AUTO,Automotive Device,True,6,1,73,2,2,0,1,1,2,0,11.25
+https://saref.etsi.org/saref4envi/City,SAREF4ENVI,City,True,1,1,27,0,12,3,0,9,9,2,11.25
+https://saref.etsi.org/saref4city/Facility,SAREF4CITY,Facility,True,1,1,35,5,6,0,0,6,6,1,11.5
+https://saref.etsi.org/saref4envi/Journey,SAREF4ENVI,Journey,True,1,1,49,5,6,0,0,6,6,0,11.5
+https://saref.etsi.org/saref4ener/ContractualPowerLimit,SAREF4ENER,Contractual Power Limit,True,1,1,30,3,3,0,3,0,3,0,12.0
+https://saref.etsi.org/saref4ener/NominalPowerLimit,SAREF4ENER,Nominal Power Limit,True,1,1,30,3,3,0,3,0,3,0,12.0
+https://saref.etsi.org/saref4ener/ScopeType,SAREF4ENER,Scope Type,True,1,1,33,4,2,0,2,0,1,0,12.0
+https://saref.etsi.org/saref4envi/CommunicationInterface,SAREF4ENVI,Communication interface,True,1,1,35,1,5,0,5,0,3,0,12.0
+https://saref.etsi.org/saref4envi/LightPoint,SAREF4ENVI,Light point,True,1,1,57,3,3,0,3,0,2,0,12.0
+https://saref.etsi.org/saref4envi/PrimaryRawResource,SAREF4ENVI,Primary raw resource,True,1,1,62,3,3,0,3,0,2,0,12.0
+https://saref.etsi.org/saref4envi/WasteTreatmentFunction,SAREF4ENVI,Waste treatment function,True,1,1,33,6,0,0,0,0,0,0,12.0
+https://saref.etsi.org/saref4watr/WaterMeterProperty,SAREF4WATR,Water meter property,True,1,1,36,6,0,0,0,0,0,0,12.0
+https://saref.etsi.org/saref4watr/WaterUse,SAREF4WATR,Water use,True,1,1,35,6,0,0,0,0,0,0,12.0
+https://saref.etsi.org/saref4agri/Animal,SAREF4AGRI,Animal,True,1,1,58,1,30,1,0,29,24,0,12.25
+https://saref.etsi.org/saref4inma/MaterialBatch,SAREF4INMA,Material Batch,True,1,1,39,1,6,2,2,2,6,0,12.5
+https://saref.etsi.org/saref4ener/OperationModeProfile,SAREF4ENER,Operation mode control,True,1,1,41,2,3,3,0,0,3,0,13.0
+https://saref.etsi.org/saref4ener/PowerConstraint,SAREF4ENER,Power constraint,True,1,1,42,3,3,1,2,0,3,0,13.0
+https://saref.etsi.org/saref4wear/WearableProperty,SAREF4WEAR,Wearable property,True,4,1,47,5,0,0,0,0,0,0,13.0
+https://saref.etsi.org/saref4inma/Area,SAREF4INMA,Area,True,1,1,35,0,42,1,0,41,34,0,13.25
+https://saref.etsi.org/saref4inma/ItemBatch,SAREF4INMA,Item Batch,True,1,1,48,2,4,3,0,1,4,0,13.25
+https://saref.etsi.org/saref4agri/Soil,SAREF4AGRI,Soil,True,1,1,27,0,12,4,0,8,8,0,14.0
+https://saref.etsi.org/saref4auto/VRUCluster,SAREF4AUTO,VRU Cluster,True,1,1,59,3,4,0,4,0,4,0,14.0
+https://saref.etsi.org/saref4ener/FailsafePowerLimit,SAREF4ENER,Failsafe Power Limit,True,1,1,30,3,4,0,4,0,4,0,14.0
+https://saref.etsi.org/saref4ener/IncentiveTableProfile,SAREF4ENER,Incentive table based profile,True,1,1,56,4,2,2,0,0,2,0,14.0
+https://saref.etsi.org/saref4ener/PowerPlan,SAREF4ENER,Power plan,True,1,1,33,2,5,0,5,0,4,0,14.0
+https://saref.etsi.org/saref4ener/PowerSequenceStatus,SAREF4ENER,Power sequence status,True,1,1,33,6,1,0,1,0,1,0,14.0
+https://saref.etsi.org/saref4envi/ContainerKind,SAREF4ENVI,Container kind,True,1,1,49,6,1,0,1,0,1,0,14.0
+https://saref.etsi.org/saref4envi/FinalWaste,SAREF4ENVI,Final waste,True,1,1,58,4,3,0,3,0,3,0,14.0
+https://saref.etsi.org/saref4grid/ComplexActionOperationInput,SAREF4GRID,Complex Action Operation Input,True,3,1,65,6,0,0,0,0,0,0,14.0
+https://saref.etsi.org/saref4watr/BacterialProperty,SAREF4WATR,Bacterial property,True,1,1,34,7,0,0,0,0,0,0,14.0
+https://saref.etsi.org/saref4ehaw/Activity,SAREF4EHAW,Activity,True,3,1,36,2,23,1,0,22,20,1,14.5
+https://saref.etsi.org/saref4ener/PowerEnvelopeLimitType,SAREF4ENER,Power Envelope Limit Type,True,1,1,30,3,3,3,0,0,2,0,15.0
+https://saref.etsi.org/saref4ener/Role,SAREF4ENER,Role,True,1,1,30,3,25,1,0,24,21,0,15.0
+https://saref.etsi.org/saref4envi/WasteProcessingTask,SAREF4ENVI,Waste processing task,True,4,1,46,6,0,0,0,0,0,0,15.0
+https://saref.etsi.org/saref4watr/MicrobialProperty,SAREF4WATR,Microbial property,True,2,1,38,7,0,0,0,0,0,0,15.0
+https://saref.etsi.org/saref4ehaw/Ban,SAREF4EHAW,BAN,True,1,1,35,4,29,0,0,29,22,1,15.25
+https://saref.etsi.org/saref4envi/Emission,SAREF4ENVI,Emission,True,1,1,29,2,23,2,0,21,14,0,15.25
+https://saref.etsi.org/saref4bldg/TubeBundle,SAREF4BLDG,Tube bundle,True,1,1,74,0,8,0,8,0,8,0,16.0
+https://saref.etsi.org/saref4ehaw/BanApplicationTask,SAREF4EHAW,BAN application tasks,True,1,1,35,8,0,0,0,0,0,0,16.0
+https://saref.etsi.org/saref4ehaw/CommunicationInterface,SAREF4EHAW,Communication Interface,True,1,1,36,4,4,0,4,0,3,0,16.0
+https://saref.etsi.org/saref4ener/EventStateConsume,SAREF4ENER,Event state consume,True,1,1,55,7,1,0,1,0,1,0,16.0
+https://saref.etsi.org/saref4ener/EventStateProduce,SAREF4ENER,Event state produce,True,1,1,55,7,1,0,1,0,1,0,16.0
+https://saref.etsi.org/saref4ener/FillLevelTargetProfile,SAREF4ENER,Fill level target profile,True,1,1,29,2,6,0,6,0,3,0,16.0
+https://saref.etsi.org/saref4ener/IncentiveTableTier,SAREF4ENER,Incentive table tier,True,1,1,35,2,4,4,0,0,4,0,16.0
+https://saref.etsi.org/saref4ener/PowerRange,SAREF4ENER,Power range,True,1,1,29,2,5,2,3,0,4,0,16.0
+https://saref.etsi.org/saref4ener/ValueSource,SAREF4ENER,Value source,True,1,1,31,4,4,0,4,0,4,0,16.0
+https://saref.etsi.org/saref4ener/ValueTendency,SAREF4ENER,Value tendency,True,1,1,31,4,4,0,4,0,4,0,16.0
+https://saref.etsi.org/saref4envi/CommunicationProtocol,SAREF4ENVI,Communication protocol,True,1,1,35,1,7,0,7,0,5,0,16.0
+https://saref.etsi.org/saref4grid/SelectiveAccess,SAREF4GRID,Selective Access,True,3,1,40,5,2,0,2,0,1,0,16.0
+https://saref.etsi.org/saref4lift/SmartLiftGroup,SAREF4LIFT,Smart Lift Group,True,1,1,32,4,4,0,4,0,4,0,16.0
+https://saref.etsi.org/saref4inma/Item,SAREF4INMA,Item,True,1,1,57,1,24,3,0,21,21,1,16.25
+https://saref.etsi.org/saref4ener/LeakageBehaviour,SAREF4ENER,Leakage behaviour,True,1,1,29,2,6,1,5,0,3,0,17.0
+https://saref.etsi.org/saref4city/AdministrativeArea,SAREF4CITY,Administrative area,True,5,1,47,1,13,3,0,10,9,2,17.5
+https://saref.etsi.org/saref4auto/IndexedProperty,SAREF4AUTO,IndexedProperty,True,1,1,35,6,3,0,3,0,2,0,18.0
+https://saref.etsi.org/saref4ehaw/CommunicationProtocol,SAREF4EHAW,Communication protocol,True,1,1,31,3,6,0,6,0,5,0,18.0
+https://saref.etsi.org/saref4ener/InstructionStatus,SAREF4ENER,Instruction Status,True,1,1,35,8,1,0,1,0,1,0,18.0
+https://saref.etsi.org/saref4ener/OperationModeElement,SAREF4ENER,Operation Mode Element,True,1,1,54,5,3,2,1,0,2,0,18.0
+https://saref.etsi.org/saref4ener/PPBCInstruction,SAREF4ENER,Power Profile Based Control Instruction,True,5,1,48,5,2,0,2,0,2,0,18.0
+https://saref.etsi.org/saref4envi/DigitalRepresentation,SAREF4ENVI,Digital representation,True,1,1,29,3,6,0,6,0,5,0,18.0
+https://saref.etsi.org/saref4grid/EnergyAndPowerProperty,SAREF4GRID,Energy Power Property,True,1,1,36,9,0,0,0,0,0,0,18.0
+https://saref.etsi.org/saref4grid/GetOperation,SAREF4GRID,Get Operation,True,1,1,36,1,8,0,8,0,5,0,18.0
+https://saref.etsi.org/saref4inma/Size,SAREF4INMA,Size,True,1,1,32,1,32,3,0,29,21,0,18.25
+https://saref.etsi.org/saref4ener/EnergyConstraint,SAREF4ENER,Energy Constraint,True,1,1,49,5,4,1,3,0,4,0,19.0
+https://saref.etsi.org/saref4ener/PowerSequenceContainer,SAREF4ENER,Power profile container,True,1,1,32,5,4,1,3,0,3,0,19.0
+https://saref.etsi.org/saref4ener/RoleType,SAREF4ENER,Role Type,True,1,1,30,4,4,3,1,0,4,0,19.0
+https://saref.etsi.org/saref4wear/User,SAREF4WEAR,User,True,1,1,28,1,60,1,0,59,56,0,19.75
+https://saref.etsi.org/core/UnitOfMeasure,CORE,Unit of measure,True,1,1,36,4,5,2,3,0,4,2,20.0
+https://saref.etsi.org/saref4bldg/Actuator,SAREF4BLDG,Actuator,True,1,1,31,0,25,5,0,20,21,2,20.0
+https://saref.etsi.org/saref4city/PublicService,SAREF4CITY,Public service,True,1,1,46,3,7,0,7,0,6,0,20.0
+https://saref.etsi.org/saref4ener/EventActionConsume,SAREF4ENER,Event action consume,True,1,1,64,8,2,0,2,0,2,0,20.0
+https://saref.etsi.org/saref4ener/EventActionProduce,SAREF4ENER,Event action produce,True,1,1,64,8,2,0,2,0,2,0,20.0
+https://saref.etsi.org/saref4ener/LoadControlEventState,SAREF4ENER,Load control event state ,True,3,1,91,7,2,0,2,0,2,0,20.0
+https://saref.etsi.org/saref4grid/ActivityCalendar,SAREF4GRID,Activity Calendar,True,1,1,45,7,3,0,3,0,2,0,20.0
+https://saref.etsi.org/saref4envi/WasteProcessingSite,SAREF4ENVI,Waste processing site,True,1,1,67,4,7,0,7,0,7,0,22.0
+https://saref.etsi.org/saref4grid/Clock,SAREF4GRID,Clock,True,1,1,68,10,8,0,0,8,6,0,22.0
+https://saref.etsi.org/saref4grid/SeasonProfile,SAREF4GRID,Season Profile,True,1,1,66,4,7,0,7,0,4,0,22.0
+https://saref.etsi.org/saref4lift/SmartLiftCar,SAREF4LIFT,Smart Lift Car,True,1,1,34,1,10,0,10,0,8,0,22.0
+https://saref.etsi.org/saref4auto/Trailer,SAREF4AUTO,Trailer,True,1,1,53,1,16,6,0,10,11,0,22.5
+https://saref.etsi.org/saref4bldg/FlowMovingDevice,SAREF4BLDG,Flow moving device,True,4,1,146,0,23,5,0,18,20,0,22.5
+https://saref.etsi.org/saref4watr/Main,SAREF4WATR,Main,True,3,1,35,0,29,5,0,24,23,2,23.0
+https://saref.etsi.org/saref4ener/Incentive,SAREF4ENER,Incentive,True,1,1,30,3,25,4,0,21,19,1,23.25
+https://saref.etsi.org/saref4ener/Transition,SAREF4ENER,Transition,True,1,1,34,7,15,2,0,13,11,0,23.25
+https://saref.etsi.org/saref4inma/Batch,SAREF4INMA,Batch,True,3,1,86,3,15,3,2,10,9,1,23.5
+https://saref.etsi.org/saref4bldg/FlowTerminal,SAREF4BLDG,Flow terminal,True,10,1,136,0,24,2,2,20,18,0,24.0
+https://saref.etsi.org/saref4ener/IncentiveType,SAREF4ENER,Incentive Type,True,1,1,31,5,7,0,7,0,6,0,24.0
+https://saref.etsi.org/saref4envi/CollectionPoint,SAREF4ENVI,Collection point,True,1,1,51,4,8,0,8,0,7,0,24.0
+https://saref.etsi.org/saref4watr/AcceptabilityProperty,SAREF4WATR,Acceptability property,True,1,1,39,12,0,0,0,0,0,0,24.0
+https://saref.etsi.org/saref4bldg/FlowController,SAREF4BLDG,Flow controller,True,7,1,143,0,29,1,5,23,23,0,24.75
+https://saref.etsi.org/saref4ener/Slot,SAREF4ENER,Slot,True,2,1,112,3,38,3,0,35,29,0,24.75
+https://saref.etsi.org/saref4ehaw/HealthDevice,SAREF4EHAW,Health Device,True,5,1,57,4,6,1,5,0,6,1,25.0
+https://saref.etsi.org/saref4envi/Container,SAREF4ENVI,Container,True,1,1,62,5,27,3,0,24,20,0,25.0
+https://saref.etsi.org/saref4bldg/Sensor,SAREF4BLDG,Sensor,True,1,1,31,0,69,3,0,66,47,3,25.5
+https://saref.etsi.org/saref4envi/WasteCollectionVehicle,SAREF4ENVI,Waste collection vehicle,True,1,1,38,3,10,0,10,0,9,0,26.0
+https://saref.etsi.org/saref4grid/CosemOperationInput,SAREF4GRID,Cosem Operation Input,True,9,1,124,9,0,0,0,0,0,0,26.0
+https://saref.etsi.org/saref4inma/ProductionEquipment,SAREF4INMA,ProductionEquipment,True,2,1,73,3,8,3,5,0,6,1,26.0
+https://saref.etsi.org/saref4wear/PowerSupply,SAREF4WEAR,Power supply,True,1,1,28,1,12,0,12,0,7,0,26.0
+https://saref.etsi.org/saref4watr/WaterDevice,SAREF4WATR,Water device,True,5,1,68,1,28,3,3,22,21,0,26.5
+https://saref.etsi.org/saref4ehaw/User,SAREF4EHAW,User,True,2,1,33,2,76,1,0,75,58,0,26.75
+https://saref.etsi.org/saref4auto/ClusterBreakupReason,SAREF4AUTO,ClusterBreakupReason,True,1,1,36,6,5,5,0,0,5,0,27.0
+https://saref.etsi.org/saref4envi/WasteProcessingFunction,SAREF4ENVI,Waste processing function,True,4,1,52,12,0,0,0,0,0,0,27.0
+https://saref.etsi.org/saref4city/KeyPerformanceIndicator,SAREF4CITY,Key Performance Indicator,True,1,1,42,4,10,0,10,0,7,0,28.0
+https://saref.etsi.org/saref4envi/SecondaryRawResource,SAREF4ENVI,Secondary raw resource,True,1,1,102,7,7,0,7,0,6,0,28.0
+https://saref.etsi.org/saref4grid/PowerLine,SAREF4GRID,Power Line,True,1,1,27,0,14,0,14,0,14,0,28.0
+https://saref.etsi.org/saref4ener/Storage,SAREF4ENER,Storage,True,1,1,50,6,33,3,0,30,23,2,28.5
+https://saref.etsi.org/saref4wear/Wearer,SAREF4WEAR,Wearer,True,1,1,78,10,15,2,0,13,11,0,29.25
+https://saref.etsi.org/saref4watr/Tariff,SAREF4WATR,Tariff,True,4,1,50,12,14,0,0,14,14,1,30.5
+https://saref.etsi.org/saref4grid/GridMeter,SAREF4GRID,Meter,True,1,1,41,7,63,0,1,62,54,2,31.5
+https://saref.etsi.org/saref4watr/TransportAsset,SAREF4WATR,Transport asset,True,8,1,56,0,33,6,0,27,27,2,31.75
+https://saref.etsi.org/saref4ener/NumberRange,SAREF4ENER,Number range,True,1,1,36,9,6,2,4,0,5,0,32.0
+https://saref.etsi.org/saref4watr/DistributionSystem,SAREF4WATR,Distribution system,True,1,1,27,0,17,0,17,0,17,0,34.0
+https://saref.etsi.org/saref4ener/PowerSource,SAREF4ENER,Power source,True,1,1,32,5,13,0,13,0,9,0,36.0
+https://saref.etsi.org/saref4grid/DayProfile,SAREF4GRID,Day Profile,True,3,1,41,3,14,0,14,0,12,0,36.0
+https://saref.etsi.org/saref4grid/MeterProperty,SAREF4GRID,Meter Property,True,1,1,50,17,1,0,1,0,1,0,36.0
+https://saref.etsi.org/saref4ener/Usage,SAREF4ENER,Usage,True,1,1,56,16,20,0,0,20,17,1,37.0
+https://saref.etsi.org/saref4ener/LoadControlEventAction,SAREF4ENER,Load Control event action,True,3,1,108,8,10,0,10,0,10,0,38.0
+https://saref.etsi.org/saref4ener/PowerSequenceState,SAREF4ENER,Power sequence state,True,1,1,39,9,10,0,10,0,10,0,38.0
+https://saref.etsi.org/saref4envi/LightProperty,SAREF4ENVI,Light property,True,1,1,37,10,9,0,9,0,9,0,38.0
+https://saref.etsi.org/saref4grid/ProfileGeneric,SAREF4GRID,Profile Generic,True,1,1,35,5,14,0,14,0,13,0,38.0
+https://saref.etsi.org/saref4ener/PowerEnvelope,SAREF4ENER,Power Envelope,True,1,1,30,3,15,3,12,0,12,1,39.0
+https://saref.etsi.org/saref4wear/WearableDevice,SAREF4WEAR,Wearable device,True,2,2,89,15,3,0,3,0,3,0,39.0
+https://saref.etsi.org/saref4auto/BooleanProperty,SAREF4AUTO,BooleanProperty,True,1,1,47,20,0,0,0,0,0,0,40.0
+https://saref.etsi.org/saref4envi/WasteKind,SAREF4ENVI,Waste kind,True,1,1,78,18,2,0,2,0,2,0,40.0
+https://saref.etsi.org/saref4watr/WaterInfrastructure,SAREF4WATR,Water infrastructure,True,7,1,61,0,17,0,17,0,17,0,40.0
+https://saref.etsi.org/saref4bldg/Alarm,SAREF4BLDG,Alarm,True,1,1,30,0,30,12,0,18,18,0,40.5
+https://saref.etsi.org/saref4ener/PowerProfile,SAREF4ENER,Power profile control,True,1,1,72,3,17,1,16,0,16,2,41.0
+https://saref.etsi.org/saref4auto/ClusterLeaveReason,SAREF4AUTO,ClusterLeaveReason,True,1,1,39,9,8,8,0,0,8,0,42.0
+https://saref.etsi.org/saref4lift/SmartLiftInstallation,SAREF4LIFT,Smart lift Installation,True,1,1,83,8,13,0,13,0,13,0,42.0
+https://saref.etsi.org/saref4envi/Building,SAREF4ENVI,Building,True,5,1,52,1,57,5,5,47,41,5,42.75
+https://saref.etsi.org/core/StateOfInterest,CORE,State of Interest,True,1,1,130,10,11,1,10,0,10,1,43.0
+https://saref.etsi.org/saref4auto/ParkingSpot,SAREF4AUTO,ParkingSpot,True,1,1,49,4,18,0,18,0,11,0,44.0
+https://saref.etsi.org/saref4envi/Light,SAREF4ENVI,Light,True,1,1,35,4,83,6,0,77,65,3,45.25
+https://saref.etsi.org/saref4bldg/Building,SAREF4BLDG,Building,True,2,2,51,2,57,9,0,48,44,6,46.0
+https://saref.etsi.org/core/CommandOfInterest,CORE,Command Of Interest,True,1,1,193,15,8,1,7,0,7,1,47.0
+https://saref.etsi.org/saref4envi/RoadSegment,SAREF4ENVI,Road segment,True,1,1,44,1,18,10,8,0,17,0,48.0
+https://saref.etsi.org/saref4auto/TrafficDirection,SAREF4AUTO,Traffic Direction,True,1,1,38,6,15,9,6,0,7,0,51.0
+https://saref.etsi.org/core/FunctionOfInterest,CORE,Function of Interest,True,1,1,146,13,12,2,10,0,10,1,52.0
+https://saref.etsi.org/core/PropertyOfInterest,CORE,Property of Interest,True,1,1,172,9,15,4,11,0,12,1,52.0
+https://saref.etsi.org/core/Service,CORE,Service,True,4,2,74,8,73,2,6,65,58,2,55.25
+https://saref.etsi.org/core/Task,CORE,Task,True,6,3,73,16,37,2,0,35,29,3,55.75
+https://saref.etsi.org/saref4lift/Network,SAREF4LIFT,Network,True,1,1,37,7,59,10,0,49,42,2,56.25
+https://saref.etsi.org/core/Commodity,CORE,Commodity,True,1,1,60,22,29,2,0,27,24,3,56.75
+https://saref.etsi.org/saref4envi/ResourceKind,SAREF4ENVI,Resource kind,True,4,1,100,26,2,0,2,0,2,0,59.0
+https://saref.etsi.org/saref4lift/ElectricPowerSystem,SAREF4LIFT,Electric Power System,True,2,1,91,11,18,0,18,0,18,1,59.0
+https://saref.etsi.org/saref4auto/TrafficEventObservation,SAREF4AUTO,Traffic Event,True,1,1,36,1,29,0,29,0,28,0,60.0
+https://saref.etsi.org/saref4city/Event,SAREF4CITY,Event,True,1,1,37,4,92,11,0,81,69,0,61.25
+https://saref.etsi.org/core/DeviceKind,CORE,Device kinds,True,1,1,215,30,2,0,2,0,1,0,64.0
+https://saref.etsi.org/saref4inma/ID,SAREF4INMA,Identifier,True,7,1,86,11,56,8,0,48,42,1,64.0
+https://saref.etsi.org/saref4ener/FlexibilityInstruction,SAREF4ENER,Flexibility Instruction,True,10,1,96,12,12,8,4,0,8,0,65.0
+https://saref.etsi.org/saref4envi/Perimeter,SAREF4ENVI,Perimeter,True,9,1,79,2,70,10,5,55,50,7,65.75
+https://saref.etsi.org/core/Actuator,CORE,Actuator,True,9,6,128,8,56,7,0,49,32,4,67.25
+https://saref.etsi.org/saref4wear/Occurrence,SAREF4WEAR,Occurrence,True,2,2,45,5,101,11,0,90,78,0,68.5
+https://saref.etsi.org/saref4ener/TimeSeries,SAREF4ENER,Time Series,True,3,1,104,11,21,7,12,2,19,0,69.5
+https://saref.etsi.org/core/Meter,CORE,Meter,True,3,3,77,8,119,4,4,111,52,4,69.75
+https://saref.etsi.org/saref4watr/ChemicalProperty,SAREF4WATR,ChemicalProperty,True,1,1,62,35,0,0,0,0,0,0,70.0
+https://saref.etsi.org/saref4ener/DataPoint,SAREF4ENER,Data point,True,3,1,101,11,52,6,11,35,45,1,72.75
+https://saref.etsi.org/saref4watr/Water,SAREF4WATR,Water,True,1,1,31,0,188,12,0,176,156,4,80.0
+https://saref.etsi.org/saref4ehaw/HealthActor,SAREF4EHAW,Health actor,True,6,1,69,12,92,2,13,77,66,1,80.25
+https://saref.etsi.org/saref4syst/ConnectionPoint,SAREF4SYST,Connection Point,True,8,4,116,16,17,2,15,0,10,2,81.0
+https://saref.etsi.org/saref4ener/FlexibilityProfile,SAREF4ENER,Flexibility Profile,True,7,1,139,18,19,8,11,0,19,1,88.0
+https://saref.etsi.org/saref4ener/OperationMode,SAREF4ENER,Operation Mode,True,1,1,63,10,31,11,20,0,21,1,93.0
+https://saref.etsi.org/saref4bldg/DistributionControlDevice,SAREF4BLDG,Distribution control device,True,8,1,82,0,128,20,0,108,84,5,94.0
+https://saref.etsi.org/core/Operation,CORE,Operation,True,4,2,140,10,91,9,13,69,61,2,95.25
+https://saref.etsi.org/saref4auto/Platoon,SAREF4AUTO,Platoon,True,1,1,65,4,55,27,0,28,31,0,96.0
+https://saref.etsi.org/saref4auto/VulnerableRoadUser,SAREF4AUTO,Vulnerable Road User,True,1,1,73,13,27,21,5,1,25,0,99.25
+https://saref.etsi.org/saref4syst/Connection,SAREF4SYST,Connection,True,8,4,120,16,83,2,16,65,60,2,99.25
+https://saref.etsi.org/core/Command,CORE,Command,True,1,1,200,26,84,10,0,74,58,2,100.5
+https://saref.etsi.org/saref4watr/WaterProperty,SAREF4WATR,Water property,True,5,1,101,55,0,0,0,0,0,0,114.0
+https://saref.etsi.org/saref4bldg/BuildingSpace,SAREF4BLDG,Building space,True,6,3,163,12,85,3,32,50,66,1,118.5
+https://saref.etsi.org/core/StateValue,CORE,State Value,True,2,2,105,54,4,1,3,0,3,1,120.0
+https://saref.etsi.org/saref4ener/PowerLimit,SAREF4ENER,Power Limit,True,4,1,63,16,42,3,39,0,25,1,122.0
+https://saref.etsi.org/saref4ener/AllowedLimitRange,SAREF4ENER,Allowed limit range,True,5,1,76,19,49,7,42,0,28,1,147.0
+https://saref.etsi.org/saref4envi/Waste,SAREF4ENVI,Waste,True,1,1,85,9,99,39,0,60,69,0,150.0
+https://saref.etsi.org/core/Observation,CORE,Observation,True,6,4,181,21,113,8,41,64,99,2,175.0
+https://saref.etsi.org/saref4ener/PowerSequence,SAREF4ENER,Power sequence,True,1,1,186,12,70,12,58,0,63,0,176.0
+https://saref.etsi.org/saref4auto/DangerousGoods,SAREF4AUTO,DangerousGoods,True,1,1,72,25,54,23,30,1,31,0,179.25
+https://saref.etsi.org/core/Profile,CORE,Profile,True,9,2,209,27,152,13,27,112,98,6,185.0
+https://saref.etsi.org/saref4envi/Resource,SAREF4ENVI,Resource,True,4,1,170,14,129,40,10,79,80,1,190.75
+https://saref.etsi.org/saref4ener/Device,SAREF4ENER,Device,True,2,1,123,10,379,33,0,346,318,7,206.5
+https://saref.etsi.org/saref4auto/Vehicle,SAREF4AUTO,Vehicle,True,2,1,190,70,289,21,0,268,209,0,271.0
+https://saref.etsi.org/core/State,CORE,State,True,7,3,281,54,264,25,32,207,154,4,308.75
+https://saref.etsi.org/core/PropertyValue,CORE,Property Value,True,2,2,250,125,45,6,39,0,41,2,349.0
+https://saref.etsi.org/saref4auto/TrafficEventCause,SAREF4AUTO,Traffic Event Cause,True,1,1,199,168,25,0,25,0,25,0,386.0
+https://saref.etsi.org/saref4auto/TrafficParticipant,SAREF4AUTO,TrafficParticipant,True,6,1,356,97,386,84,8,294,255,0,540.5

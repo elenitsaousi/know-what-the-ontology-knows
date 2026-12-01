@@ -1,0 +1,247 @@
+{
+  "run": "results/runs/20261008-205614-benchmark-saref-pilot.template",
+  "benchmark": "results/benchmark-saref-pilot.template.jsonl",
+  "code_version": {
+    "commit": "c038c219d163406cdd3bd4ca04e8b754aa779e10",
+    "tag": "provenance-v1",
+    "dirty": false
+  },
+  "grid": [
+    {
+      "k": 3,
+      "offline_direct_accuracy": 0.6,
+      "offline_ancestor_accuracy": 0.8,
+      "aurc_graded": 0.045608864594309795,
+      "aurc_binary": 0.04481964821269352,
+      "predictions": [
+        [
+          "Pluviometer",
+          0.6666666666666666,
+          true
+        ],
+        [
+          "Cluster Join",
+          0.6666666666666666,
+          true
+        ],
+        [
+          "Burner",
+          0.6666666666666666,
+          false
+        ],
+        [
+          "Public administration",
+          0.3333333333333333,
+          false
+        ],
+        [
+          "Health actuator",
+          0.6666666666666666,
+          false
+        ],
+        [
+          "Compost bin",
+          0.3333333333333333,
+          true
+        ],
+        [
+          "Regular Day Profile",
+          0.3333333333333333,
+          true
+        ],
+        [
+          "Alarm Signal",
+          0.6666666666666666,
+          true
+        ],
+        [
+          "Aquifer",
+          0.3333333333333333,
+          false
+        ],
+        [
+          "Controlling function",
+          0.6666666666666666,
+          true
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "offline_direct_accuracy": 0.5,
+      "offline_ancestor_accuracy": 0.8,
+      "aurc_graded": 0.04508037306476453,
+      "aurc_binary": 0.04481964821269352,
+      "predictions": [
+        [
+          "Pluviometer",
+          0.4,
+          true
+        ],
+        [
+          "Cluster Join",
+          0.6,
+          true
+        ],
+        [
+          "Burner",
+          0.4,
+          false
+        ],
+        [
+          "Public administration",
+          0.2,
+          false
+        ],
+        [
+          "Health actuator",
+          0.6,
+          false
+        ],
+        [
+          "Compost bin",
+          0.8,
+          false
+        ],
+        [
+          "Regular Day Profile",
+          0.2,
+          true
+        ],
+        [
+          "Alarm Signal",
+          0.6,
+          true
+        ],
+        [
+          "Aquifer",
+          0.2,
+          false
+        ],
+        [
+          "Controlling function",
+          0.8,
+          true
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "offline_direct_accuracy": 0.5,
+      "offline_ancestor_accuracy": 0.8,
+      "aurc_graded": 0.04508037306476453,
+      "aurc_binary": 0.04481964821269352,
+      "predictions": [
+        [
+          "Pluviometer",
+          0.2857142857142857,
+          true
+        ],
+        [
+          "Cluster Join",
+          0.42857142857142855,
+          true
+        ],
+        [
+          "Burner",
+          0.42857142857142855,
+          false
+        ],
+        [
+          "Public administration",
+          0.14285714285714285,
+          false
+        ],
+        [
+          "Health actuator",
+          0.7142857142857143,
+          false
+        ],
+        [
+          "Compost bin",
+          0.7142857142857143,
+          false
+        ],
+        [
+          "Regular Day Profile",
+          0.14285714285714285,
+          true
+        ],
+        [
+          "Alarm Signal",
+          0.42857142857142855,
+          true
+        ],
+        [
+          "Aquifer",
+          0.14285714285714285,
+          false
+        ],
+        [
+          "Controlling function",
+          0.8571428571428571,
+          true
+        ]
+      ]
+    },
+    {
+      "k": 10,
+      "offline_direct_accuracy": 0.5,
+      "offline_ancestor_accuracy": 0.7,
+      "aurc_graded": 0.04508037306476453,
+      "aurc_binary": 0.04481964821269352,
+      "predictions": [
+        [
+          "Pluviometer",
+          0.2,
+          true
+        ],
+        [
+          "Cluster Join",
+          0.3,
+          true
+        ],
+        [
+          "Burner",
+          0.4,
+          false
+        ],
+        [
+          "Public administration",
+          0.3,
+          false
+        ],
+        [
+          "Health actuator",
+          0.3,
+          true
+        ],
+        [
+          "Compost bin",
+          0.5,
+          false
+        ],
+        [
+          "Regular Day Profile",
+          0.4,
+          false
+        ],
+        [
+          "Alarm Signal",
+          0.3,
+          true
+        ],
+        [
+          "Aquifer",
+          0.3,
+          false
+        ],
+        [
+          "Controlling function",
+          0.8,
+          true
+        ]
+      ]
+    }
+  ]
+}

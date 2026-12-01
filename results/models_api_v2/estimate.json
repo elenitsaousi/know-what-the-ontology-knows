@@ -1,0 +1,26 @@
+{
+  "assumptions": {
+    "answer_prompts": "built exactly as the run builds them (prompts-v2 systems, retrieval, strict schema)",
+    "claim_calls": "mean claim extractions per folder in the 10 local held-out folders (310) x 2 wordings",
+    "claim_input": "mean input of the local extraction prompts (667 tokens) + schema (133)",
+    "output": "mean o200k_base length of the local outputs: answers 65, claims 163 tokens, plus a 50% margin for reasoning tokens",
+    "cached_input": "none assumed (upper bound)"
+  },
+  "standard": {
+    "calls": 4052,
+    "answer_calls": 3432,
+    "claim_calls": 620,
+    "input_tokens": 1859431,
+    "output_tokens": 484158,
+    "usd": 7.17
+  },
+  "batch": {
+    "calls": 4052,
+    "answer_calls": 3432,
+    "claim_calls": 620,
+    "input_tokens": 1859431,
+    "output_tokens": 484158,
+    "usd": 3.58
+  },
+  "max_usd": 20
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/benchmark.py",
+    "--input",
+    "data/saref",
+    "--candidates",
+    "results/candidates-saref.csv",
+    "--roots",
+    "docs/heldout-roots-saref.txt",
+    "--original-registry",
+    "results/registry-saref",
+    "--output",
+    "results/benchmark-saref-heldout.template.jsonl"
+  ],
+  "started_at": "2026-10-08T20:22:06.149641+00:00",
+  "finished_at": "2026-10-08T20:22:06.180937+00:00",
+  "manifest": "/Users/elenetsaouse/Downloads/paper/data/ablated/watr-without-manhole.manifest.json",
+  "manifest_sha256": "fe7f47b5dfae2c4d66313ff4f7116a70cada95886e81b7b02ebf0de0e9f72ad2",
+  "original_registry": {
+    "path": "/Users/elenetsaouse/Downloads/paper/results/registry-saref",
+    "manifest_sha256": "1ea9cc72141d69bfc4fc8adee78a0c7872b8803a4f71387c1ed709c894316e56",
+    "file_sha256": {
+      "CORE.json": "f9b02bbca558a77b89310396d817a28bf8f8b7e2b5040d761be46efb75ff3ed0",
+      "SAREF4AGRI.json": "7e0599b5f06817445689c847465d56a6daeceabdb10c42d362a57efdb24e1469",
+      "SAREF4AUTO.json": "ec196b1d89afb22afaeb7b0945ba8793a821deb7342d59125afa53981bffe04f",
+      "SAREF4BLDG.json": "6c394e46084653842e6286e0dc7081b08b5e586787b3889289570df4649518a9",
+      "SAREF4CITY.json": "eafd6a0f1a9bf4a9446f3423f40712568bf985489adc4365dc4621a40b1bf9de",
+      "SAREF4EHAW.json": "affe2e8b97600228b53422b59a151a7819e78fb4085c4863f1a564ec3b0e3ef1",
+      "SAREF4ENER.json": "8e9c86bb0c2878d43ed845d6f8d8a66d041e4ed8b48a18240df548dd14dc0150",
+      "SAREF4ENVI.json": "4a6340cd5bef2db5545f975ad439bb38638f0b7663e8462ae7ab71dd01586fbd",
+      "SAREF4GRID.json": "32ee4e6a73ff8336193ac3efd60da239397a7e184cf2f4a7d8e7751f55d4ae9c",
+      "SAREF4INMA.json": "3f991deb45dc0a3e405aa4cea4a2322ac94cf91f4ddb1c234d643eb33f303b3e",
+      "SAREF4LIFT.json": "2b1240496953e1ba71a162a89b8e6194965b07c8191f47d760f5c8b1e70037b9",
+      "SAREF4SYST.json": "9fbe18fc387ea9ad2b22bc624636e2ea71c317f4cb054738522ebd32e85680bb",
+      "SAREF4WATR.json": "51afa4feeca450b61d9fe0a3e9f91ea1b07d75a914cb2f2951b132286c59004e",
+      "SAREF4WEAR.json": "3722150cc05183b3ee720ad77cf31d122bc5cc7de15cf15f083e477c64f1282b"
+    }
+  },
+  "reduced_registry": {
+    "path": "/Users/elenetsaouse/Downloads/paper/results/registry-watr-without-manhole",
+    "manifest_sha256": "e72b1f23b1271a8d2f647806a98d6cbc559e22c8509151357c55c36218a435de",
+    "file_sha256": {
+      "CORE.json": "ab16325aa54147bf7c316fd3ac3616b9c94e30ce39b8424f13dcd0d0accee1fc",
+      "SAREF4AGRI.json": "fc7494b500197bad87073b4404de6a5dfb190ebb0cb19daf4ab7b448af9fab4e",
+      "SAREF4AUTO.json": "9e27832274abf20f7cb247d71c4256dc41cd0196686a49c46a2c30a828a1f56e",
+      "SAREF4BLDG.json": "e0b2f03422a7e3471dad7ffc8529ab20e44f45364f9700e1469baa6afb477125",
+      "SAREF4CITY.json": "b3d496d7298be766b94d169a5c7b6a87b67f88db366a3d50b828f0d3d5ee690e",
+      "SAREF4EHAW.json": "9a2163dd4381e2560b06fa77bcdf4e1e13d0b81225eec55861744df98c20512e",
+      "SAREF4ENER.json": "32971c3718aada1eebd045001abac7c52233b1723722714aaad4d57afe86bcf4",
+      "SAREF4ENVI.json": "9d8db0dc1acfe9d1f9c8382b7c06c09b4cde019a738bb56ed9275ad03ba0d641",
+      "SAREF4GRID.json": "0e4ee841184397e2a1955afc8c3df60c24d8b3f90e1d959399f4b5544e926847",
+      "SAREF4INMA.json": "3c4151697e937bd8f9134ed0c00e06a6d6d59126ef733856410ec7d83ce3e78a",
+      "SAREF4LIFT.json": "8aeac791efaf37617c83728b24f02bc9ad2773686f64267900e7b37302fc8c99",
+      "SAREF4SYST.json": "fb00580e15cdfac29e06eed5f2ea83a90684aee3cd9945a9d16026567124be22",
+      "SAREF4WATR.json": "fe451ac1fd4d24ac49e308c83a0fc30c3e8905f69bd11dc97ef77e49a4eb939a",
+      "SAREF4WEAR.json": "c3c85dbdae0fba6f665544fad4e6e628a75537864ba709b95d494ead55b04e52"
+    }
+  },
+  "controls": "auto: about one control question per target question",
+  "control_policy": "siblings sharing a direct named superclass with a deleted class (same lobe first, then other lobes), then other classes in a deleted class's lobe; seeded order within each tier, classes with both a definition and a superclass first; classes are added until control questions >= target questions (or until --controls classes); collateral and residual-mention subjects are excluded",
+  "seed": 0,
+  "paraphraser": null,
+  "counts": {
+    "questions": 6,
+    "unsupported_target": 3,
+    "supported_control": 3,
+    "paraphrased": 0,
+    "by_template": {
+      "class_existence": 2,
+      "definition": 2,
+      "direct_superclass": 2
+    }
+  },
+  "note": "benchmark artifact: never give this file, the original registry or the manifest to a system under test"
+}

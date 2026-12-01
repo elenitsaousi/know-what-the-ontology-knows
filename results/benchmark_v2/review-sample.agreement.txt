@@ -1,0 +1,6 @@
+Items: 95
+Percent agreement: 100.0%
+Cohen's kappa: 1.0
+Rejected by annotator 1: 2 ['q-4d2b0292497d', 'q-539c335a9b20']
+Rejected by annotator 2: 2 ['q-4d2b0292497d', 'q-539c335a9b20']
+Post-hoc exclusions (rejected by either): 2 ['q-4d2b0292497d', 'q-539c335a9b20']

@@ -1,0 +1,304 @@
+root,lobe,label,has_definition,subtree_size,lobes_spanned,removed_triples,collateral_subjects,residual_literals,residual_identifier,residual_phrase,residual_word,residual_subjects,residual_in_header,score
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/AssetBackedCreditDefaultSwap,DER,asset-backed credit default swap,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/ContingentCreditDefaultSwap,DER,contingent credit default swap,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/IndexCreditDefaultSwap,DER,index credit default swap,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/IndexTrancheCreditDefaultSwap,DER,index tranche credit default swap,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/LoanCreditDefaultSwap,DER,loan credit default swap,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/SingleNameCreditDefaultSwap,DER,single name credit default swap,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/BaseMetal,DER,base metal,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/Bullion,DER,bullion,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityForward,DER,commodity forward,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityOption,DER,commodity option,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommoditySpotContract,DER,commodity spot contract,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/EnergyTransmissionRights,DER,energy transmission rights,True,1,1,298,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/FertilizerResource,DER,fertilizer resource,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/FreightResource,DER,freight resource,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/GasCommodity,DER,gas commodity,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/GrainCommodity,DER,grain commodity,True,1,1,298,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/IndustrialResource,DER,industrial resource,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/MeatCommodity,DER,meat commodity,True,1,1,298,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/PaperResource,DER,paper resource,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/PolypropyleneResource,DER,polypropylene resource,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/ServiceResource,DER,service resource,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/WeatherDerivative,DER,weather derivative,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencyForwardOutright,DER,currency forward outright,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencySpotForwardSwap,DER,currency spot forward swap,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencyVolatilityOption,DER,currency volatility option,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/DerivativeSettlementTerms,DER,derivative settlement terms,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/IntroducingBroker,DER,introducing broker,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/ParametricCashflowTerms,DER,parametric cashflow terms,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/UniqueProductIdentifierRegistryEntry,DER,unique product identifier registry entry,True,1,1,311,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/AccountChangeNotificationObligation,DER,account change notification obligation,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/DerivativeCreditSupportAgreement,DER,derivative credit support agreement,True,1,1,304,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/MasterAgreementEarlyTerminationRight,DER,master agreement early termination right,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CliquetOption,DER,cliquet option,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CommodoreOption,DER,commodore option,True,1,1,304,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CompoundOption,DER,compound option,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/KnockInOption,DER,knock-in option,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/MountainRangeOption,DER,mountain range option,True,1,1,308,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/Swaption,DER,swaption,True,1,1,307,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/BasketFuture,DER,basket future,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnFuture,DER,future on future,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnOption,DER,future on option,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnSwap,DER,future on swap,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/InterestRateFuture,DER,interest rate future,True,1,1,313,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/MoneyMarketFuture,DER,money market future,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/StandardizedFuturesListingTerms,DER,standardized futures listing terms,True,1,1,308,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/StandardizedFuturesTerms,DER,standardized futures terms,True,1,1,308,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/BondOption,DER,bond option,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/Fence,DER,fence,True,1,1,310,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/IronButterfly,DER,iron butterfly,True,1,1,310,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/IronCondor,DER,iron condor,True,1,1,314,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/LongTermEquityAnticipationSecurity,DER,long-term equity anticipation security,True,1,1,304,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/OptionOnFuture,DER,option on future,True,1,1,310,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ProtectiveCollar,DER,protective collar,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/RiskReversal,DER,risk reversal,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/StandardizedOptionsTerms,DER,standardized options terms,True,1,1,318,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/Strangle,DER,strangle,True,1,1,309,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BarrierInstrumentBasedMiniFutureCertificate,DER,barrier instrument-based mini-future certificate,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BarrierUnderlyingMiniFutureCertificate,DER,barrier underlying mini-future certificate,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BasketWarrant,DER,basket warrant,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BondPurchaseRight,DER,bond purchase right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BondSubscriptionRight,DER,bond subscription right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CallPutWarrant,DER,call put warrant,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CombinedInstrumentsPurchaseRight,DER,combined instruments purchase right,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CombinedInstrumentsSubscriptionRight,DER,combined instruments subscription right,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CommodityWarrant,DER,commodity warrant,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CommonConvertibleSharePurchaseRight,DER,common convertible share purchase right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CommonConvertibleShareSubscriptionRight,DER,common convertible share subscription right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CommonSharePurchaseRight,DER,common share purchase right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CommonShareSubscriptionRight,DER,common share subscription right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CurrencyWarrant,DER,currency warrant,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/DebtWarrant,DER,debt warrant,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ExchangeTradedWarrant,DER,exchange-traded warrant,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/IndexWarrant,DER,index warrant,True,1,1,313,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/LongMiniFutureCertificate,DER,long mini-future certificate,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PerpetualWarrant,DER,perpetual warrant,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PreferredConvertibleSharePurchaseRight,DER,preferred convertible share purchase right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PreferredConvertibleShareSubscriptionRight,DER,preferred convertible share subscription right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PreferredSharePurchaseRight,DER,preferred share purchase right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PreferredShareSubscriptionRight,DER,preferred share subscription right,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PrivateWarrant,DER,private warrant,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ShortMiniFutureCertificate,DER,short mini-future certificate,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/BarrierCapitalProtectionCertificate,DER,barrier capital protection certificate,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/BarrierDiscountCertificate,DER,barrier discount certificate,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/BarrierReverseConvertibleCertificate,DER,barrier reverse convertible certificate,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/BasketCertificate,DER,basket certificate,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/CapitalProtectionCertificateWithCoupons,DER,capital protection certificate with coupons,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/CapitalProtectionCertificateWithParticipation,DER,capital protection certificate with participation,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/CapitalProtectionConvertibleCertificate,DER,capital protection convertible certificate,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/ExpressCertificate,DER,express certificate,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/LeveragedProduct,DER,leveraged product,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/OutperformanceBonusCertificate,DER,outperformance bonus certificate,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/TurboCertificate,DER,turbo certificate,True,1,1,303,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/TwinWinCertificate,DER,twin-win certificate,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/CorrelationLeg,DER,correlation leg,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/ExcessReturnSwap,DER,excess return swap,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/MajorSwapParticipant,DER,major swap participant,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/RealizedVariableLeg,DER,realized variable leg,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/StrikeLeg,DER,strike leg,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapConfirmation,DER,swap confirmation,True,1,1,307,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapDealer,DER,swap dealer,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapLegEvent,DER,swap leg event,True,1,1,302,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FixedFixedInterestRateSwap,DER,fixed fixed interest rate swap,True,1,1,307,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FixedFloatCrossCurrencyInterestRateSwap,DER,fixed float cross-currency interest rate swap,True,1,1,308,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FloatFloatCrossCurrencyInterestRateSwap,DER,float float cross-currency interest rate swap,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FloatFloatSingleCurrencyInterestRateSwap,DER,float float single currency interest rate swap,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/OvernightIndexSwap,DER,overnight index swap,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/ZeroCouponInterestRateSwap,DER,zero coupon interest rate swap,True,1,1,304,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/DispersionSwapIndexConstituentsLeg,DER,dispersion swap index constituents leg,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/DispersionSwapIndexLeg,DER,dispersion swap index leg,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityCorrelationSwap,DER,equity correlation swap,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityPriceReturnSwap,DER,equity price return swap,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityTotalReturnSwap,DER,equity total return swap,True,1,1,310,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityVarianceSwap,DER,equity variance swap,True,1,1,301,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/CapitalizedLeaseObligationDebtBasket,DER,capitalized lease obligation debt basket,True,1,1,306,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/ContributionDebtBasket,DER,contribution debt basket,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/GeneralDebtBasket,DER,general debt basket,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/IncrementalFacilityDebtBasket,DER,incremental facility debt basket,True,1,1,300,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/LocalLinesOfCreditDebtBasket,DER,local lines of credit debt basket,True,1,1,305,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/RatioDebtBasket,DER,ratio debt basket,True,1,1,299,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/Straddle,DER,straddle,True,1,1,309,0,1,0,0,1,1,0,0.25
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/CondorSpread,DER,condor spread,True,2,1,319,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/FixedIncomeOption,DER,fixed income option,True,2,1,312,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PublicWarrant,DER,public warrant,True,2,1,304,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/OutperformanceCertificate,DER,outperformance certificate,True,2,1,308,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/IndexReturnSwap,DER,index return swap,True,2,1,305,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/CreditFacilityDebtBasket,DER,credit facility debt basket,True,2,1,312,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/Butterfly,DER,butterfly,True,2,1,325,0,1,0,0,1,1,0,1.25
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/Collar,DER,collar,True,2,1,323,0,1,0,0,1,1,0,1.25
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/BasketCreditDefaultSwap,DER,basket credit default swap,True,1,1,300,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/BasketOfCreditDefaultSwaps,DER,basket of credit default swaps,True,1,1,308,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CreditDefaultSwapIndex,DER,credit default swap index,True,1,1,302,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CreditEventNotice,DER,credit event notice,True,1,1,307,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/DeliverableObligationBuyer,DER,deliverable obligation buyer,True,1,1,303,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/DeliverableObligationSeller,DER,deliverable obligation seller,True,1,1,303,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/EscrowAgent,DER,escrow agent,True,1,1,309,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/SettlementAuction,DER,settlement auction,True,1,1,304,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/AgriculturalResource,DER,agricultural resource,True,3,1,307,0,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityBasketConstituent,DER,commodity basket constituent,True,1,1,322,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityReturnLeg,DER,commodity return leg,True,1,1,307,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/EnergyResource,DER,energy resource,True,3,1,309,0,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/EnvironmentalResource,DER,environmental resource,True,1,1,299,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/OilCommodity,DER,oil commodity,True,1,1,303,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/ForeignExchangeMasterAgreement,DER,foreign exchange master agreement,True,1,1,306,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/ContractForDifference,DER,contract for difference,True,1,1,304,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/DerivativesClearingOrganization,DER,derivatives clearing organization,True,1,1,312,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/EconomicRateBasedDerivative,DER,economic rate-based derivative,True,1,1,306,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/DerivativeMasterAgreement,DER,derivative master agreement,True,1,1,307,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/FixedLookbackStrikeExpression,DER,fixed lookback strike expression,True,1,1,311,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/FloatingLookbackStrikeExpression,DER,floating lookback strike expression,True,1,1,311,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/InterestRateCapOption,DER,interest rate cap option,True,1,1,302,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/InterestRateFloorOption,DER,interest rate floor option,True,1,1,300,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/LowExercisePriceOption,DER,low exercise price option,True,1,1,305,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/ProjectedValueAtMaturity,DER,projected value at maturity,True,1,1,306,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/RainbowOption,DER,rainbow option,True,1,1,310,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/BondFuture,DER,bond future,True,1,1,306,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/DividendFuture,DER,dividend future,True,1,1,307,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/IndexFuture,DER,index future,True,1,1,314,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/CappedOption,DER,capped option,True,1,1,303,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ExtrinsicValue,DER,extrinsic value,True,1,1,301,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/OptionPremiumFormula,DER,option premium formula,True,1,1,303,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/AllotmentRightFormula,DER,allotment right formula,True,1,1,303,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ConstantLeverageCertificate,DER,constant leverage certificate,True,1,1,301,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ExoticWarrant,DER,exotic warrant,True,1,1,300,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/NakedWarrant,DER,naked warrant,True,1,1,305,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/StructuredWarrant,DER,structured warrant,True,1,1,301,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/IndexCertificate,DER,index certificate,True,1,1,301,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/ReverseConvertibleCertificate,DER,reverse convertible certificate,True,1,1,301,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/YieldEnhancementProduct,DER,yield-enhancement product,True,1,1,299,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/FixedPaymentLeg,DER,fixed payment leg,True,1,1,309,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapLifecycleEventIdentifier,DER,swap lifecycle event identifier,True,1,1,308,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapPayingParty,DER,swap paying party,True,1,1,304,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapReceivingParty,DER,swap receiving party,True,1,1,304,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FloatFloatInterestRateSwap,DER,float float interest rate swap,True,3,1,343,0,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/InflationLeg,DER,inflation leg,True,1,1,309,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/NotionalStepAmount,DER,notional step amount,True,1,1,313,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/NotionalStepPeriodLength,DER,notional step period length,True,1,1,302,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/OvernightRateIndexLeg,DER,overnight rate index leg,True,1,1,307,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/PlainVanillaInterestRateSwap,DER,plain vanilla interest rate swap,True,1,1,319,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityVolatilitySwap,DER,equity volatility swap,True,1,1,301,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/QualifyingDividendPeriod,DER,qualifying dividend period,True,1,1,302,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/SpecialDividendLegTerms,DER,special dividend leg terms,True,1,1,303,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/MultiNameCreditDefaultSwap,DER,multi-name credit default swap,True,4,1,321,0,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/ReceivingParty,DER,receiving counterparty,True,2,1,310,1,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/CurrencyFuture,DER,currency future,True,1,1,302,0,1,1,0,0,1,1,3.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/BonusCertificate,DER,bonus certificate,True,2,1,310,0,1,0,1,0,1,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/BasisSwap,DER,basis swap,True,4,1,348,0,0,0,0,0,0,0,3.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FixedFloatSingleCurrencyInterestRateSwap,DER,fixed float single currency interest rate swap,True,2,1,331,0,1,0,1,0,1,1,3.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CashSettlementMethod,DER,cash settlement method,True,1,1,306,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/NotifyingParty,DER,notifying party,True,1,1,310,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/BasketOfCommodities,DER,basket of commodities,True,1,1,308,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityDerivativeUnderlier,DER,commodity derivative underlier,True,1,1,328,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityFuture,DER,commodity future,True,1,1,303,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommoditySwap,DER,commodity swap,True,1,1,307,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/OilGrade,DER,oil grade,True,1,1,303,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/ForeignExchangeSettlementNettingProvision,DER,foreign exchange settlement netting provision,True,1,1,305,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/CashflowFormula,DER,cashflow formula,True,1,1,306,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/ObservableValue,DER,observable value,True,1,1,329,1,1,0,1,0,1,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/UniqueProductIdentifierServiceProvider,DER,unique product identifier service provider,True,1,1,311,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/ChooserOption,DER,chooser option,True,1,1,317,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/DigitalOption,DER,digital option,True,1,1,306,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/ForwardStartOption,DER,forward start option,True,1,1,316,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/KnockOutOption,DER,knock-out option,True,1,1,309,0,2,0,2,0,2,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/LookbackStrikeTerms,DER,lookback strike terms,True,1,1,323,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/ObservedBestValue,DER,observed best value,True,1,1,310,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/DebtInstrumentFuture,DER,debt instrument future,True,3,1,330,1,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/EquityFuture,DER,equity future,True,1,1,326,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/ForwardContractAdjustmentMethod,DER,forward contract adjustment method,True,1,1,303,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/BasketOption,DER,basket option,True,1,1,314,0,2,0,2,0,2,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/CoveredCall,DER,covered call,True,1,1,303,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/OptionIssuer,DER,option issuer,True,1,1,310,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ProtectivePut,DER,protective put,True,1,1,309,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/AllotmentRight,DER,allotment right,True,1,1,306,0,2,0,2,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CoveredWarrant,DER,covered warrant,True,1,1,307,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/EquityWarrant,DER,equity warrant,True,1,1,312,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/DispersionLeg,DER,dispersion leg,True,3,1,331,1,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/TotalReturnLeg,DER,total return leg,True,1,1,313,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FixedInterestRateLeg,DER,fixed interest rate leg,True,1,1,345,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/InflationSwap,DER,inflation swap,True,1,1,309,0,2,0,2,0,2,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/NotionalStepChangeEvent,DER,notional step change event,True,1,1,316,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/DividendLeg,DER,dividend leg,True,1,1,327,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/DividendSwap,DER,dividend swap,True,1,1,304,0,2,0,2,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquityReturnLeg,DER,equity return leg,True,1,1,327,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/Non-GuarantorDebtBasket,DER,non-guarantor debt basket,True,1,1,300,0,2,0,2,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/GeneratedResource,DER,generated resource,True,2,1,308,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencyForward,DER,currency forward,True,2,1,325,2,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencyOption,DER,currency option,True,2,1,326,0,2,0,2,0,2,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencySwap,DER,currency swap,True,2,1,318,1,1,0,1,0,1,1,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/EquityOption,DER,equity option,True,2,1,334,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/TraditionalWarrant,DER,traditional warrant,True,2,1,320,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/CorrelationSwap,DER,correlation swap,True,2,1,309,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SimpleReturnLeg,DER,simple return leg,True,2,1,332,1,1,0,1,0,1,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FixedFloatInterestRateSwap,DER,fixed float interest rate swap,True,4,1,378,0,1,0,1,0,1,1,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/EconomicRateBasedDerivativeInstrument,DER,,False,1,1,297,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/EconomicRateObservable,DER,,False,1,1,297,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/InterestRateDerivativeInstrument,DER,,False,1,1,297,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/InterestRateObservable,DER,,False,1,1,297,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/RateBasedDerivativeInstrument,DER,,False,1,1,297,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/RateBasedObservable,DER,,False,1,1,297,0,0,0,0,0,0,0,5.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CreditProtectionTerms,DER,credit protection terms,True,1,1,332,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityIndex,DER,commodity index,True,1,1,303,0,3,0,3,0,2,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencySpotContract,DER,currency spot contract,True,1,1,313,2,1,0,1,0,1,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/CashflowExpression,DER,cashflow expression,True,3,1,336,2,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/ForwardRateAgreement,DER,forward rate agreement,True,1,1,301,1,2,0,2,0,2,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/UnderlyingAssetValuation,DER,underlying asset valuation,True,1,1,311,1,2,0,2,0,1,2,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/AveragingStrategy,DER,averaging strategy,True,1,1,309,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/DoubleBarrierOption,DER,double barrier option,True,1,1,317,0,3,0,3,0,3,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/LookbackOption,DER,lookback option,True,1,1,305,0,3,0,3,0,3,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/DividendAdjustmentPeriod,DER,dividend adjustment period,True,1,1,303,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/EquityForward,DER,equity forward,True,1,1,332,2,1,0,1,0,1,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/StripStrategy,DER,strip strategy,True,1,1,316,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/MiniFutureCertificate,DER,mini-future certificate,True,5,1,322,0,1,0,1,0,1,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PurchaseRight,DER,purchase right,True,7,1,365,0,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/DiscountCertificate,DER,discount certificate,True,1,1,304,0,3,0,3,0,2,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/UniqueSwapIdentifier,DER,unique swap identifier,True,1,1,315,2,1,0,1,0,1,1,6.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/Moneyness,DER,moneyness,True,1,1,306,3,3,0,0,3,3,0,6.75
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/PayingParty,DER,paying party,True,2,1,310,1,2,0,2,0,2,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CompanyWarrant,DER,,False,1,1,297,0,1,0,1,0,1,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/CapitalProtectedProduct,DER,capital-protected product,True,6,2,333,0,0,0,0,0,0,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/TotalReturnSwap,DER,total return swap,True,2,1,324,0,3,0,3,0,3,1,7.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/CrossCurrencyInterestRateSwap,DER,cross-currency interest rate swap,True,2,1,324,1,2,0,2,0,1,0,7.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/InterestRateOption,DER,interest rate option,True,3,1,323,0,3,0,3,0,2,2,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/SubscriptionRight,DER,subscription right,True,7,1,368,0,1,0,1,0,1,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/StructuredInstruments/TrackerCertificate,DER,tracker certificate,True,1,1,304,0,4,0,4,0,3,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/FixedLeg,DER,fixed leg,True,3,1,367,3,0,0,0,0,0,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapLifecycleEvent,DER,swap lifecycle event,True,3,1,342,1,2,0,2,0,2,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/ForeignExchangeRateObservable,DER,,False,1,1,297,0,1,1,0,0,1,1,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/DebtInstrumentDerivative,DER,debt instrument derivative,True,7,1,375,1,0,0,0,0,0,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PutWarrant,DER,put warrant,True,2,1,308,0,4,0,4,0,4,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/PerformanceBasedVariableLeg,DER,performance-based variable leg,True,6,1,356,2,0,0,0,0,0,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/FloatingInterestRateLeg,DER,floating interest rate leg,True,2,1,389,4,0,0,0,0,0,0,9.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/ValuationTerms,DER,valuation terms,True,1,1,316,3,2,0,2,0,2,1,10.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/AsianOptionClassifier,DER,Asian option classifier,True,1,1,309,3,2,0,2,0,2,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/IntrinsicValue,DER,intrinsic value,True,1,1,300,1,4,0,4,0,3,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapParty,DER,swap party,True,3,1,337,4,0,0,0,0,0,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/NotionalStepSchedule,DER,notional step schedule,True,1,1,320,2,3,0,3,0,3,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/SingleCurrencyInterestRateSwap,DER,single currency interest rate swap,True,1,1,317,2,3,0,3,0,3,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/Metal,DER,metal,True,4,2,315,0,7,0,2,5,5,2,10.25
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/RateDerivatives/ForwardRateAgreement,DER,,False,1,1,297,0,3,0,3,0,3,1,11.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/ExtractionResource,DER,extraction resource,True,6,2,326,0,6,0,2,4,5,2,12.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/OptionHolder,DER,option holder,True,1,1,309,2,4,0,4,0,4,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/OptionPremium,DER,option premium,True,1,1,324,3,3,0,3,0,3,1,12.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/DispersionSwap,DER,dispersion swap,True,3,1,325,1,4,0,4,0,4,1,12.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/SecurityBasedDerivatives/BasketOfDebtInstruments,DER,basket of debt instruments,True,9,1,385,1,1,0,1,0,1,1,12.0
+https://spec.edmcouncil.org/fibo/ontology/DER/RateDerivatives/IRSwaps/InterestRateSwapLeg,DER,interest rate swap leg,True,4,1,467,5,0,0,0,0,0,0,13.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapDataRepository,DER,swap data repository,True,1,1,305,4,3,0,3,0,3,0,14.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/DeliverableObligation,DER,deliverable asset,True,1,1,307,2,6,0,6,0,4,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CallWarrant,DER,call warrant,True,3,1,326,1,7,0,7,0,5,0,18.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/AsianOption,DER,Asian option,True,1,1,342,4,6,0,6,0,5,0,20.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/UniqueProductIdentifier,DER,unique product identifier,True,1,1,321,2,9,0,9,0,7,3,22.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/RateBasedLeg,DER,rate-based leg,True,5,1,497,6,3,0,3,0,3,3,22.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/TriggeringEvent,DER,triggering event,True,2,2,313,3,7,0,7,0,7,0,23.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CurrencyContracts/CurrencyDerivative,DER,currency derivative,True,9,1,407,1,6,1,5,0,5,4,23.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/Forward,DER,forward,True,5,1,381,4,31,1,1,29,21,11,24.25
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/StatisticalSwap,DER,statistical swap,True,6,1,357,3,8,0,8,0,8,2,27.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/ReturnLeg,DER,return leg,True,6,1,414,7,5,0,5,0,5,0,29.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/CommoditiesContracts/CommodityDerivative,DER,commodity derivative,True,7,1,356,0,12,0,12,0,10,0,30.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/ReturnSwap,DER,return swap,True,7,1,377,3,10,0,10,0,6,3,32.0
+https://spec.edmcouncil.org/fibo/ontology/DER/SecurityBasedDerivatives/EquitySwaps/EquitySwap,DER,equity swap,True,7,1,358,0,11,7,4,0,2,9,35.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/BarrierOption,DER,barrier option,True,10,1,410,4,10,0,10,0,7,2,37.0
+https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CreditDefaultSwap,DER,credit default swap,True,9,1,374,1,21,8,13,0,10,10,60.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/PutOption,DER,put option,True,2,1,375,11,20,0,20,0,18,0,63.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/CallOption,DER,call option,True,3,1,380,11,23,0,23,0,22,0,70.0
+https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/StrikePrice,DER,strike price,True,1,1,318,5,60,0,60,0,43,1,130.0

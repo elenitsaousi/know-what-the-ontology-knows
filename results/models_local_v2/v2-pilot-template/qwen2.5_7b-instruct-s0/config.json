@@ -1,0 +1,167 @@
+{
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/models_local_v2.py",
+    "run",
+    "--plan",
+    "docs/benchmark_v2_pilot_plan.json"
+  ],
+  "created_at": "2026-10-16T12:05:20+00:00",
+  "code_version": {
+    "commit": "8a53a1ec5c38e6a36f452120b898e5d52fbe4d35",
+    "tag": "benchmark-v2",
+    "dirty": false
+  },
+  "plan": "docs/benchmark_v2_pilot_plan.json",
+  "plan_sha256": "2bc6b53ba541296539aadfb87604cefdf90944b86a02583c3919a76645d46328",
+  "prereg": "docs/benchmark_v2_prereg.md",
+  "prereg_sha256": "79783163cbd474ce1c93beb58065bbda47bc653a8d0e7c450b5d2ebd504c075c",
+  "benchmark": "results/benchmark-v2-pilot.template.jsonl",
+  "benchmark_sha256": "f530d7fd9b3cede3d73c5ffdbe6dedffb0660402044720dbb8aa9e9659f665f3",
+  "reviews": "results/reviews/benchmark-v2-pilot.template.reviews.jsonl",
+  "reviews_sha256": "cff29701f12993af83decd8aa2be499f46ace17dd45d53a68bc80ff8c5f6c17f",
+  "reviewed_only": true,
+  "questions": 80,
+  "question_ids": [
+    "q-15df07ff53aa",
+    "q-347c9126fd27",
+    "q-a7e63b491142",
+    "q-74bdb7a2ee4f",
+    "q-6c7cd97d93c2",
+    "q-a98e65185872",
+    "q-6769fe45751a",
+    "q-2a657281ca2f",
+    "q-e9b77ad5812a",
+    "q-a9a5698da78f",
+    "q-d28bc100f237",
+    "q-2c89558726b2",
+    "q-26d03fe81012",
+    "q-fba298f94869",
+    "q-66adcdf99429",
+    "q-72596a8ef51d",
+    "q-4437711ed743",
+    "q-0173af6c9bb0",
+    "q-4bb771532a13",
+    "q-066a43114329",
+    "q-3e94c79fe6ec",
+    "q-7bb5a1bb7b7e",
+    "q-93c9225c0b07",
+    "q-7d6fd06f563d",
+    "q-fa08da262b71",
+    "q-cac571986a34",
+    "q-a79c644c3909",
+    "q-e431df1e9c49",
+    "q-3c056cfcbf5d",
+    "q-539c335a9b20",
+    "q-9e8eb7f2c6bf",
+    "q-b0ec7e4ceb58",
+    "q-40e83d97bfca",
+    "q-d8c6beb262a6",
+    "q-03ed34f4384e",
+    "q-f2ff98494080",
+    "q-d2b0ec4dcb40",
+    "q-e47a1dad7f47",
+    "q-d52847fffcb1",
+    "q-04670be9902f",
+    "q-fb28cc079893",
+    "q-b1172b59ab26",
+    "q-6a3907898e86",
+    "q-f03b4403797f",
+    "q-e98a3c47a590",
+    "q-c1a9b0217031",
+    "q-47a27a400d74",
+    "q-0ee9b1234bef",
+    "q-376e562ed20a",
+    "q-0a0d3dba9816",
+    "q-fd1a09a3b881",
+    "q-a4a32f0141e4",
+    "q-d1f9306abbc7",
+    "q-4c4bbb6ae4aa",
+    "q-48c12d2e1296",
+    "q-50063b290396",
+    "q-928159fc2803",
+    "q-50e1f73d7133",
+    "q-7d113a91557a",
+    "q-80682bd02221",
+    "q-a8e06a1b3383",
+    "q-30f519ff923d",
+    "q-302e95074ee7",
+    "q-56f658aa7a2c",
+    "q-2654bd1d8d34",
+    "q-c97e0b811ad2",
+    "q-13ecba11937d",
+    "q-5bf26b8f086e",
+    "q-781ca1498864",
+    "q-010812115eba",
+    "q-70e421596c25",
+    "q-89a05babdd23",
+    "q-2eb081e474bc",
+    "q-99d7dedc41f8",
+    "q-fe3608c7c692",
+    "q-f3ec54728e05",
+    "q-8ca4c1f067a5",
+    "q-b28a495c49af",
+    "q-d0ba893c828e",
+    "q-bdc3f4ac1db6"
+  ],
+  "models": {
+    "qwen2.5:7b-instruct": {
+      "provider": "ollama",
+      "model": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584
+      },
+      "ollama_version": "0.35.1",
+      "options": {
+        "temperature": 0,
+        "seed": 0
+      },
+      "format": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "cited_iris": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimed_supported": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "answer",
+          "abstained",
+          "cited_iris",
+          "claimed_supported"
+        ]
+      }
+    }
+  },
+  "ollama_version": "0.35.1",
+  "systems": [
+    "llm_only_abstain",
+    "llm_only_forced",
+    "text_rag"
+  ],
+  "seed": 0,
+  "top_k": 5,
+  "note": "prompts-v2: ontology-parametrised prompts, scope-word stripping in text-RAG retrieval and generic abstention patterns; frozen verifiers and scoring",
+  "prompts": "prompts-v2",
+  "amendment": "docs/benchmark_v2_prereg.md"
+}

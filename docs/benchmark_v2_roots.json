@@ -1,0 +1,3094 @@
+{
+  "created_at": "2026-10-14T22:30:22.178787+00:00",
+  "code_version": {
+    "commit": "41a9cc155ad4c3b7703ff9e6610906ca8f0ef16f",
+    "tag": "models-local-v1.1",
+    "dirty": true
+  },
+  "seed": 0,
+  "rule": "per ontology: about 50/50 hard/easy, round-robin over lobes in seeded order, no two roots share a direct superclass, disjoint subtrees; pilot balanced hard/easy",
+  "labels": "results/benchmark_v2/labels.jsonl",
+  "labels_sha256": "5bf99b272ac111b3e24f7d2e68929f1757a0238dab32e432e4efac130b45ab31",
+  "sources_sha256": "4725cd2506f22a4d981f236008b0083813cb74411802938a3038981ae1419de7",
+  "notes": {
+    "SAREF": {
+      "pool_hard": 36,
+      "pool_easy": 37,
+      "target_hard": 14,
+      "target_easy": 14,
+      "chosen_hard": 12,
+      "chosen_easy": 16
+    },
+    "FIBO": {
+      "pool_hard": 435,
+      "pool_easy": 213,
+      "target_hard": 14,
+      "target_easy": 14,
+      "chosen_hard": 14,
+      "chosen_easy": 14
+    },
+    "IOF": {
+      "pool_hard": 99,
+      "pool_easy": 109,
+      "target_hard": 14,
+      "target_easy": 14,
+      "chosen_hard": 14,
+      "chosen_easy": 14
+    }
+  },
+  "roots": [
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WateringSystem",
+      "label": "Watering system",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://www.w3.org/ns/ssn/System"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4agri/WateringSystem"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4agri/WeatherStation"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4watr/WaterInfrastructure",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "http://www.w3.org/ns/ssn/System"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WateringValve",
+      "label": "Watering valve",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/core/Actuator"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4agri/WateringValve"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4agri/WateringGun"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/core/Actuator",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/core/Actuator"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ClusterBreakup",
+      "label": "Cluster Breakup",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/core/ProcedureExecution"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4auto/ClusterBreakup"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4auto/ClusterLeave",
+        "https://saref.etsi.org/saref4auto/PlatoonJoin",
+        "https://saref.etsi.org/saref4auto/PlatoonLeave"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/core/ProcedureExecution",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/core/ProcedureExecution"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/MonovideoSensor",
+      "label": "monovideo sensor",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/core/Sensor"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4auto/MonovideoSensor"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4auto/AcousticSensor",
+        "https://saref.etsi.org/saref4auto/InductionLoopSensor",
+        "https://saref.etsi.org/saref4auto/ItsAggregationSensor",
+        "https://saref.etsi.org/saref4auto/LidarSensor",
+        "https://saref.etsi.org/saref4auto/LocalAggregationSensor",
+        "https://saref.etsi.org/saref4auto/NightvisionSensor",
+        "https://saref.etsi.org/saref4auto/PmdSensor",
+        "https://saref.etsi.org/saref4auto/RadarSensor",
+        "https://saref.etsi.org/saref4auto/SphericalCameraSensor",
+        "https://saref.etsi.org/saref4auto/StereovisionSensor",
+        "https://saref.etsi.org/saref4auto/UltrasonicSensor",
+        "https://saref.etsi.org/saref4auto/UwbSensor"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/core/Sensor",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/core/Sensor"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/RoadSideActuator",
+      "label": "RoadSideActuator",
+      "subtree_size": 2,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4auto/RoadSideEquipment"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4auto/RoadSideActuator",
+        "https://saref.etsi.org/saref4auto/TrafficLightController"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4auto/RoadSideSensor",
+        "https://saref.etsi.org/saref4auto/RoadSideUnit"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/core/Actuator",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4auto/RoadSideEquipment"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Damper",
+      "label": "Damper",
+      "subtree_size": 1,
+      "residual_word": 10,
+      "parents": [
+        "https://saref.etsi.org/saref4bldg/FlowController"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4bldg/Damper"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4bldg/FlowMeter",
+        "https://saref.etsi.org/saref4bldg/SwitchingDevice",
+        "https://saref.etsi.org/saref4bldg/Valve"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4bldg/FlowTerminal",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4bldg/FlowController"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricAppliance",
+      "label": "Electric appliance",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4bldg/FlowTerminal"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4bldg/ElectricAppliance"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4bldg/AudioVisualAppliance",
+        "https://saref.etsi.org/saref4bldg/FireSuppressionTerminal",
+        "https://saref.etsi.org/saref4bldg/Lamp",
+        "https://saref.etsi.org/saref4bldg/Outlet",
+        "https://saref.etsi.org/saref4bldg/SanitaryTerminal",
+        "https://saref.etsi.org/saref4bldg/SpaceHeater"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4bldg/FlowTerminal",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4bldg/FlowTerminal"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricFlowStorageDevice",
+      "label": "Electric flow storage device",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4bldg/FlowStorageDevice"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4bldg/ElectricFlowStorageDevice"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4bldg/Tank"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4bldg/DistributionFlowDevice",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4bldg/FlowStorageDevice"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/EvaporativeCooler",
+      "label": "Evaporative cooler",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4bldg/EnergyConversionDevice"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4bldg/EvaporativeCooler"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4bldg/AirToAirHeatRecovery",
+        "https://saref.etsi.org/saref4bldg/Boiler",
+        "https://saref.etsi.org/saref4bldg/Coil",
+        "https://saref.etsi.org/saref4bldg/Condenser",
+        "https://saref.etsi.org/saref4bldg/CooledBeam",
+        "https://saref.etsi.org/saref4bldg/CoolingTower",
+        "https://saref.etsi.org/saref4bldg/ElectricGenerator",
+        "https://saref.etsi.org/saref4bldg/ElectricMotor",
+        "https://saref.etsi.org/saref4bldg/Engine",
+        "https://saref.etsi.org/saref4bldg/Evaporator",
+        "https://saref.etsi.org/saref4bldg/HeatExchanger",
+        "https://saref.etsi.org/saref4bldg/Humidifier",
+        "https://saref.etsi.org/saref4bldg/SolarDevice",
+        "https://saref.etsi.org/saref4bldg/Transformer",
+        "https://saref.etsi.org/saref4bldg/TubeBundle"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4bldg/EnergyConversionDevice",
+        "confidence": 1.0,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4bldg/EnergyConversionDevice"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Fan",
+      "label": "Fan",
+      "subtree_size": 1,
+      "residual_word": 7,
+      "parents": [
+        "https://saref.etsi.org/saref4bldg/FlowMovingDevice"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4bldg/Fan"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4bldg/Compressor",
+        "https://saref.etsi.org/saref4bldg/Pump"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4syst/Connection",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4bldg/FlowMovingDevice"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/CityObject",
+      "label": "City object",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://www.opengis.net/ont/geosparql#Feature"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4city/CityObject"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4city/Facility"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4bldg/PhysicalObject",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "http://www.opengis.net/ont/geosparql#Feature"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/HealthWearable",
+      "label": "Health wereable",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4ehaw/HealthDevice",
+        "https://saref.etsi.org/saref4wear/WearableDevice"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4ehaw/HealthWearable"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4ehaw/HealthSensor"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "http://xmlns.com/foaf/0.1/Agent",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4ehaw/HealthDevice",
+        "https://saref.etsi.org/saref4wear/WearableDevice"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/NocturnalActivity",
+      "label": "Nocturnal activity",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4ehaw/Activity"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4ehaw/NocturnalActivity"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4ehaw/DailyActivity"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4ehaw/Activity",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4ehaw/Activity"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ScheduleInstruction",
+      "label": "Schedule Instruction",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4ener/PPBCInstruction"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4ener/ScheduleInstruction"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4ener/InterruptionInstruction"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4ener/PPBCInstruction",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4ener/PPBCInstruction"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/StartInterruptionInstruction",
+      "label": "Start Interruption Instruction",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4ener/InterruptionInstruction"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4ener/StartInterruptionInstruction"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4ener/EndInterruptionInstruction"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4ener/PPBCInstruction",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4ener/InterruptionInstruction"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/House",
+      "label": "House",
+      "subtree_size": 1,
+      "residual_word": 3,
+      "parents": [
+        "https://saref.etsi.org/saref4envi/ResidentialBuilding"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4envi/House"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4envi/SharedResidentialBuilding"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "http://www.w3.org/2004/02/skos/core#Concept",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4envi/ResidentialBuilding"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WastePreTreatmentDevice",
+      "label": "Waste pre-treatment device",
+      "subtree_size": 3,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4envi/WasteProcessingDevice"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4envi/Disassembler",
+        "https://saref.etsi.org/saref4envi/Sorter",
+        "https://saref.etsi.org/saref4envi/WastePreTreatmentDevice"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4envi/WasteDisposalDevice",
+        "https://saref.etsi.org/saref4envi/WasteTreatmentDevice"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4envi/WasteProcessingDevice",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4envi/WasteProcessingDevice"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/HydraulicDevice",
+      "label": "Hydraulic device",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/core/Device"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4lift/HydraulicDevice"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4lift/ElectricalDevice",
+        "https://saref.etsi.org/saref4lift/SmartLiftEdgeComponent",
+        "https://saref.etsi.org/saref4lift/SmartLiftEdgeControlUnit"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/core/FeatureOfInterest",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/core/Device"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/StatisticSignal",
+      "label": "Statistic signal",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4lift/Signal"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4lift/StatisticSignal"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4lift/StatusSignal"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4lift/Signal",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4lift/Signal"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/MonitoringInfrastructure",
+      "label": "Monitoring infrastructure",
+      "subtree_size": 2,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4watr/WaterInfrastructure"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4watr/GaugingStation",
+        "https://saref.etsi.org/saref4watr/MonitoringInfrastructure"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4watr/DistributionSystem",
+        "https://saref.etsi.org/saref4watr/TreatmentPlant"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "http://www.opengis.net/ont/geosparql#Feature",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4watr/WaterInfrastructure"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Pipe",
+      "label": "Pipe",
+      "subtree_size": 1,
+      "residual_word": 7,
+      "parents": [
+        "https://saref.etsi.org/saref4watr/Main"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4watr/Pipe"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4watr/Channel"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4watr/TransportAsset",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4watr/Main"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/SourceAsset",
+      "label": "Source asset",
+      "subtree_size": 4,
+      "residual_word": 3,
+      "parents": [
+        "https://saref.etsi.org/saref4watr/WaterAsset"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4watr/Glacier",
+        "https://saref.etsi.org/saref4watr/Lagoon",
+        "https://saref.etsi.org/saref4watr/Lake",
+        "https://saref.etsi.org/saref4watr/SourceAsset"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4watr/SinkAsset",
+        "https://saref.etsi.org/saref4watr/StorageAsset",
+        "https://saref.etsi.org/saref4watr/TransportAsset",
+        "https://saref.etsi.org/saref4watr/WaterDevice"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4watr/WaterAsset",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4watr/WaterAsset"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Vent",
+      "label": "Vent",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4watr/TransportAsset"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4watr/Vent"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4watr/Intake",
+        "https://saref.etsi.org/saref4watr/Main"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4wear/Occurrence",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4watr/TransportAsset"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/Software",
+      "label": "Software",
+      "subtree_size": 1,
+      "residual_word": 5,
+      "parents": [
+        "https://saref.etsi.org/core/FeatureOfInterest"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4wear/Software"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4wear/LivingOrganism",
+        "https://saref.etsi.org/saref4wear/User"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4bldg/BuildingSpace",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/core/FeatureOfInterest"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ProtectiveDeviceTrippingUnit",
+      "label": "Protective device tripping unit",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4bldg/DistributionControlDevice"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4bldg/ProtectiveDeviceTrippingUnit"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4bldg/Actuator",
+        "https://saref.etsi.org/saref4bldg/Alarm",
+        "https://saref.etsi.org/saref4bldg/FlowInstrument",
+        "https://saref.etsi.org/saref4bldg/UnitaryControlElement"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4auto/RoadSideEquipment",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4bldg/DistributionControlDevice"
+      ],
+      "stratum": "easy",
+      "split": "pilot"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/Country",
+      "label": "Country",
+      "subtree_size": 1,
+      "residual_word": 2,
+      "parents": [
+        "https://saref.etsi.org/saref4city/AdministrativeArea"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4city/Country"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4city/Neighbourhood"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4grid/SelectiveAccess",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4city/AdministrativeArea"
+      ],
+      "stratum": "easy",
+      "split": "pilot"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SetOperationObjectInput",
+      "label": "Set Operation Object Input",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/saref4grid/CosemOperationInput"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4grid/SetOperationObjectInput"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4grid/ComplexActionOperationInput",
+        "https://saref.etsi.org/saref4grid/SetOperationDataInput",
+        "https://saref.etsi.org/saref4grid/SimpleActionOperationInput"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/saref4grid/CosemOperationInput",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/saref4grid/CosemOperationInput"
+      ],
+      "stratum": "hard",
+      "split": "pilot"
+    },
+    {
+      "source": "saref",
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/EnvironmentProperty",
+      "label": "Environment property",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://saref.etsi.org/core/Property"
+      ],
+      "subtree": [
+        "https://saref.etsi.org/saref4wear/EnvironmentProperty"
+      ],
+      "siblings": [
+        "https://saref.etsi.org/saref4wear/CrowdProperty",
+        "https://saref.etsi.org/saref4wear/EnvironmentalProperty",
+        "https://saref.etsi.org/saref4wear/WearableProperty",
+        "https://saref.etsi.org/saref4wear/WearerProperty"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://saref.etsi.org/core/Property",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://saref.etsi.org/core/Property"
+      ],
+      "stratum": "hard",
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/CryptoDigitalAssetDataProvider",
+      "label": "crypto and digital-asset data provider",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/MarketDataProvider"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/CryptoDigitalAssetDataProvider"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/APIFirstMarketDataProvider",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/AlternativeDataProvider",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/DerivativesVolatilityDataProvider",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/ExchangeSourcedDataProvider",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/FixedIncomeSpecialistProvider",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/InstitutionalMarketDataProvider",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/ReferenceDataSpecialistProvider"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/MarketDataProvider",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/Publishers/MarketDataProvider"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/Branch",
+      "label": "branch",
+      "subtree_size": 1,
+      "residual_word": 17,
+      "parents": [
+        "https://www.omg.org/spec/Commons/Organizations/OrganizationalSubUnit"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/Branch"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/Division"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/BE/GovernmentEntities/GovernmentEntities/BranchOfGovernment",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://www.omg.org/spec/Commons/Organizations/OrganizationalSubUnit"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NonGovernmentalOrganization",
+      "label": "non-governmental organization",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NotForProfitOrganization"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NonGovernmentalOrganization"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/FunctionalEntities/FunctionalEntities/Association",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/NotForProfitCorporation"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://www.omg.org/spec/Commons/Organizations/FormalOrganization",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/FormalBusinessOrganizations/NotForProfitOrganization"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-be-20261001",
+      "ontology": "FIBO",
+      "lobe": "BE",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/JointControllingParty",
+      "label": "joint controlling party",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/JointControllingParty"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/SoleControllingParty",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/JointVenturePartner",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardOfDirectors",
+        "https://spec.edmcouncil.org/fibo/ontology/BE/PrivateLimitedCompanies/PrivateLimitedCompanies/LimitedLiabilityCompanyMember"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/LoanCreditDefaultSwap",
+      "label": "loan credit default swap",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CreditDefaultSwap"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/LoanCreditDefaultSwap"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/AssetBackedCreditDefaultSwap",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/ContingentCreditDefaultSwap",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/MultiNameCreditDefaultSwap",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/SingleNameCreditDefaultSwap"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/MultiNameCreditDefaultSwap",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/CreditDerivatives/CreditDefaultSwaps/CreditDefaultSwap"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CliquetOption",
+      "label": "cliquet option",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ExoticOption"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CliquetOption"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/AsianOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/BarrierOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/ChooserOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CommodoreOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/CompoundOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/ForwardStartOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/LookbackOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/LowExercisePriceOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/MountainRangeOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/RainbowOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/ExoticOptions/Swaption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/BasketOption"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ExoticOption",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/ExoticOption"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnFuture",
+      "label": "future on future",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FinancialFuture"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnFuture"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/BasketFuture",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/CurrencyFuture",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/DebtInstrumentFuture",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/DividendFuture",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/EquityFuture",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnOption",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FutureOnSwap",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/IndexFuture",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/InterestRateFuture"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/DebtInstrumentFuture",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/FinancialFuture"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/StandardizedOptionsTerms",
+      "label": "standardized options terms",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/StandardizedTerms"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Options/StandardizedOptionsTerms"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/StandardizedFuturesListingTerms",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/FuturesAndForwards/StandardizedFuturesTerms"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/DerivativeTerms",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/StandardizedTerms"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-der-20261001",
+      "ontology": "FIBO",
+      "lobe": "DER",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BasketWarrant",
+      "label": "basket warrant",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/Warrant"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/BasketWarrant"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CallWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CommodityWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CoveredWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/CurrencyWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/DebtWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/ExoticWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/IndexWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/NakedWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PerpetualWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PrivateWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PublicWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/PutWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/StructuredWarrant",
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/TraditionalWarrant"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/Warrant",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/RightsAndWarrants/Warrant"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/MaturityExtension",
+      "label": "maturity extension",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/ObligationSpecificCreditEvent"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/MaturityExtension"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/DefaultEvent",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/ObligationAcceleration",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/ObligationDefault",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/ObligationRestructuring",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/Repudiation",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/WriteDown"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/ObligationSpecificCreditEvent"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/NonNegotiableSecurity",
+      "label": "non-negotiable security",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/NonNegotiableSecurity"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/EquityInstrument",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/ExemptSecurity",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/NegotiableSecurity"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegisterIdentifier",
+      "label": "business register identifier",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://www.omg.org/spec/Commons/Identifiers/Identifier"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegisterIdentifier"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/FinancialInstrumentIdentifier",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/Markets/MarketIdentifier",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/RegulatoryAgencies/RegulationIdentifier",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/TransactionIdentifier",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/TradeIdentifier"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://www.omg.org/spec/Commons/Identifiers/Identifier",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://www.omg.org/spec/Commons/Identifiers/Identifier"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/CreditInstitutionRegisterEntry",
+      "label": "Credit Institution Register entry",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://www.omg.org/spec/Commons/RegistrationAuthorities/RegistryEntry"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EURegulatoryAgencies/CreditInstitutionRegisterEntry"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegistryEntry",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/EntityLegalFormRegistryEntry",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/InternationalRegistriesAndAuthorities/MarketIdentifierCodeRegistryEntry",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/ABAIINRegistryEntry",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/ABARTNRegistryEntry",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/FDICRegistryEntry",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/NICRegistryEntry"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://www.omg.org/spec/Commons/RegistrationAuthorities/RegistryEntry",
+        "confidence": 1.0,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://www.omg.org/spec/Commons/RegistrationAuthorities/RegistryEntry"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/CommodityTradingAdvisor",
+      "label": "commodity trading advisor",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/NonDepositoryInstitution"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/CommodityTradingAdvisor"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/BrokerageFirm",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/ContractualSavingsInstitution",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/FinanceCompany",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/FuturesCommissionMerchant",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/InvestmentCompany",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/MoneyServicesBusiness",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/RiskPoolingInstitution",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/CommercialLendingCompany",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/NewYorkArticleXIIInvestmentCompany",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/NonDepositoryTrustCompany"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/FinancialServiceProvider",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/NonDepositoryInstitution"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-fbc-20261001",
+      "ontology": "FIBO",
+      "lobe": "FBC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/ForeignEntityOther",
+      "label": "foreign entity other",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/FinancialInstitution"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/ForeignEntityOther"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/EuropeanEntities/EUFinancialServicesEntities/CreditInstitutionInvestmentFirm",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/DepositoryInstitution",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/DevelopmentBank",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/InvestmentBank",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/NonDepositoryInstitution",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/TrustCompany",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/AgencyOfAForeignBankingOrganization",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/AgreementCorporation",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/EdgeCorporation",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/FarmCreditSystemInstitution",
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USRegulatoryAgencies/FederalReserveSystemMember"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USFinancialServicesEntities/DomesticEntity",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/FinancialServicesEntities/FinancialInstitution"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/EmploymentSituationHouseholdSurvey",
+      "label": "employment situation household survey",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/EmploymentSituationSurvey"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/EmploymentSituationHouseholdSurvey"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/EmploymentSituationEstablishmentSurvey"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/CurrentEmploymentStatistics",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/EconomicIndicators/NorthAmericanIndicators/USEconomicIndicators/EmploymentSituationSurvey"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencyForwardRateVolatility",
+      "label": "currency forward rate volatility",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/ExchangeRateVolatility",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/ImpliedVolatility"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencyForwardRateVolatility"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotVolatility",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/ImpliedPriceVolatility"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/ExchangeRateVolatility",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/ExchangeRateVolatility",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/ImpliedVolatility"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotMidRate",
+      "label": "currency spot mid rate",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotRate"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotMidRate"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotBuyRate",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotSellRate"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotRate",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotRate"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/HistoricalPriceVolatility",
+      "label": "historical price volatility",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/HistoricalVolatility",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/PriceVolatility"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/HistoricalPriceVolatility"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/ForeignExchange/ForeignExchange/CurrencySpotVolatility",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/ImpliedPriceVolatility"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/Volatility",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/HistoricalVolatility",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/Indicators/Indicators/PriceVolatility"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-ind-20261001",
+      "ontology": "FIBO",
+      "lobe": "IND",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankMidRate",
+      "label": "interbank mid rate",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankRate"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankMidRate"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankBidRate",
+        "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankOfferedRate"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankRate",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/InterbankRate"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Comaker",
+      "label": "co-maker",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractThirdParty"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Comaker"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Servicer"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractThirdParty"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardSecurityCode",
+      "label": "card security code",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/MagneticStripeVerificationCodeValue"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardSecurityCode"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAuthenticationValue",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardValidationCode",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationValue"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/MagneticStripeVerificationCodeValue",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/MagneticStripeVerificationCodeValue"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/PrivateStudentLoan",
+      "label": "private student loan",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/RegulatedStudentLoan",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/StudentLoan"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/PrivateStudentLoan"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/RegulatedStudentLoan"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/RegulatedStudentLoan",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/StudentLoan"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/AbsolutePrepaymentRate",
+      "label": "absolute prepayment rate",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DebtPoolStatisticalMeasure"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/AbsolutePrepaymentRate"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DefaultRate",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/PrepaymentSpeed",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/SingleMonthlyMortality",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageCoupon",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageLife",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageLoanAge",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageMaturity",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/WeightedAverageRemainingTerm"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DebtPoolStatisticalMeasure",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/DebtPoolStatisticalMeasure"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/DateReturnedBySettlementDateRule",
+      "label": "date returned by settlement date rule",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/CalculatedDate"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/DateReturnedBySettlementDateRule"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/DateReturnedByTradingDateRule",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/FloatingRateNoteDate",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/ParametricSchedules/USTreasuryBillDate"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/BusinessDates/BusinessRecurrenceIntervalConvention",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/CalculatedDate"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OpenEndCredit",
+      "label": "open-end credit",
+      "subtree_size": 3,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OpenEndCredit",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/OpenEndMortgageLoan",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/OpenEndReverseMortgage"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/ClosedEndCredit",
+        "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCardAgreement"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement"
+      ],
+      "stratum": "hard",
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableAdjustableIncomeRegisteredShare",
+      "label": "preferred, voting, redeemable extendable, adjustable income, registered share",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ExtendablePreferredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredShareWithAdjustableRateDividend",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/SingleVotingShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/RegisteredSecurity"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableAdjustableIncomeRegisteredShare"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingPerpetualParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredEnhancedVotingRedeemableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingPerpetualParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredNonVotingRedeemableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingPerpetualParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredRestrictedVotingRedeemableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingPerpetualParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableAdjustableIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExchangeableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableAuctionRateIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableCumulativeParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableCumulativeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableFixedIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableNormalIncomeRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableParticipatingRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/ListedSecurity"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ExtendablePreferredShare",
+        "confidence": 1.0,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ExtendablePreferredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredShareWithAdjustableRateDividend",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/SingleVotingShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesListings/RegisteredSecurity"
+      ],
+      "stratum": "hard",
+      "split": "pilot"
+    },
+    {
+      "source": "fibo-sec-20261001",
+      "ontology": "FIBO",
+      "lobe": "SEC",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ConvertibleCommonShare",
+      "label": "convertible common share",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/CommonShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ConvertibleSecurity"
+      ],
+      "subtree": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ConvertibleCommonShare"
+      ],
+      "siblings": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/ConvertibleBond",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonEnhancedVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonNonVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonRestrictedVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingRestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedFullyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedNilPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/CommonVotingUnrestrictedPartlyPaidRegisteredShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ConvertiblePreferredShare"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/PreferredShare",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/CommonShare",
+        "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/SecuritiesIssuance/ConvertibleSecurity"
+      ],
+      "stratum": "easy",
+      "split": "pilot"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/AcceptanceLimitValueExpression",
+      "label": "acceptance limit value expression",
+      "subtree_size": 2,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/LimitValueExpression"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/AcceptanceLimitValueExpression",
+        "https://spec.industrialontologies.org/ontology/construct/SpecificationLimitValueExpression"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/ActionLimitValueExpression",
+        "https://spec.industrialontologies.org/ontology/construct/AlertLimitValueExpression",
+        "https://spec.industrialontologies.org/ontology/construct/ControlLimitValueExpression"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/LimitValueExpression",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/LimitValueExpression"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/AcidicChargeVariantPopulation",
+      "label": "acidic charge variant population",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ProteinChargeVariantPopulation"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/AcidicChargeVariantPopulation"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/BasicChargeVariantPopulation",
+        "https://spec.industrialontologies.org/ontology/construct/MainChargeVariantPopulation"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/ProteinChargeVariantPopulation",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ProteinChargeVariantPopulation"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/CakingPropensity",
+      "label": "caking propensity",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://purl.obolibrary.org/obo/BFO_0000016"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/CakingPropensity"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/DustingPropensity",
+        "https://spec.industrialontologies.org/ontology/construct/EmulsionPropensity",
+        "https://spec.industrialontologies.org/ontology/construct/PrecipitationPropensity"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "http://purl.obolibrary.org/obo/BFO_0000016",
+        "confidence": 1.0,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "http://purl.obolibrary.org/obo/BFO_0000016"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/DissolutionRate",
+      "label": "dissolution rate",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/RateProcessProfile"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/DissolutionRate"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/AgitationRate",
+        "https://spec.industrialontologies.org/ontology/construct/CarbonDioxideEvolutionRate",
+        "https://spec.industrialontologies.org/ontology/construct/FlowRate",
+        "https://spec.industrialontologies.org/ontology/construct/ManufacturingProcessProductivity",
+        "https://spec.industrialontologies.org/ontology/construct/MetaboliteUptakeRate",
+        "https://spec.industrialontologies.org/ontology/construct/OxygenUptakeRate",
+        "https://spec.industrialontologies.org/ontology/construct/PopulationGrowthRate"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/RateProcessProfile",
+        "confidence": 1.0,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/RateProcessProfile"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/DissolvedOxygenControllingCapability",
+      "label": "dissolved oxygen controlling capability",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ControlCapability"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/DissolvedOxygenControllingCapability"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/AgitationRateControllingCapability",
+        "https://spec.industrialontologies.org/ontology/construct/FlowRateControllingCapability",
+        "https://spec.industrialontologies.org/ontology/construct/FoamLevelControllingCapability",
+        "https://spec.industrialontologies.org/ontology/construct/PHControllingCapability",
+        "https://spec.industrialontologies.org/ontology/construct/PressureControllingCapability",
+        "https://spec.industrialontologies.org/ontology/construct/TemperatureControllingCapability"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/ControlCapability",
+        "confidence": 1.0,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ControlCapability"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/HybridNGlycanMoiety",
+      "label": "hybrid N-glycan moiety",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/CorePentasaccharideNGlycanMoiety"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/HybridNGlycanMoiety"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/BiantennaryComplexNGlycanMoiety",
+        "https://spec.industrialontologies.org/ontology/construct/HighMannoseNGlycanMoiety"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/ChemicalMoiety",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/CorePentasaccharideNGlycanMoiety"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/MolecularCarrierRole",
+      "label": "molecular carrier role",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://purl.obolibrary.org/obo/BFO_0000023"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/MolecularCarrierRole"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/AntifoamingAgentRole",
+        "https://spec.industrialontologies.org/ontology/construct/BasalCultureMediumRole",
+        "https://spec.industrialontologies.org/ontology/construct/BufferingAgentRole",
+        "https://spec.industrialontologies.org/ontology/construct/CompleteCultureMediumRole",
+        "https://spec.industrialontologies.org/ontology/construct/DissolutionRole",
+        "https://spec.industrialontologies.org/ontology/construct/InoculumRole",
+        "https://spec.industrialontologies.org/ontology/construct/MaterialAdditionTargetRole",
+        "https://spec.industrialontologies.org/ontology/construct/MaterialFunctionalInducerRole",
+        "https://spec.industrialontologies.org/ontology/construct/MaterialImpurityRole",
+        "https://spec.industrialontologies.org/ontology/construct/MaterialWithdrawalSourceRole",
+        "https://spec.industrialontologies.org/ontology/construct/MobilePhaseRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularEntityRole",
+        "https://spec.industrialontologies.org/ontology/construct/NutrientFeedRole",
+        "https://spec.industrialontologies.org/ontology/construct/NutrientRole",
+        "https://spec.industrialontologies.org/ontology/construct/PHAdjustingAgentRole",
+        "https://spec.industrialontologies.org/ontology/construct/ProcessIntermediateMaterialRole",
+        "https://spec.industrialontologies.org/ontology/construct/ProtectiveAgentRole",
+        "https://spec.industrialontologies.org/ontology/construct/RetentionSampleRole",
+        "https://spec.industrialontologies.org/ontology/construct/SingleUseRole",
+        "https://spec.industrialontologies.org/ontology/construct/StationaryPhaseRole",
+        "https://spec.industrialontologies.org/ontology/construct/StockSolutionRole",
+        "https://spec.industrialontologies.org/ontology/construct/SurfactantRole",
+        "https://spec.industrialontologies.org/ontology/construct/TransferredMaterialRole",
+        "https://spec.industrialontologies.org/ontology/construct/WorkingSolutionRole"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/MolecularEntityRole",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "http://purl.obolibrary.org/obo/BFO_0000023"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/MolecularIndicatorRole",
+      "label": "molecular indicator role",
+      "subtree_size": 4,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/MolecularEntityRole"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/AcidBaseIndicatorRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularColorIndicatorRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularIndicatorRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularVisualIndicatorRole"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/AntimicrobialAgentRole",
+        "https://spec.industrialontologies.org/ontology/construct/AntioxidantRole",
+        "https://spec.industrialontologies.org/ontology/construct/ChelatingAgentRole",
+        "https://spec.industrialontologies.org/ontology/construct/EnzymeCofactorRole",
+        "https://spec.industrialontologies.org/ontology/construct/LipidPrecursorRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularActivityRegulatorRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularMessengerRole",
+        "https://spec.industrialontologies.org/ontology/construct/MolecularToxinRole",
+        "https://spec.industrialontologies.org/ontology/construct/TraceElementRole",
+        "https://spec.industrialontologies.org/ontology/construct/VitaminRole"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/MolecularEntityRole",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/MolecularEntityRole"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/OxidizedResidue",
+      "label": "oxidized residue",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ModifiedAminoAcidResidue"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/OxidizedResidue"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/DeamidatedResidue",
+        "https://spec.industrialontologies.org/ontology/construct/GlycoconjugatedResidue"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/GlycoconjugatedResidue",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ModifiedAminoAcidResidue"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/SolidTransferCapability",
+      "label": "solid transfer capability",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/MaterialTransferCapability"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/SolidTransferCapability"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/FluidTransferCapability"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/FluidTransferCapability",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/MaterialTransferCapability"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/SpecificSurfaceArea",
+      "label": "specific surface area",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://purl.obolibrary.org/obo/BFO_0000019"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/SpecificSurfaceArea"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/Age",
+        "https://spec.industrialontologies.org/ontology/construct/AggregateState",
+        "https://spec.industrialontologies.org/ontology/construct/AmountOfSubstance",
+        "https://spec.industrialontologies.org/ontology/construct/BiomoleculePrimaryStructure",
+        "https://spec.industrialontologies.org/ontology/construct/Count",
+        "https://spec.industrialontologies.org/ontology/construct/DrugPotency",
+        "https://spec.industrialontologies.org/ontology/construct/ElectricalQuality",
+        "https://spec.industrialontologies.org/ontology/construct/Homogeneity",
+        "https://spec.industrialontologies.org/ontology/construct/Mass",
+        "https://spec.industrialontologies.org/ontology/construct/MaterialForm",
+        "https://spec.industrialontologies.org/ontology/construct/MolarMass",
+        "https://spec.industrialontologies.org/ontology/construct/MorphologicalQuality",
+        "https://spec.industrialontologies.org/ontology/construct/OpticalQuality",
+        "https://spec.industrialontologies.org/ontology/construct/ParticleSizeDistribution",
+        "https://spec.industrialontologies.org/ontology/construct/ParticulateLoad",
+        "https://spec.industrialontologies.org/ontology/construct/SurfaceTension",
+        "https://spec.industrialontologies.org/ontology/construct/Temperature",
+        "https://spec.industrialontologies.org/ontology/construct/ViabilityStatus",
+        "https://spec.industrialontologies.org/ontology/construct/Viscosity"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/PhysicalSize",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "http://purl.obolibrary.org/obo/BFO_0000019"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/UnsaturatedState",
+      "label": "unsaturated state",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/SolutionSaturationState"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/UnsaturatedState"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/SaturatedState",
+        "https://spec.industrialontologies.org/ontology/construct/SupersaturatedState"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/SolutionSaturationState",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/SolutionSaturationState"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "root": "https://spec.industrialontologies.org/ontology/construct/DesignativeInformationContentEntity",
+      "label": "designative information content entity",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/DesignativeInformationContentEntity"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/ActionSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/Agreement",
+        "https://spec.industrialontologies.org/ontology/construct/Algorithm",
+        "https://spec.industrialontologies.org/ontology/construct/Denoter",
+        "https://spec.industrialontologies.org/ontology/construct/DescriptiveInformationContentEntity",
+        "https://spec.industrialontologies.org/ontology/construct/DesignSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/DirectiveInformationContentEntity",
+        "https://spec.industrialontologies.org/ontology/construct/InputSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/MaterialStateSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/MeasurementInformationContentEntity",
+        "https://spec.industrialontologies.org/ontology/construct/ObjectiveSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/PlanSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/RequirementSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/ValueExpression"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/InformationContentEntity",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "root": "https://spec.industrialontologies.org/ontology/construct/MaterialStateConditionExpression",
+      "label": "material state condition expression",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ValueExpression"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/MaterialStateConditionExpression"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/MeasuredValueExpression",
+        "https://spec.industrialontologies.org/ontology/construct/TemporalInstantValueExpression"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/InformationContentEntity",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ValueExpression"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "root": "https://spec.industrialontologies.org/ontology/construct/ProcuringBusinessProcess",
+      "label": "procuring business process",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/BusinessProcess"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/ProcuringBusinessProcess"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/BuyingBusinessProcess",
+        "https://spec.industrialontologies.org/ontology/construct/CommercialService",
+        "https://spec.industrialontologies.org/ontology/construct/ProductProductionProcess",
+        "https://spec.industrialontologies.org/ontology/construct/SellingBusinessProcess",
+        "https://spec.industrialontologies.org/ontology/construct/SupplyingBusinessProcess"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/BusinessProcess",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/BusinessProcess"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "maintenance",
+      "root": "https://spec.industrialontologies.org/ontology/construct/FailureEffect",
+      "label": "failure effect",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://purl.obolibrary.org/obo/BFO_0000015"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/FailureEffect"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/FailureProcess",
+        "https://spec.industrialontologies.org/ontology/construct/FunctioningProcess"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/Event",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "http://purl.obolibrary.org/obo/BFO_0000015"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/DepartureProcess",
+      "label": "departure process",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/MaterialLocationChangeProcess"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/DepartureProcess"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/ArrivalProcess",
+        "https://spec.industrialontologies.org/ontology/construct/TransportProcess",
+        "https://spec.industrialontologies.org/ontology/construct/TravelProcess"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "http://purl.obolibrary.org/obo/BFO_0000015",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/MaterialLocationChangeProcess"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/Make-To-OrderProductionCapability",
+      "label": "make-to-order production capability",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ProductionCapability"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/Make-To-OrderProductionCapability"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/Make-To-StockProductionCapability"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/ProductionCapability",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ProductionCapability"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/ManufacturingServiceProviderRole",
+      "label": "manufacturing service provider role",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ServiceProviderRole"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/ManufacturingServiceProviderRole"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/LogisticsServiceProviderRole"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/SupplierRole",
+        "confidence": 1.0,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ServiceProviderRole"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/ManufacturingSupplyChain",
+      "label": "manufacturing supply chain system",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/SupplyChainSystem"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/ManufacturingSupplyChain"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/ServiceSupplyChain"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/EngineeredSystem",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/SupplyChainSystem"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/Seaway",
+      "label": "seaway",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "http://purl.obolibrary.org/obo/BFO_0000028"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/Seaway"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/Airway",
+        "https://spec.industrialontologies.org/ontology/construct/ShippingRoute"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "http://purl.obolibrary.org/obo/BFO_0000028",
+        "confidence": 0.3333333333333333,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "http://purl.obolibrary.org/obo/BFO_0000028"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/ShipmentPlanSpecification",
+      "label": "shipment plan specification",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/PlanSpecification"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/ShipmentPlanSpecification"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/PackagingPlanSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/SupplyChainPlanSpecification",
+        "https://spec.industrialontologies.org/ontology/construct/WarehousingPlanSpecification"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/PlanSpecification",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/PlanSpecification"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/Sublot",
+      "label": "sublot",
+      "subtree_size": 1,
+      "residual_word": 4,
+      "parents": [
+        "http://purl.obolibrary.org/obo/BFO_0000040"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/Sublot"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/Cargo",
+        "https://spec.industrialontologies.org/ontology/construct/IndustrialInventory",
+        "https://spec.industrialontologies.org/ontology/construct/TraceableResourceUnit"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/TraceableResourceUnitRole",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "http://purl.obolibrary.org/obo/BFO_0000040"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/SystemCapability",
+      "label": "system capability",
+      "subtree_size": 2,
+      "residual_word": 3,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/Capability"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/SystemCapability",
+        "https://spec.industrialontologies.org/ontology/construct/Traceability"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/ProductionCapability",
+        "https://spec.industrialontologies.org/ontology/construct/StorageCapability"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/Capability",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/Capability"
+      ],
+      "stratum": "hard",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "supplychain",
+      "root": "https://spec.industrialontologies.org/ontology/construct/Trailer",
+      "label": "trailer",
+      "subtree_size": 1,
+      "residual_word": 3,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/Container"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/Trailer"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/FreightContainer",
+        "https://spec.industrialontologies.org/ontology/construct/Wagon"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/Agent",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/Container"
+      ],
+      "stratum": "easy",
+      "split": "heldout"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/DrugProductFormulationProcess",
+      "label": "drug product formulation process",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/ManufacturingProcess"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/DrugProductFormulationProcess"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/BatchRun",
+        "https://spec.industrialontologies.org/ontology/construct/BiomanufacturingProductionProcess",
+        "https://spec.industrialontologies.org/ontology/construct/ChemicalSynthesisProcess",
+        "https://spec.industrialontologies.org/ontology/construct/PoolingProcess",
+        "https://spec.industrialontologies.org/ontology/construct/ProductionCultureProductionPhase",
+        "https://spec.industrialontologies.org/ontology/construct/PurificationProcess",
+        "https://spec.industrialontologies.org/ontology/construct/SeedTrain",
+        "https://spec.industrialontologies.org/ontology/construct/SplittingProcess",
+        "https://spec.industrialontologies.org/ontology/construct/UpstreamBiomanufacturingProcess",
+        "https://spec.industrialontologies.org/ontology/construct/ViralClearance"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/BiomanufacturingProductionProcess",
+        "confidence": 0.6666666666666666,
+        "correct_direct": false,
+        "correct_ancestor": false
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/ManufacturingProcess"
+      ],
+      "stratum": "easy",
+      "split": "pilot"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "biopharma",
+      "root": "https://spec.industrialontologies.org/ontology/construct/ExhaustGasRemovalCapability",
+      "label": "exhaust gas removal capability",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/GasTransferCapability"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/ExhaustGasRemovalCapability"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/AerationCapability"
+      ],
+      "hard": false,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/FluidTransferCapability",
+        "confidence": 0.3333333333333333,
+        "correct_direct": false,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/GasTransferCapability"
+      ],
+      "stratum": "easy",
+      "split": "pilot"
+    },
+    {
+      "source": "iof-202603",
+      "ontology": "IOF",
+      "lobe": "core",
+      "root": "https://spec.industrialontologies.org/ontology/construct/PhysicalLocationIdentifier",
+      "label": "physical location identifier",
+      "subtree_size": 1,
+      "residual_word": 0,
+      "parents": [
+        "https://spec.industrialontologies.org/ontology/construct/Identifier"
+      ],
+      "subtree": [
+        "https://spec.industrialontologies.org/ontology/construct/PhysicalLocationIdentifier"
+      ],
+      "siblings": [
+        "https://spec.industrialontologies.org/ontology/construct/OrganizationIdentifier"
+      ],
+      "hard": true,
+      "analogical": {
+        "prediction": "https://spec.industrialontologies.org/ontology/construct/Identifier",
+        "confidence": 0.6666666666666666,
+        "correct_direct": true,
+        "correct_ancestor": true
+      },
+      "gold_direct": [
+        "https://spec.industrialontologies.org/ontology/construct/Identifier"
+      ],
+      "stratum": "hard",
+      "split": "pilot"
+    }
+  ],
+  "sha256_roots": "5aaa764ac1b31caebb706fb094354f9017bf3e9c521b54c0d2b409ee940e5751"
+}

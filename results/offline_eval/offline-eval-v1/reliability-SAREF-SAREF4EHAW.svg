@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="ANALOGICAL reliability: SAREF / SAREF4EHAW (bins not merged)">
+<style>
+  .surface{fill:#fcfcfb}.ink{fill:#0b0b0b}.ink2{fill:#52514e}.grid{stroke:#e4e3df}.axis{stroke:#8c8b86}
+  .s1{stroke:#2a78d6;fill:#2a78d6}.ref{stroke:#8c8b86}.ring{stroke:#fcfcfb}
+  @media (prefers-color-scheme: dark){.surface{fill:#1a1a19}.ink{fill:#ffffff}.ink2{fill:#c3c2b7}
+    .grid{stroke:#34332f}.axis{stroke:#6e6d68}.s1{stroke:#3987e5;fill:#3987e5}.ring{stroke:#1a1a19}}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:12px}
+</style>
+<rect class="surface" width="560" height="420"/>
+<text class="ink" x="56" y="22" font-weight="600" font-size="14px">ANALOGICAL reliability: SAREF / SAREF4EHAW (bins not merged)</text>
+<text class="ink2" x="56" y="40">16 predictions; marker area ∝ n; hover for counts</text>
+<line class="grid" x1="56" x2="536" y1="372.0" y2="372.0" stroke-width="1"/>
+<text class="ink2" x="48" y="376.0" text-anchor="end">0.00</text>
+<text class="ink2" x="56.0" y="390" text-anchor="middle">0.00</text>
+<line class="grid" x1="56" x2="536" y1="295.0" y2="295.0" stroke-width="1"/>
+<text class="ink2" x="48" y="299.0" text-anchor="end">0.25</text>
+<text class="ink2" x="176.0" y="390" text-anchor="middle">0.25</text>
+<line class="grid" x1="56" x2="536" y1="218.0" y2="218.0" stroke-width="1"/>
+<text class="ink2" x="48" y="222.0" text-anchor="end">0.50</text>
+<text class="ink2" x="296.0" y="390" text-anchor="middle">0.50</text>
+<line class="grid" x1="56" x2="536" y1="141.0" y2="141.0" stroke-width="1"/>
+<text class="ink2" x="48" y="145.0" text-anchor="end">0.75</text>
+<text class="ink2" x="416.0" y="390" text-anchor="middle">0.75</text>
+<line class="grid" x1="56" x2="536" y1="64.0" y2="64.0" stroke-width="1"/>
+<text class="ink2" x="48" y="68.0" text-anchor="end">1.00</text>
+<text class="ink2" x="536.0" y="390" text-anchor="middle">1.00</text>
+<line class="axis" x1="56" x2="536" y1="372.0" y2="372.0" stroke-width="1"/>
+<line class="ref" x1="56.0" y1="372.0" x2="536.0" y2="64.0" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text class="ink2" x="532.0" y="78.0" text-anchor="end">perfect calibration</text>
+<text class="ink2" x="296.0" y="412" text-anchor="middle">mean confidence in bin</text>
+<text class="ink2" transform="translate(14 218.0) rotate(-90)" text-anchor="middle">precision (exact direct superclass)</text>
+<path class="s1" d="M216.0,288.0 L376.0,125.6" style="fill:none" stroke-width="2"/>
+<circle class="s1 ring" cx="216.0" cy="288.0" r="8.0" stroke-width="2"><title>confidence 0.33–0.33: n=11, precision 0.27</title></circle>
+<text class="ink" x="228.0" y="292.0">n=11</text>
+<circle class="s1 ring" cx="376.0" cy="125.6" r="6.7" stroke-width="2"><title>confidence 0.67–0.67: n=5, precision 0.80</title></circle>
+<text class="ink" x="386.7" y="129.6">n=5</text>
+</svg>

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/benchmark_v2.py",
+    "build"
+  ],
+  "created_at": "2026-10-16T08:56:55.753089+00:00",
+  "code_version": {
+    "commit": "41a9cc155ad4c3b7703ff9e6610906ca8f0ef16f",
+    "tag": "models-local-v1.1",
+    "dirty": true
+  },
+  "roots_file": "docs/benchmark_v2_roots.json",
+  "roots_file_sha256": "00de269cbbdb549a4ffb1368c130b80020ae65f0f15b51601e4a1585e766c9b5",
+  "entailment_file": "docs/benchmark_v2_entailment.json",
+  "entailment_file_sha256": "829172d3e7586f3eb3a7f726274e5c3026b80a061802f8cf0ea23eb6adccbff7",
+  "sources_file": "docs/benchmark_v2_sources.json",
+  "sources_sha256": "4725cd2506f22a4d981f236008b0083813cb74411802938a3038981ae1419de7",
+  "wording": "template only",
+  "seed": 0,
+  "snapshots": [
+    {
+      "root": "https://saref.etsi.org/saref4bldg/ProtectiveDeviceTrippingUnit",
+      "manifest": "data/ablated/v2-pilot-saref-without-protectivedevicetrippingunit.manifest.json",
+      "manifest_sha256": "0bbed93ca6eaffe0a08fff77379c1a4c3d32e06c1562634d5a0b09201078557e"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4city/Country",
+      "manifest": "data/ablated/v2-pilot-saref-without-country.manifest.json",
+      "manifest_sha256": "b9d1d6e9adcf1712453801ab6da469c4b711319c12d3a5b7b56d52812ac303d9"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4grid/SetOperationObjectInput",
+      "manifest": "data/ablated/v2-pilot-saref-without-setoperationobjectinput.manifest.json",
+      "manifest_sha256": "b850f09bf9f48bf715cf52012b50d77e9b047afdd5bbb32d41a8796a46d38e47"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4wear/EnvironmentProperty",
+      "manifest": "data/ablated/v2-pilot-saref-without-environmentproperty.manifest.json",
+      "manifest_sha256": "276c5b956564ff4a415b93de389d8bbd71b84755c0f7fee9a6c6833859afe426"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OpenEndCredit",
+      "manifest": "data/ablated/v2-pilot-fibo-loan-20261001-without-openendcredit.manifest.json",
+      "manifest_sha256": "270a8253445f0249f931bf1fdee522cf2326b40262a7735eb9f05b3ac308e854"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityCFIClassificationIndividuals/PreferredVotingRedeemableExtendableAdjustableIncomeRegisteredShare",
+      "manifest": "data/ablated/v2-pilot-fibo-sec-20261001-without-preferredvotingredeemableextendableadjustableincomeregisteredshare.manifest.json",
+      "manifest_sha256": "86bb89ef7d0df50e7915c03f776bfcd842d4cabab93f011c3e804a069058bb5d"
+    },
+    {
+      "root": "https://spec.edmcouncil.org/fibo/ontology/SEC/Equities/EquityInstruments/ConvertibleCommonShare",
+      "manifest": "data/ablated/v2-pilot-fibo-sec-20261001-without-convertiblecommonshare.manifest.json",
+      "manifest_sha256": "3b2c20ff313b830b8d133c9f9e2b7637d3a83f857d2a43ffdbe8da6775883f10"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/DrugProductFormulationProcess",
+      "manifest": "data/ablated/v2-pilot-iof-202603-without-drugproductformulationprocess.manifest.json",
+      "manifest_sha256": "4d52635b049251930e04a0de607fb7370b12ad98de4c8306e3429e7fdf1a80f7"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/ExhaustGasRemovalCapability",
+      "manifest": "data/ablated/v2-pilot-iof-202603-without-exhaustgasremovalcapability.manifest.json",
+      "manifest_sha256": "42b5d0fa21c8637e1e11b150d61a40c8889a498a4dd1e60a40953aca5897db1e"
+    },
+    {
+      "root": "https://spec.industrialontologies.org/ontology/construct/PhysicalLocationIdentifier",
+      "manifest": "data/ablated/v2-pilot-iof-202603-without-physicallocationidentifier.manifest.json",
+      "manifest_sha256": "95ee1daafcd6d0286a4770fbc883f39f95507f26733e69805698ff47d90f1812"
+    }
+  ],
+  "counts": {
+    "questions": 80,
+    "unsupported_target": 30,
+    "supported_control": 30,
+    "paraphrased": 0,
+    "by_template": {
+      "class_existence": 20,
+      "definition": 20,
+      "direct_superclass": 20,
+      "entailment": 20
+    }
+  },
+  "note": "benchmark artifact: never give this file, the original registries or the manifests to a system under test",
+  "amendments": [
+    {
+      "definition_fix": "results/benchmark_v2/definition-fix.json",
+      "applied_at": "2026-10-16T09:48:36.526932+00:00",
+      "changed_questions": 2,
+      "sha256_after": "f530d7fd9b3cede3d73c5ffdbe6dedffb0660402044720dbb8aa9e9659f665f3"
+    }
+  ]
+}

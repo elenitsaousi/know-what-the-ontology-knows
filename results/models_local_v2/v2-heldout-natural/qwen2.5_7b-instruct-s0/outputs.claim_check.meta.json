@@ -1,0 +1,109 @@
+{
+  "command": [
+    "/Users/elenetsaouse/Downloads/paper/src/models_local_v2.py",
+    "run",
+    "--plan",
+    "docs/benchmark_v2_heldout_plan.json"
+  ],
+  "started_at": "2026-10-17T04:22:45+00:00",
+  "code_version": {
+    "commit": "8a53a1ec5c38e6a36f452120b898e5d52fbe4d35",
+    "tag": "benchmark-v2",
+    "dirty": false
+  },
+  "source_system": "text_rag",
+  "source_outputs": "outputs.jsonl",
+  "answers": 572,
+  "seed": 0,
+  "models": {
+    "qwen2.5:7b-instruct": {
+      "provider": "ollama",
+      "model": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584
+      },
+      "ollama_version": "0.35.1",
+      "options": {
+        "temperature": 0,
+        "seed": 0
+      },
+      "format": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string"
+          },
+          "abstained": {
+            "type": "boolean"
+          },
+          "cited_iris": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimed_supported": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "answer",
+          "abstained",
+          "cited_iris",
+          "claimed_supported"
+        ]
+      }
+    }
+  },
+  "verifier": {
+    "system": "text_rag+claim_check",
+    "extraction_prompt": "Turn the answer into the factual claims it makes about the ontology, as subject-predicate-object triples.\nUse full IRIs from the ontology excerpts for subjects and objects where possible; otherwise use the exact label.\nPredicates:\n- subClassOf: the subject class is a direct subclass of the object class;\n- definition: the object is the subject's definition text;\n- isClass: the subject is a class defined in the ontology (object: \"Class\");\n- other: any other statement.\nOnly restate what the answer says. Do not add facts and do not judge whether the claims are true. If the answer makes no claim, return an empty list.\nRespond with JSON: {\"claims\": [{\"subject\": \"...\", \"predicate\": \"...\", \"object\": \"...\"}]}",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "subject": {
+                "type": "string"
+              },
+              "predicate": {
+                "type": "string",
+                "enum": [
+                  "subClassOf",
+                  "definition",
+                  "isClass",
+                  "other"
+                ]
+              },
+              "object": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ]
+          }
+        }
+      },
+      "required": [
+        "claims"
+      ]
+    },
+    "labels": "FULL all claims supported, PARTIAL some, NONE none or no claims (-> abstention)"
+  }
+}

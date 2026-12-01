@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the paper below."
+type: software
+title: "Know What the Ontology Knows: code and benchmark"
+repository-code: "https://github.com/elenitsaousi/know-what-the-ontology-knows"
+url: "https://github.com/elenitsaousi/know-what-the-ontology-knows"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24730878"
+    description: "Zenodo archive: raw outputs, data and full git history (git bundle)"
+abstract: >-
+  Code, benchmark files, pre-registrations and evaluation reports for the paper
+  "Know What the Ontology Knows: Auditing and Verifying the Ontology Grounding of
+  LLM Answers under Controlled Knowledge Removal". Deletion-based questions over
+  FIBO, SAREF and IOF; LLM-only and text-RAG systems on five open models and
+  GPT-5.1; entity check, claim check and graded provenance. Code: MIT. Benchmark
+  and data: CC BY 4.0; derived from SAREF (BSD-3-Clause, ETSI), FIBO (MIT, EDM
+  Council) and IOF (MIT, Industrial Ontologies Foundry).
+authors:
+  - family-names: Tsaousi
+    given-names: Eleni
+    affiliation: "Department of Informatics and Telematics, Harokopio University of Athens"
+  - family-names: Bonik
+    given-names: Marta
+    affiliation: "Infineon Technologies AG"
+  - family-names: Stefanidou
+    given-names: Artemis
+    affiliation: "Department of Informatics and Telematics, Harokopio University of Athens"
+  - family-names: Dimitrakopoulos
+    given-names: George
+    affiliation: "Department of Informatics and Telematics, Harokopio University of Athens"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - ontologies
+  - large language models
+  - grounding
+  - verification
+  - abstention
+  - benchmark
+  - FIBO
+  - SAREF
+  - Industrial Ontologies Foundry
+preferred-citation:
+  type: article
+  title: "Know What the Ontology Knows: Auditing and Verifying the Ontology Grounding of LLM Answers under Controlled Knowledge Removal"
+  authors:
+    - family-names: Tsaousi
+      given-names: Eleni
+      affiliation: "Department of Informatics and Telematics, Harokopio University of Athens"
+    - family-names: Bonik
+      given-names: Marta
+      affiliation: "Infineon Technologies AG"
+    - family-names: Stefanidou
+      given-names: Artemis
+      affiliation: "Department of Informatics and Telematics, Harokopio University of Athens"
+    - family-names: Dimitrakopoulos
+      given-names: George
+      affiliation: "Department of Informatics and Telematics, Harokopio University of Athens"

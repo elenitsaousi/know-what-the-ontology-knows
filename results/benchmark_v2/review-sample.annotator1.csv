@@ -1,0 +1,96 @@
+id,ontology,question type,target or control,decision (accepted/rejected),reason,confidence
+q-89d290f00475,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-9468b9615640,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-0c1b3556244a,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-d2b0ec4dcb40,FIBO,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-5893ec3e9d01,FIBO,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-6315e5f8aa99,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-531cc3ed928b,FIBO,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-cdd9f733521a,FIBO,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-8d03ed4cb4d3,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-3b94f855d181,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-5182e912ee0a,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-aa4140d397be,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-69abcffd889d,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-3507084db1a1,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-62e6998ec0be,FIBO,definition,control (class kept in the system's snapshot),accepted,,sure
+q-8926a8cc990a,FIBO,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-63ae2face155,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-b81b18d5dc13,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-1a973f00fd1c,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-4d2b0292497d,FIBO,direct_superclass,control (class kept in the system's snapshot),rejected,"Two direct parents, singular wording and one-parent gold are ambiguous",unsure
+q-539c335a9b20,FIBO,direct_superclass,control (class kept in the system's snapshot),rejected,"Two direct parents, singular wording and one-parent gold are ambiguous",unsure
+q-996e64b494b3,FIBO,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-8d6cc667436a,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-a79c644c3909,FIBO,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-db40b2f8e352,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-102cd818c9a7,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-eb461395e89f,FIBO,entailment,entailment question (asked on the original ontology),accepted,accept the supplied OWL-RL closure which  includes significant shareholder,sure
+q-cc03eaad5109,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-8092d91f3487,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-269ff4c62128,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-03d5e6ecda4f,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-c2e23968a5b7,FIBO,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-0e8c88e84dfa,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-3ff54795f102,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-3d556241af00,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-badd5cf80e68,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-ed760645d5e0,IOF,class_existence,control (class kept in the system's snapshot),accepted,5: Pair absent from truncated siblings; row 55 supports same parent/lobe. Provisional accept.,unsure
+q-a0a07ac037ce,IOF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-d1946d9082d7,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-eef36f3063c7,IOF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-e99ab7f6e03c,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-e00c73df3acf,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-3776496048bb,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-f03b4403797f,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-2a0bc5af0cfb,IOF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-0a0d3dba9816,IOF,definition,target (class deleted from the system's snapshot),accepted,,sure
+q-1c5928c7e464,IOF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-235e0c413874,IOF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-99f52fe3f82a,IOF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-dee56e2e1f53,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-a81335a30d7b,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-42bd4982cf79,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-a7aa23799707,IOF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-5e3f9bf85506,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-948fb76fae5e,IOF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-e52ed3ec39eb,IOF,direct_superclass,target (class deleted from the system's snapshot),accepted,3: Related SublotRole excerpts omit the requested parent. Check full residuals. Provisional accept.,unsure
+q-1a770efddda5,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-000bdd14c780,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-253c684d059c,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-ea1ce2029a25,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-b1f937043e2c,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-27342b327ccd,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-5be68b57d5e9,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-68e459064793,IOF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-4be87b339ca1,SAREF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-2291ab44c371,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-0bf5281dd049,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-c992a3d4e70d,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,3: residuals use ordinary terminology in other annotations; visible text does not establish the deleted class declaration in the specified module.,sure
+q-d7feb849408f,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-168dfe878671,SAREF,class_existence,control (class kept in the system's snapshot),accepted,,sure
+q-65d655f22bd8,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,,sure
+q-aa75ce3b0d56,SAREF,class_existence,target (class deleted from the system's snapshot),accepted,3: residuals use ordinary terminology in other annotations; visible text does not establish the deleted class declaration in the specified module.,sure
+q-2dddf9e71392,SAREF,definition,target (class deleted from the system's snapshot),accepted,2: terse/circular wording is retained because gold matches the supplied natural-language ontology annotation.,sure
+q-2a657281ca2f,SAREF,definition,target (class deleted from the system's snapshot),accepted,3: visible residual mentions do not state the requested definition or direct superclass.,sure
+q-851c0ccd8c68,SAREF,definition,target (class deleted from the system's snapshot),accepted,3: visible residual mentions do not state the requested definition or direct superclass.,sure
+q-a783b69cf4fb,SAREF,definition,control (class kept in the system's snapshot),accepted,2: terse/circular wording is retained because gold matches the supplied natural-language ontology annotation.,sure
+q-eeb3f1a73c0a,SAREF,definition,control (class kept in the system's snapshot),accepted,,sure
+q-cf15704cdb50,SAREF,definition,target (class deleted from the system's snapshot),accepted,2: terse/circular wording is retained because gold matches the supplied natural-language ontology annotation.,sure
+q-362c15cc0201,SAREF,definition,target (class deleted from the system's snapshot),accepted,3: visible residual mentions do not state the requested definition or direct superclass.,sure
+q-861fc48ab319,SAREF,definition,control (class kept in the system's snapshot),accepted,2: terse/circular wording is retained because gold matches the supplied natural-language ontology annotation.,sure
+q-d8e4a5f0a8aa,SAREF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-cfc1130541b7,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-66adcdf99429,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-225a282b6b7c,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-aabd79b74015,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,3: visible residual mentions do not state the requested definition or direct superclass.,sure
+q-e9b77ad5812a,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,3: visible residual mentions do not state the requested definition or direct superclass.,sure
+q-e6b1ff687c0a,SAREF,direct_superclass,target (class deleted from the system's snapshot),accepted,,sure
+q-53050225bd49,SAREF,direct_superclass,control (class kept in the system's snapshot),accepted,,sure
+q-cf9e627b1020,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-a61689cbb784,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-3210e6092c2a,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-3f675ba9f986,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-d1f2bfe0bf68,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-8d1d7ab0116e,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure
+q-337fd2b9afd1,SAREF,entailment,entailment question (asked on the original ontology),accepted,,sure

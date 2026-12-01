@@ -1,0 +1,28 @@
+# SAREF held-out ablation roots (never seen by the verifiers; none of these classes, nor any of
+# their siblings, appears in the pilot benchmark). Selected deterministically from
+# results/candidates-saref.csv and results/registry-saref; see docs/heldout-selection-saref.json.
+# All: subtree size 1, no collateral, no identifier/phrase residual mentions, a definition, a direct
+# named superclass, >= 2 sibling classes under it; no two roots are siblings of each other.
+#
+# Group word_residual (5): only word-level residual mentions; fewest mentions, then most siblings;
+# at most 2 per lobe.
+https://saref.etsi.org/saref4watr/Manhole
+https://saref.etsi.org/saref4city/District
+https://saref.etsi.org/saref4watr/Ocean
+https://saref.etsi.org/saref4bldg/Interceptor
+https://saref.etsi.org/saref4bldg/Controller
+#
+# Group hard_siblings (13): no residual mentions at all; round-robin over lobes, most siblings first.
+https://saref.etsi.org/saref4auto/DecimalProperty
+https://saref.etsi.org/saref4bldg/CommunicationAppliance
+https://saref.etsi.org/saref4ehaw/FunctionalDevice
+https://saref.etsi.org/saref4envi/CollectionOfBuildings
+https://saref.etsi.org/saref4grid/GetOperationPropertyInput
+https://saref.etsi.org/saref4lift/DirectCurrentConnectionPoint
+https://saref.etsi.org/saref4watr/HydroelectricPowerPlant
+https://saref.etsi.org/saref4wear/ElectricalSafetyProperty
+https://saref.etsi.org/saref4auto/TrafficManagementCentre
+https://saref.etsi.org/saref4bldg/ElectricTimeControl
+https://saref.etsi.org/saref4envi/AnaerobicDigester
+https://saref.etsi.org/saref4watr/FireHydrant
+https://saref.etsi.org/saref4envi/IncineratorWithoutRecovery

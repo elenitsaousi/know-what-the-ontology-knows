@@ -1,0 +1,205 @@
+{
+  "rule": "see header of docs/heldout-roots-saref.txt",
+  "source_candidates": "results/candidates-saref.csv",
+  "excluded_pilot_entities": "every entity of results/benchmark-saref-pilot.template.jsonl",
+  "roots": [
+    {
+      "root": "https://saref.etsi.org/saref4watr/Manhole",
+      "lobe": "SAREF4WATR",
+      "label": "Manhole",
+      "siblings": 4,
+      "residual_word": 1,
+      "superclasses": [
+        "https://saref.etsi.org/saref4watr/TransportAsset"
+      ],
+      "group": "word_residual"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4city/District",
+      "lobe": "SAREF4CITY",
+      "label": "District",
+      "siblings": 3,
+      "residual_word": 1,
+      "superclasses": [
+        "https://saref.etsi.org/saref4city/AdministrativeArea"
+      ],
+      "group": "word_residual"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/Ocean",
+      "lobe": "SAREF4WATR",
+      "label": "Ocean",
+      "siblings": 3,
+      "residual_word": 1,
+      "superclasses": [
+        "https://saref.etsi.org/saref4watr/SinkAsset"
+      ],
+      "group": "word_residual"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/Interceptor",
+      "lobe": "SAREF4BLDG",
+      "label": "Interceptor",
+      "siblings": 2,
+      "residual_word": 2,
+      "superclasses": [
+        "https://saref.etsi.org/saref4bldg/FlowTreatmentDevice"
+      ],
+      "group": "word_residual"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/Controller",
+      "lobe": "SAREF4BLDG",
+      "label": "Controller",
+      "siblings": 6,
+      "residual_word": 4,
+      "superclasses": [
+        "https://saref.etsi.org/saref4bldg/DistributionControlDevice"
+      ],
+      "group": "word_residual"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/DecimalProperty",
+      "lobe": "SAREF4AUTO",
+      "label": "DecimalProperty",
+      "siblings": 18,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/core/Property"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/CommunicationAppliance",
+      "lobe": "SAREF4BLDG",
+      "label": "Communication appliance",
+      "siblings": 8,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4bldg/FlowTerminal"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4ehaw/FunctionalDevice",
+      "lobe": "SAREF4EHAW",
+      "label": "Functional device",
+      "siblings": 20,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/core/Device"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/CollectionOfBuildings",
+      "lobe": "SAREF4ENVI",
+      "label": "Collection of buildings",
+      "siblings": 3,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4envi/Perimeter"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4grid/GetOperationPropertyInput",
+      "lobe": "SAREF4GRID",
+      "label": "Get Operation Property Input",
+      "siblings": 5,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4grid/CosemOperationInput"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4lift/DirectCurrentConnectionPoint",
+      "lobe": "SAREF4LIFT",
+      "label": "Direct Current Connection Point",
+      "siblings": 2,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4lift/ElectricalConnectionPoint"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/HydroelectricPowerPlant",
+      "lobe": "SAREF4WATR",
+      "label": "Hydroelectric power plant",
+      "siblings": 4,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4watr/WaterInfrastructure"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4wear/ElectricalSafetyProperty",
+      "lobe": "SAREF4WEAR",
+      "label": "Electrical safety property",
+      "siblings": 2,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4wear/WearableProperty"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4auto/TrafficManagementCentre",
+      "lobe": "SAREF4AUTO",
+      "label": "TrafficManagementCentre",
+      "siblings": 2,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4auto/AutomotiveEntity"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4bldg/ElectricTimeControl",
+      "lobe": "SAREF4BLDG",
+      "label": "Electric time control",
+      "siblings": 5,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4bldg/FlowController"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/AnaerobicDigester",
+      "lobe": "SAREF4ENVI",
+      "label": "Anaerobic digester",
+      "siblings": 2,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4envi/WasteTreatmentDevice"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4watr/FireHydrant",
+      "lobe": "SAREF4WATR",
+      "label": "Fire hydrant",
+      "siblings": 3,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4watr/WaterDevice"
+      ],
+      "group": "hard_siblings"
+    },
+    {
+      "root": "https://saref.etsi.org/saref4envi/IncineratorWithoutRecovery",
+      "lobe": "SAREF4ENVI",
+      "label": "Incinerator without recovery",
+      "siblings": 2,
+      "residual_word": 0,
+      "superclasses": [
+        "https://saref.etsi.org/saref4envi/WasteDisposalDevice"
+      ],
+      "group": "hard_siblings"
+    }
+  ]
+}

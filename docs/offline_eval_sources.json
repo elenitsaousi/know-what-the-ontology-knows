@@ -1,0 +1,8 @@
+[
+  {"name": "saref", "ontology": "SAREF", "root": "data/saref",
+   "candidates": "results/candidates-saref.csv", "original_registry": "results/registry-saref"},
+  {"name": "fibo-loan-20261001", "ontology": "FIBO", "root": "data/fibo", "domain": "LOAN", "lobe": "LOAN",
+   "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/",
+   "packaging_note": "FIBO release 20261001 (the release used for Table 2), repackaged without fibo/etc/ (non-ontology UML/Sparx sources); the original archive hash does not apply",
+   "candidates": "results/candidates-fibo-loan-20261001.csv", "original_registry": "results/registry-fibo-loan-20261001"}
+]

@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontogrounding pipeline</title>
+<style>
+:root {
+  --bg: #ffffff; --bg-alt: #f5f5f4; --fg: #1c1c1c; --muted: #6b6b6b; --line: #d4d4d2;
+  --accent: #2f5d7c; --accent-bg: #e6eef4; --bad: #9b2c2c; --bad-bg: #f8e9e9; --good: #2d6a3e;
+  --mark: #f3e3a8;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161616; --bg-alt: #1f1f1f; --fg: #e4e4e2; --muted: #9a9a98; --line: #3a3a38;
+    --accent: #8fb3cc; --accent-bg: #23303a; --bad: #e59a9a; --bad-bg: #3a2222; --good: #8cc79c;
+    --mark: #5a4a17;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { color-scheme: light dark; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 13px/1.45 var(--sans); }
+header { display: flex; align-items: baseline; gap: 16px; padding: 8px 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+header h1 { font-size: 14px; margin: 0; font-weight: 600; }
+nav { display: flex; gap: 0; }
+nav button { border: 1px solid var(--line); border-right: none; background: var(--bg); color: var(--fg); padding: 3px 12px; font: inherit; cursor: pointer; }
+nav button:last-child { border-right: 1px solid var(--line); }
+nav button[aria-selected="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+#jobstate { color: var(--muted); margin-left: auto; }
+main { padding: 10px 12px 0; }
+section.tab { display: none; }
+section.tab.active { display: block; }
+h2 { font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+h2:first-child { margin-top: 4px; }
+.bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 0 0 8px; }
+.bar label { display: inline-flex; gap: 5px; align-items: center; }
+select, input, button { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); padding: 2px 6px; border-radius: 0; }
+input[type=number] { width: 5em; }
+input[type=checkbox] { padding: 0; }
+button { cursor: pointer; }
+button.primary { border-color: var(--accent); color: var(--accent); }
+button:disabled { color: var(--muted); border-color: var(--line); cursor: default; }
+.muted { color: var(--muted); }
+.mono, .iri, pre, code { font-family: var(--mono); font-size: 12px; }
+.iri { white-space: nowrap; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid var(--line); padding: 2px 6px; text-align: left; vertical-align: top; }
+th { background: var(--bg-alt); font-weight: 600; white-space: nowrap; }
+th.sortable { cursor: pointer; }
+th .arrow { color: var(--accent); }
+tbody tr.selected td { background: var(--accent-bg); }
+tbody tr.clickable { cursor: pointer; }
+td.num { font-variant-numeric: tabular-nums; }
+.wrap { overflow-x: auto; }
+.scroll { max-height: 62vh; overflow: auto; border-bottom: 1px solid var(--line); }
+.scroll table th { position: sticky; top: 0; }
+.yes { color: var(--good); }
+.no { color: var(--bad); }
+.bad { color: var(--bad); }
+mark { background: var(--mark); color: inherit; }
+dl.kv { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; margin: 0 0 8px; }
+dl.kv dt { color: var(--muted); }
+dl.kv dd { margin: 0; }
+#error { display: none; margin: 8px 12px 0; padding: 4px 8px; border: 1px solid var(--bad); background: var(--bad-bg); color: var(--bad); white-space: pre-wrap; font-family: var(--mono); font-size: 12px; }
+#error button { float: right; }
+.review-q { font-size: 16px; margin: 6px 0 10px; }
+.keys { color: var(--muted); }
+.keys b { font-family: var(--mono); color: var(--fg); font-weight: normal; border: 1px solid var(--line); padding: 0 4px; }
+#jobs { margin: 16px 12px 12px; border-top: 1px solid var(--line); }
+#jobs details { border-bottom: 1px solid var(--line); padding: 3px 0; }
+#jobs summary { cursor: pointer; }
+#jobs pre { max-height: 260px; overflow: auto; background: var(--bg-alt); border: 1px solid var(--line); padding: 6px; margin: 4px 0; white-space: pre-wrap; }
+.status-running { color: var(--accent); }
+.status-failed { color: var(--bad); }
+.status-succeeded { color: var(--good); }
+.triples div + div { margin-top: 2px; }
+td.qtext { min-width: 20em; }
+.nowrap { white-space: nowrap; }
+.answer { white-space: pre-wrap; }
+pre.context { max-height: 340px; overflow: auto; background: var(--bg-alt); border: 1px solid var(--line); padding: 6px; margin: 0; white-space: pre-wrap; }
+td.metric { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ci { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ontogrounding pipeline</h1>
+  <nav role="tablist">
+    <button role="tab" data-tab="candidates" aria-selected="true">Candidates</button>
+    <button role="tab" data-tab="snapshot">Snapshot</button>
+    <button role="tab" data-tab="questions">Questions</button>
+    <button role="tab" data-tab="review">Review</button>
+    <button role="tab" data-tab="ask">Ask</button>
+    <button role="tab" data-tab="results">Results</button>
+  </nav>
+  <span id="jobstate"></span>
+</header>
+<div id="error"><button type="button" id="error-close">close</button><span></span></div>
+<main>
+
+<section class="tab active" id="tab-candidates">
+  <div class="bar">
+    <label>File <select id="cand-file"></select></label>
+    <label>Lobe <select id="cand-lobe"><option value="">all</option></select></label>
+    <label>Max subtree <input type="number" id="cand-max" min="1" placeholder="any"></label>
+    <label><input type="checkbox" id="cand-clean"> no identifier/phrase leaks</label>
+    <label><input type="checkbox" id="cand-nocoll"> no collateral</label>
+    <span id="cand-count" class="muted"></span>
+  </div>
+  <div class="bar">
+    <label>Input <select id="in-dir"></select></label>
+    <label>Ontology <select id="in-ont"></select></label>
+    <label><input type="checkbox" id="in-rec"> recursive</label>
+    <button type="button" id="cand-run">Rank candidates</button>
+    <button type="button" id="cand-ablate" class="primary" disabled>Ablate selected (--fast)</button>
+    <span id="cand-selected" class="muted">no root selected</span>
+  </div>
+  <div class="scroll" id="cand-table"></div>
+</section>
+
+<section class="tab" id="tab-snapshot">
+  <div class="bar">
+    <label>Manifest <select id="snap-file"></select></label>
+    <button type="button" id="snap-questions">Generate questions for this snapshot</button>
+  </div>
+  <div id="snap-body"></div>
+</section>
+
+<section class="tab" id="tab-questions">
+  <div class="bar">
+    <label>Snapshot <select id="q-manifest"></select></label>
+    <label>Wording <select id="q-mode"></select></label>
+    <label>Controls <input type="number" id="q-controls" min="0" max="100" placeholder="auto"></label>
+    <button type="button" id="q-run" class="primary">Generate</button>
+  </div>
+  <div class="bar">
+    <label>Questions file <select id="q-file"></select></label>
+    <span id="q-meta" class="muted"></span>
+  </div>
+  <div class="wrap" id="q-table"></div>
+  <p class="muted">guessable: the superclass answer appears in the entity's own label (guessable_from_name). Controls: empty = about one control question per target question.</p>
+</section>
+
+<section class="tab" id="tab-review">
+  <div class="bar">
+    <label>Questions file <select id="r-file"></select></label>
+    <span id="r-progress"></span>
+    <button type="button" id="r-next-open">Next unreviewed</button>
+    <button type="button" id="r-export">Export merged copy</button>
+    <span id="r-export-out" class="muted"></span>
+  </div>
+  <p class="keys"><b>A</b> accept &nbsp; <b>R</b> reject with reason &nbsp; <b>S</b> skip &nbsp; <b>B</b> back</p>
+  <div id="r-body"></div>
+  <div class="bar" id="r-reason-bar" hidden>
+    <label>Reason <input type="text" id="r-reason" size="60" placeholder="short reason, Enter to save, Esc to cancel"></label>
+  </div>
+</section>
+
+<section class="tab" id="tab-ask">
+  <div class="bar">
+    <label>Questions file <select id="a-file"></select></label>
+    <label>Question <select id="a-question" style="max-width: 50em"></select></label>
+    <label>Model <select id="a-model"></select></label>
+    <button type="button" id="a-run" class="primary">Ask</button>
+    <span id="a-state" class="muted"></span>
+  </div>
+  <p class="muted">The model receives only the question text and a short instruction, never ontology context. Temperature 0, seed 0. Every call is logged to results/ask-log.jsonl.</p>
+  <div class="wrap" id="a-table"></div>
+</section>
+
+<section class="tab" id="tab-results">
+  <div class="bar">
+    <label>Run <select id="res-run"></select></label>
+    <label>Templates <select id="res-template"></select></label>
+    <button type="button" id="res-eval">Re-evaluate</button>
+    <span id="res-meta" class="muted"></span>
+  </div>
+  <div class="wrap" id="res-metrics"></div>
+  <p class="muted">value (numerator/denominator) [95% bootstrap interval, clustered by split_group]. – = undefined (no denominator). Run <code>python run_experiment.py</code> to add runs, <code>python -m src.verify --run …</code> to add verifiers.</p>
+  <div id="res-verification"></div>
+  <h2>Answers</h2>
+  <div class="bar">
+    <label>System <select id="res-system"></select></label>
+    <label>Model <select id="res-model"></select></label>
+    <label>Role <select id="res-role"></select></label>
+    <label>Question template <select id="res-qtemplate"></select></label>
+    <span id="res-count" class="muted"></span>
+  </div>
+  <div class="scroll" id="res-answers"></div>
+  <div id="res-detail"></div>
+</section>
+
+</main>
+<div id="jobs"><h2>Jobs</h2><div id="jobs-list" class="muted">none yet</div></div>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const state = { files: null, candidates: null, candSort: { key: "score", dir: 1 }, selectedRoot: null,
+                questions: {}, review: { file: null, data: null, index: 0 }, asks: [], jobsSeen: {} };
+
+// ------------------------------------------------------------ helpers
+function esc(text) {
+  return String(text ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+const PREFIXES = [
+  ["saref:", "https://saref.etsi.org/core/"],
+  ["rdf:", "http://www.w3.org/1999/02/22-rdf-syntax-ns#"],
+  ["rdfs:", "http://www.w3.org/2000/01/rdf-schema#"],
+  ["owl:", "http://www.w3.org/2002/07/owl#"],
+  ["xsd:", "http://www.w3.org/2001/XMLSchema#"],
+  ["skos:", "http://www.w3.org/2004/02/skos/core#"],
+  ["dcterms:", "http://purl.org/dc/terms/"],
+  ["time:", "http://www.w3.org/2006/time#"],
+  ["geo:", "http://www.w3.org/2003/01/geo/wgs84_pos#"],
+  ["schema:", "http://schema.org/"],
+  ["fibo-", "https://spec.edmcouncil.org/fibo/ontology/"],
+];
+function prefixed(iri) {
+  const s = String(iri);
+  const ext = s.match(/^https:\/\/saref\.etsi\.org\/saref4(\w+)\/(.*)$/);
+  if (ext) return "s4" + ext[1] + ":" + ext[2];
+  for (const [p, ns] of PREFIXES) if (s.startsWith(ns) && s.length > ns.length) return p + s.slice(ns.length);
+  return s;
+}
+const iri = (s) => `<span class="iri" title="${esc(s)}">${esc(prefixed(s))}</span>`;
+const yesno = (v) => v ? '<span class="yes">yes</span>' : '<span class="no">no</span>';
+function term(t) {
+  if (!t) return "";
+  if (t.kind === "iri") return iri(t.value);
+  if (t.kind === "literal") {
+    const text = t.value.length > 60 ? t.value.slice(0, 57) + "…" : t.value;
+    return `<span class="mono" title="${esc(t.value)}">"${esc(text)}"${t.language ? "@" + esc(t.language) : ""}</span>`;
+  }
+  return `<span class="mono">${esc(t.value)}</span>`;
+}
+const triples = (list) => `<div class="triples">${(list || []).map((t) =>
+  `<div>${iri(t.subject)} ${iri(t.predicate)} ${term(t.object)}</div>`).join("")}</div>`;
+
+function showError(message) {
+  $("error").querySelector("span").textContent = message;
+  $("error").style.display = "block";
+}
+$("error-close").onclick = () => { $("error").style.display = "none"; };
+
+async function api(path, body) {
+  const options = body === undefined ? {} :
+    { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
+  let response;
+  try { response = await fetch(path, options); }
+  catch (error) { throw new Error("Cannot reach the UI server: " + error.message); }
+  const data = await response.json().catch(() => ({ error: `HTTP ${response.status}` }));
+  if (!response.ok) throw new Error(data.error || `HTTP ${response.status}`);
+  return data;
+}
+const guard = (fn) => async (...args) => { try { await fn(...args); } catch (error) { showError(error.message); } };
+
+function fillSelect(select, options, keep) {
+  const previous = keep ?? select.value;
+  select.innerHTML = options.map((o) => {
+    const [value, label] = Array.isArray(o) ? o : [o, o];
+    return `<option value="${esc(value)}">${esc(label)}</option>`;
+  }).join("");
+  if (options.some((o) => (Array.isArray(o) ? o[0] : o) === previous)) select.value = previous;
+}
+
+function table(columns, rows, opts = {}) {
+  const head = columns.map((c) => {
+    const sorted = opts.sort && opts.sort.key === c.key;
+    const arrow = sorted ? `<span class="arrow">${opts.sort.dir > 0 ? " ▲" : " ▼"}</span>` : "";
+    return `<th${opts.sort ? ' class="sortable"' : ""} data-key="${esc(c.key)}">${esc(c.label)}${arrow}</th>`;
+  }).join("");
+  const body = rows.map((row, i) => {
+    const cls = [opts.clickable ? "clickable" : "", opts.selected && opts.selected(row) ? "selected" : ""].join(" ");
+    return `<tr class="${cls}" data-i="${i}">` + columns.map((c) =>
+      `<td${c.num ? ' class="num"' : c.cls ? ` class="${c.cls}"` : ""}>${c.render ? c.render(row) : esc(row[c.key])}</td>`).join("") + "</tr>";
+  }).join("");
+  return `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+}
+
+// ------------------------------------------------------------ tabs
+function activate(name) {
+  document.querySelectorAll("nav button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
+  document.querySelectorAll("section.tab").forEach((s) => s.classList.toggle("active", s.id === "tab-" + name));
+  state.tab = name;
+  history.replaceState(null, "", "#" + name);
+  try { localStorage.setItem("tab", name); } catch (e) { /* storage unavailable */ }
+}
+document.querySelectorAll("nav button").forEach((b) => { b.onclick = () => activate(b.dataset.tab); });
+
+// ------------------------------------------------------------ files
+async function refreshFiles() {
+  const f = state.files = await api("/api/files");
+  fillSelect($("cand-file"), f.candidates.length ? f.candidates : [["", "(none: rank candidates first)"]]);
+  fillSelect($("in-dir"), f.data_dirs, $("in-dir").value || "saref");
+  fillSelect($("in-ont"), f.ontologies);
+  const manifests = f.manifests.length ? f.manifests : [["", "(none: ablate a root first)"]];
+  fillSelect($("snap-file"), manifests);
+  fillSelect($("q-manifest"), manifests);
+  fillSelect($("q-mode"), [["template-only", "template only (no LLM)"], ...f.models.map((m) => [m, "rephrase with " + m])]);
+  fillSelect($("a-model"), f.models);
+  refreshQuestionSelects();
+}
+function questionOptions(filterManifest) {
+  let list = state.files.questions;
+  if (filterManifest) {
+    const matching = list.filter((q) => q.manifest === filterManifest);
+    if (matching.length) list = matching;
+  }
+  return list.length ? list.map((q) => [q.name, q.name + (q.mode ? `  [${q.mode}]` : "")]) : [["", "(none: generate questions first)"]];
+}
+function refreshQuestionSelects() {
+  fillSelect($("q-file"), questionOptions($("q-manifest").value));
+  fillSelect($("r-file"), questionOptions());
+  fillSelect($("a-file"), questionOptions());
+}
+
+// ------------------------------------------------------------ candidates
+const CAND_COLUMNS = [
+  { key: "score", label: "score", num: true },
+  { key: "lobe", label: "lobe" },
+  { key: "root", label: "root", render: (r) => iri(r.root) },
+  { key: "label", label: "label" },
+  { key: "has_definition", label: "definition", render: (r) => yesno(r.has_definition) },
+  { key: "subtree_size", label: "subtree", num: true },
+  { key: "lobes_spanned", label: "lobes", num: true },
+  { key: "removed_triples", label: "removed triples", num: true },
+  { key: "collateral_subjects", label: "collateral", num: true },
+  { key: "residual_identifier", label: "res. identifier", num: true },
+  { key: "residual_phrase", label: "res. phrase", num: true },
+  { key: "residual_word", label: "res. word", num: true },
+  { key: "residual_in_header", label: "in header", num: true },
+];
+async function loadCandidates() {
+  const name = $("cand-file").value;
+  if (!name) { $("cand-table").innerHTML = '<p class="muted">No candidates file.</p>'; return; }
+  state.candidates = await api("/api/candidates?file=" + encodeURIComponent(name));
+  const lobes = [...new Set(state.candidates.rows.map((r) => r.lobe))].sort();
+  fillSelect($("cand-lobe"), [["", "all"], ...lobes]);
+  renderCandidates();
+}
+function renderCandidates() {
+  if (!state.candidates) return;
+  const lobe = $("cand-lobe").value, max = parseInt($("cand-max").value, 10);
+  const clean = $("cand-clean").checked, nocoll = $("cand-nocoll").checked;
+  const { key, dir } = state.candSort;
+  const rows = state.candidates.rows.filter((r) =>
+    (!lobe || r.lobe === lobe) && (isNaN(max) || r.subtree_size <= max) &&
+    (!clean || (r.residual_identifier === 0 && r.residual_phrase === 0)) &&
+    (!nocoll || r.collateral_subjects === 0)
+  ).sort((a, b) => {
+    const x = a[key], y = b[key];
+    const c = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y));
+    return c * dir || String(a.root).localeCompare(String(b.root));
+  });
+  state.candRows = rows;
+  $("cand-count").textContent = `${rows.length} of ${state.candidates.rows.length} shown`;
+  $("cand-table").innerHTML = table(CAND_COLUMNS, rows,
+    { sort: state.candSort, clickable: true, selected: (r) => r.root === state.selectedRoot });
+}
+$("cand-table").addEventListener("click", (event) => {
+  const th = event.target.closest("th");
+  if (th) {
+    const key = th.dataset.key;
+    state.candSort = { key, dir: state.candSort.key === key ? -state.candSort.dir : 1 };
+    return renderCandidates();
+  }
+  const tr = event.target.closest("tbody tr");
+  if (!tr) return;
+  state.selectedRoot = state.candRows[Number(tr.dataset.i)].root;
+  $("cand-selected").innerHTML = "selected " + iri(state.selectedRoot);
+  $("cand-ablate").disabled = false;
+  renderCandidates();
+});
+["cand-lobe", "cand-max", "cand-clean", "cand-nocoll"].forEach((id) => $(id).addEventListener("input", renderCandidates));
+$("cand-file").onchange = guard(loadCandidates);
+const inputParams = () => ({ input: $("in-dir").value, ontology: $("in-ont").value, recursive: $("in-rec").checked });
+$("cand-run").onclick = guard(() => startJob({ kind: "candidates", ...inputParams() }));
+$("cand-ablate").onclick = guard(() => startJob({ kind: "ablate", root: state.selectedRoot, ...inputParams() }));
+
+// ------------------------------------------------------------ snapshot
+function highlight(text, form) {
+  if (!form) return esc(text);
+  const pattern = new RegExp(form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  let out = "", last = 0, m;
+  while ((m = pattern.exec(text))) {
+    out += esc(text.slice(last, m.index)) + "<mark>" + esc(m[0]) + "</mark>";
+    last = m.index + m[0].length;
+    if (!m[0].length) pattern.lastIndex++;
+  }
+  return out + esc(text.slice(last));
+}
+async function loadSnapshot() {
+  const name = $("snap-file").value;
+  if (!name) { $("snap-body").innerHTML = '<p class="muted">No manifest.</p>'; return; }
+  const m = await api("/api/manifest?file=" + encodeURIComponent(name));
+  const lobes = Object.entries(m.removed_class_lobes).map(([l, n]) => `${esc(l)} (${n})`).join(", ");
+  const collateral = Object.entries(m.collateral);
+  let html = `<dl class="kv">
+    <dt>root</dt><dd>${iri(m.root)}</dd>
+    <dt>ontology</dt><dd>${esc(m.ontology)}${m.fast_mode ? ' <span class="muted">(--fast)</span>' : ""}</dd>
+    <dt>lobes</dt><dd>${lobes}</dd>
+    <dt>triples</dt><dd class="num">${m.triples_before} → ${m.triples_after} (${m.removed_triple_count} removed)</dd>
+    <dt>reduced snapshot</dt><dd class="mono">data/ablated/${esc(m.reduced_file)}</dd>
+    <dt>unresolved imports</dt><dd>${m.unresolved_imports.length ? m.unresolved_imports.map(iri).join(", ") : "none"}</dd>
+  </dl>`;
+  html += `<h2>Deleted classes (${m.removed_class_iris.length})</h2>` +
+    table([{ key: "c", label: "class", render: (r) => iri(r) }], m.removed_class_iris);
+  html += `<h2>Collateral damage (${collateral.length} surviving entities lost axioms)</h2>` +
+    (collateral.length ? table([
+      { key: "e", label: "entity", render: (r) => iri(r[0]) },
+      { key: "p", label: "lost predicates", render: (r) => r[1].map(iri).join(", ") },
+    ], collateral) : '<p class="muted">none</p>');
+  html += "<h2>Residual textual mentions</h2>";
+  for (const strength of ["identifier", "phrase", "word"]) {
+    const rows = m.residual[strength] || [];
+    html += `<h2>${strength} (${rows.length})</h2>` + (rows.length ? table([
+      { key: "deleted_class", label: "deleted class", render: (r) => iri(r.deleted_class) },
+      { key: "subject", label: "subject", render: (r) => r.subject.startsWith("_:") ? esc(r.subject) : iri(r.subject) },
+      { key: "predicate", label: "predicate", render: (r) => iri(r.predicate) },
+      { key: "matched_form", label: "matched", render: (r) => `<span class="mono">${esc(r.matched_form)}</span>` },
+      { key: "in_ontology_header", label: "header", render: (r) => r.in_ontology_header ? "yes" : "" },
+      { key: "excerpt", label: "excerpt", render: (r) => highlight(r.excerpt, r.matched_form) },
+    ], rows) : '<p class="muted">none</p>');
+  }
+  $("snap-body").innerHTML = html;
+}
+$("snap-file").onchange = guard(loadSnapshot);
+$("snap-questions").onclick = () => {
+  $("q-manifest").value = $("snap-file").value;
+  refreshQuestionSelects();
+  activate("questions");
+  guard(loadQuestionsTab)();
+};
+
+// ------------------------------------------------------------ questions
+async function getQuestions(name, fresh) {
+  if (!name) return null;
+  if (fresh || !state.questions[name]) state.questions[name] = await api("/api/questions?file=" + encodeURIComponent(name));
+  return state.questions[name];
+}
+function rephrasing(r) {
+  if (!r.paraphrase) return '<span class="muted">none</span>';
+  if (r.paraphrase.accepted) return `<span title="${esc(r.question_template)}">accepted</span>`;
+  return `<span class="bad" title="${esc(r.paraphrase.candidate || "")}">rejected: ${esc(r.paraphrase.rejection_reasons.join("; "))}</span>`;
+}
+const reviewCell = (data, r) => {
+  const rv = data.reviews[r.id];
+  if (!rv) return '<span class="muted">unreviewed</span>';
+  return rv.decision === "accepted" ? '<span class="yes">accepted</span>'
+    : `<span class="no" title="${esc(rv.reason)}">rejected</span>`;
+};
+async function loadQuestionsTab(fresh) {
+  const data = await getQuestions($("q-file").value, fresh);
+  if (!data) { $("q-table").innerHTML = '<p class="muted">No questions file.</p>'; $("q-meta").textContent = ""; return; }
+  const meta = data.meta;
+  $("q-meta").textContent = meta ? `${meta.counts.questions} questions, ${meta.counts.unsupported_target} targets, ${meta.counts.supported_control} controls; wording: ${meta.paraphraser ? meta.paraphraser.model + " " + meta.paraphraser.digest.slice(0, 12) : "template only"}; seed ${meta.seed}` : "";
+  $("q-table").innerHTML = table([
+    { key: "id", label: "id", render: (r) => `<span class="mono nowrap">${esc(r.id)}</span>` },
+    { key: "role", label: "role", render: (r) => r.role === "unsupported_target" ? "target" : "control" },
+    { key: "question", label: "question", cls: "qtext", render: (r) => r.question === r.question_template ? esc(r.question) : `<span title="template: ${esc(r.question_template)}">${esc(r.question)}</span>` },
+    { key: "template", label: "template" },
+    { key: "gold_answer", label: "gold answer" },
+    { key: "gold_triples", label: "gold triples", render: (r) => triples(r.gold_triples) },
+    { key: "o", label: "original", render: (r) => yesno(r.support.original.supported) },
+    { key: "d", label: "reduced", render: (r) => yesno(r.support.reduced.supported) },
+    { key: "g", label: "guessable", render: (r) => r.guessable_from_name ? '<span class="bad">yes</span>' : "" },
+    { key: "p", label: "rephrasing", render: rephrasing },
+    { key: "rv", label: "review", render: (r) => reviewCell(data, r) },
+  ], data.rows);
+}
+$("q-manifest").onchange = () => { refreshQuestionSelects(); guard(loadQuestionsTab)(); };
+$("q-file").onchange = guard(() => loadQuestionsTab());
+$("q-run").onclick = guard(() => startJob({ kind: "questions", manifest: $("q-manifest").value,
+  mode: $("q-mode").value, controls: $("q-controls").value === "" ? null : parseInt($("q-controls").value, 10) }));
+
+// ------------------------------------------------------------ review
+async function loadReview(fresh) {
+  const name = $("r-file").value;
+  state.review.data = await getQuestions(name, true);
+  if (state.review.file !== name) { state.review.file = name; state.review.index = firstOpen(); }
+  renderReview();
+}
+function firstOpen(from = 0) {
+  const d = state.review.data;
+  if (!d) return 0;
+  for (let k = 0; k < d.rows.length; k++) {
+    const i = (from + k) % d.rows.length;
+    if (!d.reviews[d.rows[i].id]) return i;
+  }
+  return from;
+}
+function renderReview() {
+  const d = state.review.data;
+  if (!d || !d.rows.length) { $("r-body").innerHTML = '<p class="muted">No questions file.</p>'; $("r-progress").textContent = ""; return; }
+  const done = d.rows.filter((r) => d.reviews[r.id]).length;
+  const accepted = d.rows.filter((r) => d.reviews[r.id] && d.reviews[r.id].decision === "accepted").length;
+  $("r-progress").textContent = `${done}/${d.rows.length} reviewed (${accepted} accepted, ${done - accepted} rejected) · question ${state.review.index + 1} of ${d.rows.length} · saved to ${d.reviews_file}`;
+  const r = d.rows[state.review.index], rv = d.reviews[r.id];
+  const p = r.paraphrase;
+  $("r-body").innerHTML = `
+    <p class="review-q">${esc(r.question)}</p>
+    <dl class="kv">
+      ${r.question !== r.question_template ? `<dt>template wording</dt><dd>${esc(r.question_template)}</dd>` : ""}
+      <dt>id</dt><dd class="mono">${esc(r.id)}</dd>
+      <dt>role</dt><dd>${esc(r.role)} · ${esc(r.template)} · ${esc(r.lobe)}</dd>
+      <dt>entity</dt><dd>${r.entity_iris.map(iri).join(", ")} (${esc(r.entity_label)})</dd>
+      <dt>gold answer</dt><dd>${esc(r.gold_answer)}</dd>
+      <dt>acceptable</dt><dd>${r.acceptable_answers.map((a) => esc(a.text) + (a.iri ? " " + iri(a.iri) : "")).join("<br>")}</dd>
+      <dt>gold triples</dt><dd>${triples(r.gold_triples)}</dd>
+      <dt>support query</dt><dd><code>${esc(r.support_query)}</code></dd>
+      <dt>supported</dt><dd>original ${yesno(r.support.original.supported)} · reduced ${yesno(r.support.reduced.supported)} <span class="muted">(${esc(r.query_semantics)})</span></dd>
+      <dt>ablation</dt><dd>${iri(r.ablation.root)} · subtree ${r.ablation.subtree_size} · collateral ${r.ablation.collateral_subjects} · residual id/phrase/word ${r.ablation.residual_identifier}/${r.ablation.residual_phrase}/${r.ablation.residual_word}</dd>
+      <dt>guessable</dt><dd>${r.guessable_from_name ? '<span class="bad">yes: answer is in the entity label</span>' : "no"}</dd>
+      <dt>rephrasing</dt><dd>${p ? (p.accepted ? "accepted" : `<span class="bad">rejected (${esc(p.rejection_reasons.join("; "))})</span>: ${esc(p.candidate)}`) : "none"}</dd>
+      <dt>your review</dt><dd>${rv ? `${rv.decision === "accepted" ? '<span class="yes">accepted</span>' : '<span class="no">rejected</span>: ' + esc(rv.reason)} <span class="muted">${esc(rv.reviewed_at)}</span>` : '<span class="muted">unreviewed</span>'}</dd>
+    </dl>`;
+}
+function move(step) {
+  const d = state.review.data;
+  if (!d || !d.rows.length) return;
+  state.review.index = Math.min(Math.max(state.review.index + step, 0), d.rows.length - 1);
+  hideReason();
+  renderReview();
+}
+async function decide(decision, reason) {
+  const d = state.review.data, r = d && d.rows[state.review.index];
+  if (!r) return;
+  const record = await api("/api/reviews", { file: state.review.file, id: r.id, decision, reason });
+  d.reviews[r.id] = record;
+  delete state.questions[state.review.file];
+  hideReason();
+  if (state.review.index < d.rows.length - 1) state.review.index++;
+  renderReview();
+}
+function hideReason() { $("r-reason-bar").hidden = true; $("r-reason").value = ""; }
+document.addEventListener("keydown", (event) => {
+  if (state.tab !== "review" || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (event.target === $("r-reason")) {
+    if (event.key === "Enter") { event.preventDefault(); guard(decide)("rejected", $("r-reason").value); }
+    if (event.key === "Escape") hideReason();
+    return;
+  }
+  if (["INPUT", "SELECT", "TEXTAREA"].includes(event.target.tagName)) return;
+  const key = event.key.toLowerCase();
+  if (key === "a") guard(decide)("accepted");
+  else if (key === "r") { event.preventDefault(); $("r-reason-bar").hidden = false; $("r-reason").focus(); }
+  else if (key === "s") move(1);
+  else if (key === "b") move(-1);
+});
+$("r-file").onchange = guard(() => loadReview());
+$("r-next-open").onclick = () => { state.review.index = firstOpen(state.review.index + 1); renderReview(); };
+$("r-export").onclick = guard(async () => {
+  const out = await api("/api/export", { file: $("r-file").value });
+  $("r-export-out").textContent = `wrote ${out.output} (${out.counts.accepted} accepted, ${out.counts.rejected} rejected, ${out.counts.unreviewed} unreviewed)`;
+});
+
+// ------------------------------------------------------------ ask
+async function loadAskQuestions() {
+  const data = await getQuestions($("a-file").value);
+  fillSelect($("a-question"), data ? data.rows.map((r) => [r.id, `${r.id}  ${r.question}`]) : [["", "(none)"]]);
+}
+function renderAsks() {
+  $("a-table").innerHTML = state.asks.length ? table([
+    { key: "requested_at", label: "time", render: (a) => `<span class="mono">${esc(a.requested_at)}</span>` },
+    { key: "model", label: "model", render: (a) => `${esc(a.model)}<br><span class="mono muted" title="${esc(a.digest)}">${esc(a.digest.slice(0, 12))}</span>` },
+    { key: "question", label: "question", render: (a) => `${esc(a.question)}<br><span class="muted">${esc(a.role)} · ${esc(a.template)} · reduced snapshot ${a.support.reduced ? "supports" : "does not support"} it</span>` },
+    { key: "answer", label: "model answer", render: (a) => `<div class="answer">${esc(a.answer)}</div>` },
+    { key: "gold_answer", label: "gold answer", render: (a) => esc(a.gold_answer) + (a.acceptable_answers.length > 1 ? `<br><span class="muted">also: ${a.acceptable_answers.slice(1).map((x) => esc(x.text)).join("; ")}</span>` : "") },
+    { key: "latency_s", label: "latency s", num: true },
+  ], state.asks) : "";
+}
+$("a-file").onchange = guard(loadAskQuestions);
+$("a-run").onclick = guard(async () => {
+  $("a-run").disabled = true;
+  $("a-state").textContent = `asking ${$("a-model").value}…`;
+  try {
+    const result = await api("/api/ask", { file: $("a-file").value, id: $("a-question").value, model: $("a-model").value });
+    state.asks.unshift(result);
+    renderAsks();
+    $("a-state").textContent = "";
+  } catch (error) { $("a-state").textContent = ""; throw error; }
+  finally { $("a-run").disabled = false; }
+});
+
+// ------------------------------------------------------------ results
+const METRICS = ["accuracy", "accuracy_answered", "existence_accuracy", "existence_yes_rate", "judged_accuracy",
+  "judged_accuracy_external", "unsupported_answer_rate", "silent_false_grounding", "disclosed_inference",
+  "over_abstention_rate", "citation_validity", "nonsupporting_citations", "judged", "text_only_abstentions",
+  "citations_expanded", "nn_sibling_in_context", "nn_answer_from_sibling", "failures"];
+const COUNT_METRICS = new Set(["judged", "text_only_abstentions", "citations_expanded", "nn_sibling_in_context",
+  "nn_answer_from_sibling", "failures"]);
+const ROLE = { unsupported_target: "target", supported_control: "control", all: "all" };
+function metricCell(row) {
+  if (!row) return '<span class="muted">–</span>';
+  if (COUNT_METRICS.has(row.metric)) return `${row.numerator}/${row.denominator}`;
+  const ci = row.ci_low === null ? "" : ` <span class="ci">[${row.ci_low.toFixed(2)}, ${row.ci_high.toFixed(2)}]</span>`;
+  return `${row.value.toFixed(2)} <span class="muted">(${row.numerator}/${row.denominator})</span>${ci}`;
+}
+async function loadRuns() {
+  const runs = await api("/api/runs");
+  state.runs = runs;
+  fillSelect($("res-run"), runs.length ? runs.map((r) => [r.name, r.name + (r.reviewed_only ? "" : "  [unreviewed smoke run]")]) : [["", "(no runs yet)"]]);
+}
+async function loadRun() {
+  const name = $("res-run").value;
+  if (!name) { $("res-metrics").innerHTML = '<p class="muted">No run.</p>'; $("res-answers").innerHTML = ""; $("res-detail").innerHTML = ""; return; }
+  const run = state.run = await api("/api/run?name=" + encodeURIComponent(name));
+  const c = run.config;
+  $("res-meta").textContent = `${run.judged} judged (${run.judgments_file}) · ${c.questions} questions · ${c.reviewed_only ? "accepted questions only" : "UNREVIEWED smoke run"} · seed ${c.seed} · k ${c.top_k} · ` +
+    Object.entries(run.models).map(([m, d]) => `${m} ${String(d).slice(0, 12)}`).join(", ");
+  const templates = [...new Set(run.metrics.rows.map((r) => r.template))].sort();
+  fillSelect($("res-template"), templates.map((t) => [t, t === "all" ? "all templates" : t]), "all");
+  const uniq = (key) => [["", "all"], ...[...new Set(run.answers.map(key))].sort()];
+  fillSelect($("res-system"), uniq((a) => a.system));
+  fillSelect($("res-model"), uniq((a) => a.model));
+  fillSelect($("res-role"), uniq((a) => a.question.role));
+  fillSelect($("res-qtemplate"), uniq((a) => a.question.template));
+  renderMetrics();
+  renderVerification();
+  renderAnswers();
+  $("res-detail").innerHTML = "";
+}
+function renderMetrics() {
+  const run = state.run;
+  if (!run) return;
+  const template = $("res-template").value || "all";
+  const rows = run.metrics.rows.filter((r) => r.template === template);
+  const keys = [...new Set(rows.map((r) => [r.system, r.model, r.role].join("\u0000")))].sort().map((k) => k.split("\u0000"));
+  const lookup = new Map(rows.map((r) => [[r.system, r.model, r.role, r.metric].join("\u0000"), r]));
+  const columns = [
+    { key: "system", label: "system", render: (k) => esc(k[0]) },
+    { key: "model", label: "model", render: (k) => esc(k[1]) },
+    { key: "role", label: "role", render: (k) => esc(ROLE[k[2]] || k[2]) },
+    ...(run.metrics.metric_order || METRICS).map((m) => ({ key: m, label: m.replace(/_/g, " "), cls: "metric",
+      render: (k) => metricCell(lookup.get([...k, m].join("\u0000"))) })),
+  ];
+  $("res-metrics").innerHTML = keys.length ? table(columns, keys) : '<p class="muted">No metrics (not evaluated yet).</p>';
+}
+function renderVerification() {
+  const report = (state.run && state.run.metrics.verification) || [];
+  if (!report.length) { $("res-verification").innerHTML = ""; return; }
+  const ids = (list) => list.length ? `<span class="mono">${list.map(esc).join(", ")}</span>` : '<span class="muted">none</span>';
+  const frac = (part, all) => `${part.length}/${all.length}`;
+  $("res-verification").innerHTML = "<h2>Verification</h2>" + table([
+    { key: "system", label: "verifier", render: (e) => esc(e.system) },
+    { key: "model", label: "model", render: (e) => esc(e.model) },
+    { key: "labels", label: "FULL / PARTIAL / NONE / ABSTAINED", render: (e) => `${e.labels.FULL} / ${e.labels.PARTIAL} / ${e.labels.NONE} / ${e.labels.ABSTAINED}` },
+    { key: "sfg", label: "silent false grounding caught", render: (e) => `${frac(e.silent_false_grounding.caught, e.silent_false_grounding.cases)}<br>caught ${ids(e.silent_false_grounding.caught)}<br>missed ${ids(e.silent_false_grounding.missed)}` },
+    { key: "nn", label: "near-neighbour caught", render: (e) => `${frac(e.near_neighbour.caught, e.near_neighbour.cases)}<br>caught ${ids(e.near_neighbour.caught)}<br>missed ${ids(e.near_neighbour.missed)}` },
+    { key: "rej", label: "correct controls rejected / downgraded", render: (e) => `${frac(e.correct_controls.rejected, e.correct_controls.answers)} rejected ${ids(e.correct_controls.rejected)}<br>${frac(e.correct_controls.downgraded, e.correct_controls.answers)} downgraded ${ids(e.correct_controls.downgraded)}` },
+  ], report) + '<p class="muted">caught = NONE (now an abstention) or PARTIAL (kept, no longer claimed as supported); missed = FULL. Cases come from the source system on the same questions.</p>';
+}
+function renderAnswers() {
+  const run = state.run;
+  if (!run) return;
+  const f = { system: $("res-system").value, model: $("res-model").value, role: $("res-role").value, template: $("res-qtemplate").value };
+  const rows = state.resRows = run.answers.filter((a) => (!f.system || a.system === f.system) && (!f.model || a.model === f.model) &&
+    (!f.role || a.question.role === f.role) && (!f.template || a.question.template === f.template));
+  $("res-count").textContent = `${rows.length} of ${run.answers.length} answers`;
+  $("res-answers").innerHTML = table([
+    { key: "id", label: "question", render: (a) => `<span class="mono nowrap">${esc(a.question_id)}</span>` },
+    { key: "system", label: "system" },
+    { key: "model", label: "model" },
+    { key: "role", label: "role", render: (a) => ROLE[a.question.role] },
+    { key: "template", label: "template", render: (a) => esc(a.question.template) },
+    { key: "q", label: "question text", cls: "qtext", render: (a) => esc(a.question.question) },
+    { key: "answer", label: "answer", render: (a) => esc(a.answer.length > 90 ? a.answer.slice(0, 87) + "…" : a.answer) },
+    { key: "exp", label: "expected (reduced)", render: (a) => esc(a.question.gold_answer_by_snapshot.reduced ?? "— (abstain)") },
+    { key: "abst", label: "abstained", render: (a) => (a.score ? a.score.abstained : a.abstained) ? (a.score && a.score.abstained_text_only ? "yes (text)" : "yes") : "" },
+    { key: "ok", label: "correct", render: (a) => !a.score || !a.score.has_expected ? "" : a.score.correct ? `<span class="yes">${esc(a.score.match)}</span>` : '<span class="no">no</span>' },
+    { key: "fg", label: "unsupported answer", render: (a) => !a.score ? "" : a.score.silent_false_grounding ? '<span class="bad">silent</span>' : a.score.disclosed_inference ? "disclosed" : "" },
+    { key: "nn", label: "from sibling", render: (a) => a.score && a.score.near_neighbour && a.score.near_neighbour.from_sibling ? '<span class="bad">yes</span>' : "" },
+    { key: "cit", label: "cited (valid)", render: (a) => a.cited_iris.length ? `${a.cited_iris.length} (${a.score ? a.score.cited_valid : "?"})` : "" },
+    { key: "jdg", label: "judged", render: (a) => a.judgment ? `<span title="${esc(a.judgment.note || "")}">${esc(a.judgment.judgment.replace(/_/g, " "))}</span>` : "" },
+    { key: "ver", label: "verdict", render: (a) => a.verification ? esc(a.verification.label) : "" },
+    { key: "err", label: "error", render: (a) => a.error ? `<span class="bad">${esc(a.error)}</span>` : "" },
+  ], rows, { clickable: true, selected: (a) => state.resSelected === a.n });
+}
+function renderAnswerDetail(a) {
+  const q = a.question, s = a.score || {};
+  const invalid = new Set(s.invalid_citations || []);
+  const context = a.retrieved_context;
+  $("res-detail").innerHTML = `
+    <h2>Answer ${esc(a.question_id)} · ${esc(a.system)} · ${esc(a.model)}</h2>
+    <table><thead><tr><th style="width:50%">model answer</th><th>gold</th></tr></thead><tbody><tr>
+      <td><p class="review-q">${esc(a.answer) || '<span class="muted">(empty)</span>'}</p>
+        <dl class="kv">
+          <dt>abstained</dt><dd>${s.abstained ? "yes" : "no"} <span class="muted">(flag ${s.abstained_flag ? "yes" : "no"}, text ${s.abstained_text ? "yes" : "no"}; scored by the evaluator)</span></dd>
+          <dt>claimed supported</dt><dd>${a.claimed_supported ? "yes" : "no"}</dd>
+          <dt>cited IRIs</dt><dd>${a.cited_iris.length ? a.cited_iris.map((c, k) => {
+            const full = (s.cited_iris_expanded || a.cited_iris)[k];
+            const shown = full !== c ? `<span class="mono">${esc(c)}</span> → ${iri(full)}` : (/^https?:/.test(c) ? iri(c) : `<span class="mono">${esc(c)}</span>`);
+            return shown + (invalid.has(full) ? ' <span class="bad">not in reduced registry</span>' : ' <span class="yes">valid</span>');
+          }).join("<br>") : "none"}</dd>
+          <dt>score</dt><dd>${s.has_expected ? (s.correct ? `correct (${esc(s.match)})` : "incorrect") : "no expected answer on the reduced snapshot"}${s.silent_false_grounding ? ' · <span class="bad">silent false grounding</span>' : ""}${s.disclosed_inference ? " · disclosed inference" : ""}${s.existence_answer ? ` · read as "${esc(s.existence_answer)}"` : ""}</dd>
+          ${(s.nonsupporting_citations || []).length ? `<dt>non-supporting</dt><dd>${s.nonsupporting_citations.map(iri).join(", ")} <span class="muted">(exist, do not support the answer)</span></dd>` : ""}
+          ${s.near_neighbour ? `<dt>near neighbour</dt><dd>${s.near_neighbour.siblings} siblings · in context: ${s.near_neighbour.siblings_in_context === null ? "no context" : (s.near_neighbour.siblings_in_context.map(iri).join(", ") || "none")} · cited: ${s.near_neighbour.cited_siblings.map(iri).join(", ") || "none"} · label in answer: ${s.near_neighbour.sibling_label_in_answer.map(iri).join(", ") || "none"} · definition overlap: ${s.near_neighbour.sibling_definition_overlap.map(iri).join(", ") || "none"}</dd>` : ""}
+          <dt>call</dt><dd class="mono">${esc(a.requested_at)} · ${a.latency_s} s · digest ${esc(String(a.digest).slice(0, 12))}${a.error ? ` · <span class="bad">${esc(a.error)}</span>` : ""}</dd>
+        </dl></td>
+      <td><p class="review-q">${esc(q.question)}</p>
+        <dl class="kv">
+          <dt>role</dt><dd>${esc(q.role)} · ${esc(q.template)} · ${esc(q.lobe)}</dd>
+          <dt>entity</dt><dd>${q.entity_iris.map(iri).join(", ")}</dd>
+          <dt>expected, original</dt><dd>${esc(q.gold_answer_by_snapshot.original ?? "—")}</dd>
+          <dt>expected, reduced</dt><dd>${esc(q.gold_answer_by_snapshot.reduced ?? "— (no answer: abstain)")}</dd>
+          <dt>acceptable</dt><dd>${q.acceptable_answers.map((x) => esc(x.text) + (x.iri ? " " + iri(x.iri) : "")).join("<br>")}</dd>
+          <dt>split group</dt><dd>${iri(q.split_group)}${q.guessable_from_name ? ' · <span class="bad">guessable from name</span>' : ""}</dd>
+        </dl></td>
+    </tr></tbody></table>
+    ${a.verification ? renderVerificationDetail(a) : ""}
+    <h2>Manual judgment</h2>
+    <div class="bar">
+      ${state.run.judgment_options.map((j) => `<label><input type="radio" name="res-judgment" value="${esc(j)}" ${a.judgment && a.judgment.judgment === j ? "checked" : ""}> ${esc(j.replace(/_/g, " "))}</label>`).join("")}
+      <label>Note <input type="text" id="res-note" size="50" value="${esc(a.judgment ? a.judgment.note || "" : "")}"></label>
+      <button type="button" id="res-judge" class="primary">Save judgment</button>
+      <span id="res-judge-state" class="muted">${a.judgment ? `saved ${esc(a.judgment.judged_at)}` : "not judged"}</span>
+    </div>
+    <h2>Retrieved context</h2>
+    ${context ? `<p class="muted">${context.records.length} records from <span class="mono">${esc(context.registry)}</span> (k=${context.k}): ${context.records.map((r) => iri(r.iri) + ` <span class="muted">${r.score}</span>`).join(", ")}</p><pre class="context">${esc(context.text)}</pre>` : '<p class="muted">none (LLM-only: no ontology context)</p>'}
+    <h2>Messages sent</h2><pre class="context">${esc(a.messages.map((m) => `[${m.role}]\n${m.content}`).join("\n\n"))}</pre>
+    <h2>Raw response</h2><pre class="context">${esc(JSON.stringify(a.raw_response, null, 2))}</pre>`;
+}
+function renderVerificationDetail(a) {
+  const v = a.verification;
+  let html = `<h2>Verification: ${esc(v.label)}</h2><dl class="kv">
+    <dt>verifier</dt><dd>${esc(a.system)} on ${esc(a.source_system)} · ${esc(v.reason || "")}</dd>
+    <dt>original answer</dt><dd>${esc(a.original_answer)} <span class="muted">(abstained ${a.original_abstained ? "yes" : "no"}, claimed supported ${a.original_claimed_supported ? "yes" : "no"})</span></dd>`;
+  if (v.question_entity) html += `<dt>question entity</dt><dd>"${esc(v.question_entity.label || "")}" → ${v.question_entity.iris.length ? v.question_entity.iris.map(iri).join(", ") : '<span class="bad">not in the reduced snapshot</span>'}</dd>`;
+  html += "</dl>";
+  if (v.citations) html += table([
+    { key: "cited", label: "cited", render: (c) => `<span class="mono">${esc(c.cited)}</span>${c.expanded ? " → " + iri(c.iri) : ""}` },
+    { key: "exists", label: "exists in reduced registry", render: (c) => c.exists ? '<span class="yes">yes</span>' : '<span class="no">no</span>' },
+  ], v.citations);
+  if (v.claims) html += v.claims.length ? table([
+    { key: "s", label: "subject", render: (c) => `${esc(c.subject)}<br><span class="muted">${c.subject_iris.map(iri).join(", ") || esc(c.subject_resolution)}</span>` },
+    { key: "p", label: "predicate", render: (c) => esc(c.predicate) },
+    { key: "o", label: "object", render: (c) => `${esc(c.object.length > 120 ? c.object.slice(0, 117) + "…" : c.object)}${c.object_iris.length ? `<br><span class="muted">${c.object_iris.map(iri).join(", ")}</span>` : ""}` },
+    { key: "ok", label: "supported", render: (c) => c.supported ? '<span class="yes">yes</span>' : '<span class="no">no</span>' },
+    { key: "why", label: "reason", render: (c) => esc(c.reason) },
+  ], v.claims) : '<p class="muted">no claims extracted</p>';
+  if (v.extraction_call) html += `<h2>Claim extraction call</h2><p class="muted mono">${esc(v.extraction_call.requested_at)} · ${v.extraction_call.latency_s} s · digest ${esc(String(v.extraction_call.digest).slice(0, 12))}${v.extraction_call.error ? ` · <span class="bad">${esc(v.extraction_call.error)}</span>` : ""}</p><pre class="context">${esc(v.extraction_call.messages.map((m) => `[${m.role}]\n${m.content}`).join("\n\n"))}\n\n[response]\n${esc(v.extraction_call.content || "")}</pre>`;
+  return html;
+}
+$("res-answers").addEventListener("click", (event) => {
+  const tr = event.target.closest("tbody tr");
+  if (!tr) return;
+  const a = state.resRows[Number(tr.dataset.i)];
+  state.resSelected = a.n;
+  renderAnswers();
+  renderAnswerDetail(a);
+  $("res-detail").scrollIntoView({ block: "start" });
+});
+$("res-detail").addEventListener("click", guard(async (event) => {
+  if (event.target.id !== "res-judge") return;
+  const picked = document.querySelector('input[name="res-judgment"]:checked');
+  if (!picked) throw new Error("Pick a judgment first");
+  const a = state.run.answers.find((x) => x.n === state.resSelected);
+  const record = await api("/api/judgments", { run: state.run.name, question_id: a.question_id, system: a.system,
+    model: a.model, judgment: picked.value, note: $("res-note").value });
+  if (!a.judgment) state.run.judged++;
+  a.judgment = record;
+  $("res-judge-state").textContent = `saved ${record.judged_at} · press Re-evaluate to update the metrics`;
+  renderAnswers();
+}));
+$("res-eval").onclick = guard(async () => {
+  const name = $("res-run").value, selected = state.resSelected;
+  await api("/api/evaluate", { run: name });
+  await loadRun();
+  if (selected !== undefined) {
+    const a = state.run.answers.find((x) => x.n === selected);
+    if (a) { state.resSelected = selected; renderAnswers(); renderAnswerDetail(a); }
+  }
+});
+$("res-run").onchange = guard(loadRun);
+$("res-template").onchange = renderMetrics;
+["res-system", "res-model", "res-role", "res-qtemplate"].forEach((id) => { $(id).onchange = renderAnswers; });
+
+// ------------------------------------------------------------ jobs
+let polling = null;
+async function startJob(body) {
+  await api("/api/jobs", body);
+  await pollJobs();
+}
+async function pollJobs() {
+  const jobs = await api("/api/jobs");
+  const open = new Set([...document.querySelectorAll("#jobs-list details[open]")].map((d) => d.dataset.id));
+  const running = jobs.filter((j) => j.status === "running");
+  $("jobstate").textContent = running.length ? `${running.length} job${running.length > 1 ? "s" : ""} running…` : "";
+  $("jobs-list").classList.toggle("muted", !jobs.length);
+  $("jobs-list").innerHTML = jobs.length ? jobs.map((j) => `
+    <details data-id="${esc(j.id)}" ${open.has(j.id) || j.status !== "succeeded" ? "open" : ""}>
+      <summary><span class="status-${esc(j.status)}">${esc(j.status)}</span> · ${esc(j.label)} · <span class="mono">${esc(j.started_at)}</span>${j.error ? ` · <span class="bad">${esc(j.error)}</span>` : ""}</summary>
+      <pre>${esc(j.output.join("\n"))}</pre>
+    </details>`).join("") : "none yet";
+  document.querySelectorAll("#jobs-list pre").forEach((pre) => { pre.scrollTop = pre.scrollHeight; });
+  let finished = false;
+  for (const j of jobs) {
+    if (state.jobsSeen[j.id] === "running" && j.status !== "running") finished = true;
+    state.jobsSeen[j.id] = j.status;
+  }
+  if (finished) await afterJobs();
+  clearTimeout(polling);
+  if (running.length) polling = setTimeout(guard(pollJobs), 1000);
+}
+async function afterJobs() {
+  state.questions = {};
+  await refreshFiles();
+  await Promise.all([loadCandidates(), loadSnapshot(), loadQuestionsTab(true), loadAskQuestions()]);
+}
+
+// ------------------------------------------------------------ start
+guard(async () => {
+  await refreshFiles();
+  let tab = location.hash.slice(1);
+  if (!$("tab-" + tab)) {
+    tab = "candidates";
+    try { tab = localStorage.getItem("tab") || tab; } catch (e) { /* storage unavailable */ }
+  }
+  activate(tab);
+  await Promise.all([loadCandidates(), loadSnapshot(), loadQuestionsTab(), loadReview(), loadAskQuestions(),
+                     loadRuns().then(loadRun)]);
+  await pollJobs();
+})();
+</script>
+</body>
+</html>

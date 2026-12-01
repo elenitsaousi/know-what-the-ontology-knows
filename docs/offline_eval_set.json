@@ -1,0 +1,4706 @@
+{
+  "created_at": "2026-10-09T09:30:31.876307+00:00",
+  "code_version": {
+    "commit": "86d40c5ab6a5a1f1feb64c2e947593ff3400a6a8",
+    "tag": null,
+    "dirty": true
+  },
+  "versions": {
+    "rdflib": "7.1.4",
+    "owlrl": "7.1.4",
+    "python": "3.14.0"
+  },
+  "sources": [
+    {
+      "name": "saref",
+      "ontology": "SAREF",
+      "root": "data/saref",
+      "candidates": "results/candidates-saref.csv",
+      "original_registry": "results/registry-saref"
+    },
+    {
+      "name": "fibo-loan-20261001",
+      "ontology": "FIBO",
+      "root": "data/fibo",
+      "domain": "LOAN",
+      "lobe": "LOAN",
+      "version_iri": "https://spec.edmcouncil.org/fibo/ontology/20261001/AboutFIBOProd/",
+      "packaging_note": "FIBO release 20261001 (the release used for Table 2), repackaged without fibo/etc/ (non-ontology UML/Sparx sources); the original archive hash does not apply",
+      "candidates": "results/candidates-fibo-loan-20261001.csv",
+      "original_registry": "results/registry-fibo-loan-20261001"
+    }
+  ],
+  "excluded_classes": [
+    "https://saref.etsi.org/saref4agri/Pluviometer",
+    "https://saref.etsi.org/saref4agri/Thermometer",
+    "https://saref.etsi.org/saref4auto/AutomotiveDevice",
+    "https://saref.etsi.org/saref4auto/ClusterJoin",
+    "https://saref.etsi.org/saref4auto/DecimalProperty",
+    "https://saref.etsi.org/saref4auto/IntegerProperty",
+    "https://saref.etsi.org/saref4auto/PlatoonBreakup",
+    "https://saref.etsi.org/saref4auto/TrafficManagementCentre",
+    "https://saref.etsi.org/saref4bldg/Burner",
+    "https://saref.etsi.org/saref4bldg/Chiller",
+    "https://saref.etsi.org/saref4bldg/CommunicationAppliance",
+    "https://saref.etsi.org/saref4bldg/Controller",
+    "https://saref.etsi.org/saref4bldg/DuctSilencer",
+    "https://saref.etsi.org/saref4bldg/ElectricTimeControl",
+    "https://saref.etsi.org/saref4bldg/Interceptor",
+    "https://saref.etsi.org/saref4bldg/MedicalDevice",
+    "https://saref.etsi.org/saref4bldg/ProtectiveDevice",
+    "https://saref.etsi.org/saref4bldg/Sensor",
+    "https://saref.etsi.org/saref4city/AdministrativeArea",
+    "https://saref.etsi.org/saref4city/City",
+    "https://saref.etsi.org/saref4city/District",
+    "https://saref.etsi.org/saref4city/PublicAdministration",
+    "https://saref.etsi.org/saref4ehaw/BanHub",
+    "https://saref.etsi.org/saref4ehaw/FunctionalDevice",
+    "https://saref.etsi.org/saref4ehaw/HealthActuator",
+    "https://saref.etsi.org/saref4ehaw/HealthDevice",
+    "https://saref.etsi.org/saref4ener/LoadControlStateData",
+    "https://saref.etsi.org/saref4ener/PowerLimit",
+    "https://saref.etsi.org/saref4envi/AnaerobicDigester",
+    "https://saref.etsi.org/saref4envi/Building",
+    "https://saref.etsi.org/saref4envi/CollectionOfBuildings",
+    "https://saref.etsi.org/saref4envi/CompostBin",
+    "https://saref.etsi.org/saref4envi/Composter",
+    "https://saref.etsi.org/saref4envi/IncineratorWithoutRecovery",
+    "https://saref.etsi.org/saref4envi/LandfillWithRecovery",
+    "https://saref.etsi.org/saref4envi/VermicompostBin",
+    "https://saref.etsi.org/saref4grid/GetOperationPropertyInput",
+    "https://saref.etsi.org/saref4grid/RegularDayProfile",
+    "https://saref.etsi.org/saref4grid/SetOperationObisInput",
+    "https://saref.etsi.org/saref4grid/SpecialDayProfile",
+    "https://saref.etsi.org/saref4lift/AlarmSignal",
+    "https://saref.etsi.org/saref4lift/DirectCurrentConnectionPoint",
+    "https://saref.etsi.org/saref4lift/FaultSignal",
+    "https://saref.etsi.org/saref4lift/SinglePhaseConnectionPoint",
+    "https://saref.etsi.org/saref4watr/Aquifer",
+    "https://saref.etsi.org/saref4watr/Estuary",
+    "https://saref.etsi.org/saref4watr/FireHydrant",
+    "https://saref.etsi.org/saref4watr/HydroelectricPowerPlant",
+    "https://saref.etsi.org/saref4watr/Manhole",
+    "https://saref.etsi.org/saref4watr/Ocean",
+    "https://saref.etsi.org/saref4watr/Pit",
+    "https://saref.etsi.org/saref4watr/Pump",
+    "https://saref.etsi.org/saref4watr/Reservoir",
+    "https://saref.etsi.org/saref4watr/StorageInfrastructure",
+    "https://saref.etsi.org/saref4wear/ControllingFunction",
+    "https://saref.etsi.org/saref4wear/ElectricalProperty",
+    "https://saref.etsi.org/saref4wear/ElectricalSafetyProperty",
+    "https://saref.etsi.org/saref4wear/NavigatingFunction"
+  ],
+  "excluded_from": [
+    "results/benchmark-saref-pilot.template.jsonl",
+    "results/benchmark-saref-heldout.template.jsonl"
+  ],
+  "counts": {
+    "roots": 414,
+    "dropped": 160,
+    "by_ontology": {
+      "SAREF": 331,
+      "FIBO": 83
+    },
+    "dropped_by_reason": {
+      "subtree contains a pilot or held-out class": 78,
+      "no named direct superclass in the original registry": 82
+    }
+  },
+  "roots": [
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/EatingActivitySensor",
+      "label": "Eating activity sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/FarmHolding",
+      "label": "Farm holding",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Farmer",
+      "label": "Farmer",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/MilkingSensor",
+      "label": "Milking sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/MovementActivitySensor",
+      "label": "Movement activity sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/SoilTensiometer",
+      "label": "Soil tensiometer",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WateringGun",
+      "label": "Watering gun",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WateringSystem",
+      "label": "Watering system",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WateringValve",
+      "label": "Watering valve",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WeatherStation",
+      "label": "Weather station",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/WeightSensor",
+      "label": "Weight sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/AcousticSensor",
+      "label": "acoustic sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ClusterBreakup",
+      "label": "Cluster Breakup",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ClusterLeave",
+      "label": "Cluster Leave",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ConfidenceValueAt95",
+      "label": "Confidence Value at 95 %",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/InductionLoopSensor",
+      "label": "inductionLoop sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ItsAggregationSensor",
+      "label": "itsAggregation Sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/LidarSensor",
+      "label": "lidar sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/LocalAggregationSensor",
+      "label": "localAggregation sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/MonovideoSensor",
+      "label": "monovideo sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/NightvisionSensor",
+      "label": "nightvision sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/PlatoonJoin",
+      "label": "Platoon Join",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/PlatoonLeave",
+      "label": "Platoon Leave",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/PmdSensor",
+      "label": "pmd sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/RadarSensor",
+      "label": "radar sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/SphericalCameraSensor",
+      "label": "sphericalCamera sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/StereovisionSensor",
+      "label": "stereovision sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/UltrasonicSensor",
+      "label": "ultrasonic sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/UwbSensor",
+      "label": "uwb sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Condenser",
+      "label": "Condenser",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricAppliance",
+      "label": "Electric appliance",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricFlowStorageDevice",
+      "label": "Electric flow storage device",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/EvaporativeCooler",
+      "label": "Evaporative cooler",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FireSuppressionTerminal",
+      "label": "Fire suppression terminal",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowInstrument",
+      "label": "Flow instrument",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ProtectiveDeviceTrippingUnit",
+      "label": "Protective device tripping unit",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/SanitaryTerminal",
+      "label": "Sanitary terminal",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/SolarDevice",
+      "label": "Solar device",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/UnitaryControlElement",
+      "label": "Unitary control element",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/CityObject",
+      "label": "City object",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/DailyActivity",
+      "label": "Daily activity",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/HealthWearable",
+      "label": "Health wereable",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/NocturnalActivity",
+      "label": "Nocturnal activity",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/ObservationCollectionExecution",
+      "label": "Observation Collection Execution",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ActuatorLevel",
+      "label": "Actuator level",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EndInterruptionInstruction",
+      "label": "End Interruption Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EndTimeDurationDescription",
+      "label": "End time duration Description",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ScheduleInstruction",
+      "label": "Schedule Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/StartInterruptionInstruction",
+      "label": "Start Interruption Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Disassembler",
+      "label": "Disassembler",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/IncineratorWithRecovery",
+      "label": "Incinerator with recovery",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/LandfillWithoutRecovery",
+      "label": "Landfill without recovery",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Sorter",
+      "label": "Sorter",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteProcessingOrganisation",
+      "label": "Waste processing organisation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SetOperationObjectInput",
+      "label": "Set Operation Object Input",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/ElectricalDevice",
+      "label": "Electrical device",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/HydraulicDevice",
+      "label": "Hydraulic device",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftInstallationFaultState",
+      "label": "Smart lift installation fault state",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/StatisticSignal",
+      "label": "Statistic signal",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/StatusSignal",
+      "label": "Status signal",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/ThreePhaseConnectionPoint",
+      "label": "Three-Phase Connection Point",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/GaugingStation",
+      "label": "Gauging station",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Glacier",
+      "label": "Glacier",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Lagoon",
+      "label": "Lagoon",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Vent",
+      "label": "Vent",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/CommunicatingFunction",
+      "label": "Communicating function",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/EnvironmentProperty",
+      "label": "Environment property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/FabricWearable",
+      "label": "Fabric wearable",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/MemoryStorage",
+      "label": "Memory storage",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/TextileBasedSensor",
+      "label": "Textile-based sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/Country",
+      "label": "Country",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/House",
+      "label": "House",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Lake",
+      "label": "Lake",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/River",
+      "label": "River",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Sea",
+      "label": "Sea",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/RoadSideActuator",
+      "label": "RoadSideActuator",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Boiler",
+      "label": "Boiler",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Evaporator",
+      "label": "Evaporator",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/MonitoringInfrastructure",
+      "label": "Monitoring infrastructure",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/NotifyingFunction",
+      "label": "Notifying function",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/TextileBasedWearable",
+      "label": "Textile-based wearable",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/Software",
+      "label": "Software",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Coil",
+      "label": "Coil",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Fan",
+      "label": "Fan",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Pipe",
+      "label": "Pipe",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/CommandExecution",
+      "label": "Command Execution",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/OperationExecution",
+      "label": "Operation Execution",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/IndexedPropertyValue",
+      "label": "Indexed Property Value",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/RoadSideSensor",
+      "label": "RoadSideSensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/TrafficLightController",
+      "label": "TrafficLight",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricGenerator",
+      "label": "Electric generator",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowMeter",
+      "label": "Flow meter",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/SwitchingDevice",
+      "label": "Switching device",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/AccessibilityConcept",
+      "label": "Accessibility concept",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/HealthSensor",
+      "label": "Health sensor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/GaussianDataPoint",
+      "label": "Gaussian data point",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/AirEmissionKind",
+      "label": "Air emission kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/SharedResidentialBuilding",
+      "label": "Shared residential building",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WastePreTreatmentDevice",
+      "label": "Waste pre-treatment device",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/ActionService",
+      "label": "Action Service",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GetOperationDataOutput",
+      "label": "Get Operation Data Output",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GetOperationObjectOutput",
+      "label": "Get Operation Object Output",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SetOperationDataInput",
+      "label": "Set Operation Data Input",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SetService",
+      "label": "Set Service",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SimpleActionOperationInput",
+      "label": "Simple Action Operation Input",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/ProductionEquipmentFunction",
+      "label": "Production equipment function",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/WorkCenter",
+      "label": "Work center",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftCarService",
+      "label": "Smart lift car service",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftEdgeComponent",
+      "label": "Smart Lift Edge Component",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/ThresholdBasedTariff",
+      "label": "Threshold-based tariff",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/TreatmentPlant",
+      "label": "Treatment plant",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Parcel",
+      "label": "Parcel",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Damper",
+      "label": "Damper",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Lamp",
+      "label": "Lamp",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Outlet",
+      "label": "Outlet",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/Helper",
+      "label": "Helper",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Actuation",
+      "label": "Actuation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Crop",
+      "label": "Crop",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/AirToAirHeatRecovery",
+      "label": "Air to air heat recovery",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Humidifier",
+      "label": "Humidifier",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/Neighbourhood",
+      "label": "Neighbourhood",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ActuatorSwitch",
+      "label": "Actuator switch",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/IRDI",
+      "label": "IRDI",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/PossibleSmartLiftCarService",
+      "label": "Possible Smart lift car service",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Windrow",
+      "label": "Windrow",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/Caregiver",
+      "label": "Caregiver",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/Factory",
+      "label": "Factory",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/UUID",
+      "label": "UUID",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Intake",
+      "label": "Intake",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/SourceAsset",
+      "label": "Source asset",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/StringProperty",
+      "label": "StringProperty",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ShadingDevice",
+      "label": "Shading device",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/SpaceHeater",
+      "label": "Space heater",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/TransportElement",
+      "label": "Transport element",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PEBCInstruction",
+      "label": "Power Envelop Based Control Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/NonResidentialBuilding",
+      "label": "Non-residential building",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/SoilEmissionKind",
+      "label": "Soil emission kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteDisposalFunction",
+      "label": "Waste disposal function",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteDisposalTask",
+      "label": "Waste disposal task",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WastePreTreatmentTask",
+      "label": "Waste pre-treatment task",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WaterEmissionKind",
+      "label": "Water emission kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/ActionOperation",
+      "label": "Action Operation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/EntryDescriptor",
+      "label": "Entry Descriptor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/RangeDescriptor",
+      "label": "Range Descriptor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftEdgeControlUnit",
+      "label": "Smart Lift Edge Control Unit",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/StatisticsObservation",
+      "label": "Statistics Observation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/ConsumptionBasedTariff",
+      "label": "Consumption-based tariff",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/BiometricProperty",
+      "label": "Biometric property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/CrowdProperty",
+      "label": "Crowd property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/RoadSideUnit",
+      "label": "RoadSideUnit",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/AnimalGroup",
+      "label": "Animal Group",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Itinerary",
+      "label": "Itinerary",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Deployment",
+      "label": "Deployment",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Engine",
+      "label": "Engine",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Tank",
+      "label": "Tank",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/Site",
+      "label": "Site",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Tank",
+      "label": "Tank",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/AudioVisualAppliance",
+      "label": "Audio visual appliance",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/CooledBeam",
+      "label": "Cooled beam",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricMotor",
+      "label": "Electric motor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/ResponsibleParty",
+      "label": "Responsible party",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/OMBCInstruction",
+      "label": "Operation Mode Based Control Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Neighbourhood",
+      "label": "Neighbourhood",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteTreatmentTask",
+      "label": "Waste treatment task",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/BreakerState",
+      "label": "Breaker State",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GetOperationOutput",
+      "label": "Get Operation Output",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/PresetAdjustingTime",
+      "label": "Preset Adjusting Time",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/QualityProperty",
+      "label": "Quality Property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SetOperation",
+      "label": "Set Operation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SpecialDayEntry",
+      "label": "Special Day Entry",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/NetworkAccess",
+      "label": "Network Access",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/TimeBasedTariff",
+      "label": "Time-based tariff",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/EmissionProperty",
+      "label": "Emission property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/LivingOrganism",
+      "label": "Living organism",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/RoadSideEquipment",
+      "label": "RoadSideEquipment",
+      "subtree_size": 5,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/Patient",
+      "label": "Patient",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Channel",
+      "label": "Channel",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Valve",
+      "label": "Valve",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Valve",
+      "label": "Valve",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Filter",
+      "label": "Filter",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Transformer",
+      "label": "Transformer",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Depot",
+      "label": "Depot",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/WearerProperty",
+      "label": "Wearer property",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Appliance",
+      "label": "Appliance",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowStorageDevice",
+      "label": "Flow storage device",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Platform",
+      "label": "Platform",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Pump",
+      "label": "Pump",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/HeatExchanger",
+      "label": "Heat exchanger",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/VibrationIsolator",
+      "label": "Vibration isolator",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/CommunicationNetwork",
+      "label": "Communication Network",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/DDBCInstruction",
+      "label": "Demand Driven Based Control Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FRBCInstruction",
+      "label": "Fill Rate Based Control Instruction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FillRateProfile",
+      "label": "Fill rate control",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/PrimaryRawResourceKind",
+      "label": "Primary raw resource kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/SecondaryRawResourceKind",
+      "label": "Secondary raw resource kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteCollectionVehicleKind",
+      "label": "Waste collection vehicle kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GetService",
+      "label": "Get Service",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/GTIN12ID",
+      "label": "GTIN12ID",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/GTIN13ID",
+      "label": "GTIN13ID",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/GTIN14ID",
+      "label": "GTIN14ID",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/GTIN8ID",
+      "label": "GTIN18ID",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/ItemCategory",
+      "label": "Item category",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/CarStopSpace",
+      "label": "Door Space",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/DoorConnectionPoint",
+      "label": "Door Connection Point",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterMeter",
+      "label": "Water meter",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/EnvironmentalProperty",
+      "label": "Environmental property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Farm",
+      "label": "Farm",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/Agent",
+      "label": "Agent",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/ResidentialBuilding",
+      "label": "Residential building",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Lamppost",
+      "label": "Lamppost",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/CoolingTower",
+      "label": "Cooling tower",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/DemandDrivenProfile",
+      "label": "Demand driven control",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/InterruptionInstruction",
+      "label": "Interruption Instruction",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerLimitProfile",
+      "label": "Power limit profile",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WastePreTreatmentFunction",
+      "label": "Waste pre-treatment function",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteProducer",
+      "label": "Waste producer",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/Script",
+      "label": "Script",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/EnvironmentalProperty",
+      "label": "Environmental property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterFlowProperty",
+      "label": "Water flow property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterKind",
+      "label": "Water kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Compressor",
+      "label": "Compressor",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/IncentiveTableSlot",
+      "label": "Incentive table slot",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerEnvelopeProfile",
+      "label": "Power envelope control",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/EmissionKind",
+      "label": "Emission kind",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/City",
+      "label": "City",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/Facility",
+      "label": "Facility",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Journey",
+      "label": "Journey",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ContractualPowerLimit",
+      "label": "Contractual Power Limit",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/NominalPowerLimit",
+      "label": "Nominal Power Limit",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/CommunicationInterface",
+      "label": "Communication interface",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/PrimaryRawResource",
+      "label": "Primary raw resource",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteTreatmentFunction",
+      "label": "Waste treatment function",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterMeterProperty",
+      "label": "Water meter property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Animal",
+      "label": "Animal",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/MaterialBatch",
+      "label": "Material Batch",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/OperationModeProfile",
+      "label": "Operation mode control",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/Area",
+      "label": "Area",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/ItemBatch",
+      "label": "Item Batch",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Soil",
+      "label": "Soil",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/VRUCluster",
+      "label": "VRU Cluster",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FailsafePowerLimit",
+      "label": "Failsafe Power Limit",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/IncentiveTableProfile",
+      "label": "Incentive table based profile",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerPlan",
+      "label": "Power plan",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/ContainerKind",
+      "label": "Container kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/FinalWaste",
+      "label": "Final waste",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/ComplexActionOperationInput",
+      "label": "Complex Action Operation Input",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/BacterialProperty",
+      "label": "Bacterial property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteProcessingTask",
+      "label": "Waste processing task",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/MicrobialProperty",
+      "label": "Microbial property",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/Ban",
+      "label": "BAN",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Emission",
+      "label": "Emission",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/TubeBundle",
+      "label": "Tube bundle",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/BanApplicationTask",
+      "label": "BAN application tasks",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/CommunicationInterface",
+      "label": "Communication Interface",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EventStateConsume",
+      "label": "Event state consume",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EventStateProduce",
+      "label": "Event state produce",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/IncentiveTableTier",
+      "label": "Incentive table tier",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/CommunicationProtocol",
+      "label": "Communication protocol",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SelectiveAccess",
+      "label": "Selective Access",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftGroup",
+      "label": "Smart Lift Group",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/Item",
+      "label": "Item",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/IndexedProperty",
+      "label": "IndexedProperty",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/CommunicationProtocol",
+      "label": "Communication protocol",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PPBCInstruction",
+      "label": "Power Profile Based Control Instruction",
+      "subtree_size": 5,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/EnergyAndPowerProperty",
+      "label": "Energy Power Property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GetOperation",
+      "label": "Get Operation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/Size",
+      "label": "Size",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/User",
+      "label": "User",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Actuator",
+      "label": "Actuator",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/PublicService",
+      "label": "Public service",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EventActionConsume",
+      "label": "Event action consume",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EventActionProduce",
+      "label": "Event action produce",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/LoadControlEventState",
+      "label": "Load control event state ",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteProcessingSite",
+      "label": "Waste processing site",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftCar",
+      "label": "Smart Lift Car",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/Trailer",
+      "label": "Trailer",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowMovingDevice",
+      "label": "Flow moving device",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Main",
+      "label": "Main",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Incentive",
+      "label": "Incentive",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/Batch",
+      "label": "Batch",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/CollectionPoint",
+      "label": "Collection point",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/AcceptabilityProperty",
+      "label": "Acceptability property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Container",
+      "label": "Container",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteCollectionVehicle",
+      "label": "Waste collection vehicle",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/ProductionEquipment",
+      "label": "ProductionEquipment",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/PowerSupply",
+      "label": "Power supply",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/User",
+      "label": "User",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteProcessingFunction",
+      "label": "Waste processing function",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/SecondaryRawResource",
+      "label": "Secondary raw resource",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/PowerLine",
+      "label": "Power Line",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Storage",
+      "label": "Storage",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/Wearer",
+      "label": "Wearer",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GridMeter",
+      "label": "Meter",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/DistributionSystem",
+      "label": "Distribution system",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/MeterProperty",
+      "label": "Meter Property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerSequenceState",
+      "label": "Power sequence state",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/LightProperty",
+      "label": "Light property",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/WearableDevice",
+      "label": "Wearable device",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/BooleanProperty",
+      "label": "BooleanProperty",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteKind",
+      "label": "Waste kind",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Alarm",
+      "label": "Alarm",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerProfile",
+      "label": "Power profile control",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SmartLiftInstallation",
+      "label": "Smart lift Installation",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Building",
+      "label": "Building",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/RoadSegment",
+      "label": "Road segment",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/TrafficDirection",
+      "label": "Traffic Direction",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/Network",
+      "label": "Network",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/ResourceKind",
+      "label": "Resource kind",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/ElectricPowerSystem",
+      "label": "Electric Power System",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/TrafficEventObservation",
+      "label": "Traffic Event",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/Event",
+      "label": "Event",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/DeviceKind",
+      "label": "Device kinds",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/ID",
+      "label": "Identifier",
+      "subtree_size": 7,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Meter",
+      "label": "Meter",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/ChemicalProperty",
+      "label": "ChemicalProperty",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/DataPoint",
+      "label": "Data point",
+      "subtree_size": 3,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Water",
+      "label": "Water",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/HealthActor",
+      "label": "Health actor",
+      "subtree_size": 6,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FlexibilityProfile",
+      "label": "Flexibility Profile",
+      "subtree_size": 7,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/OperationMode",
+      "label": "Operation Mode",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/Platoon",
+      "label": "Platoon",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/VulnerableRoadUser",
+      "label": "Vulnerable Road User",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterProperty",
+      "label": "Water property",
+      "subtree_size": 5,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/BuildingSpace",
+      "label": "Building space",
+      "subtree_size": 6,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Waste",
+      "label": "Waste",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Observation",
+      "label": "Observation",
+      "subtree_size": 6,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Resource",
+      "label": "Resource",
+      "subtree_size": 4,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Device",
+      "label": "Device",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/Vehicle",
+      "label": "Vehicle",
+      "subtree_size": 2,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/TrafficEventCause",
+      "label": "Traffic Event Cause",
+      "subtree_size": 1,
+      "source": "saref"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/TrafficParticipant",
+      "label": "TrafficParticipant",
+      "subtree_size": 6,
+      "source": "saref"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Comaker",
+      "label": "co-maker",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/CombinedLoanToValueRatio",
+      "label": "combined loan-to-value ratio",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/GuaranteedLoan",
+      "label": "guaranteed loan",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/PrepaymentTerms",
+      "label": "pre-payment terms",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAuthenticationValue2",
+      "label": "card authentication value 2",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardIdentificationNumber",
+      "label": "card identification number",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardSecurityCode",
+      "label": "card security code",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardValidationCode2",
+      "label": "card validation code 2",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationValue2",
+      "label": "card verification value 2",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/SmartCard",
+      "label": "smart card",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityStructuringAgent",
+      "label": "sustainability structuring agent",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/PrivateStudentLoan",
+      "label": "private student loan",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ClosedEndReverseMortgage",
+      "label": "closed-end reverse mortgage",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/OpenEndReverseMortgage",
+      "label": "open-end reverse mortgage",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/RegulatedStudentLoan",
+      "label": "regulated student loan",
+      "subtree_size": 2,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ClosedEndMortgageLoan",
+      "label": "closed-end mortgage loan",
+      "subtree_size": 2,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/OpenEndMortgageLoan",
+      "label": "open-end mortgage loan",
+      "subtree_size": 2,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanToValueRatio",
+      "label": "loan-to-value ratio",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OpenEndCredit",
+      "label": "open-end credit",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/TotalOutstandingPrincipal",
+      "label": "total outstanding principal",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAuthenticationValue",
+      "label": "card authentication value",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardExpirationDate",
+      "label": "card expiration date",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardValidationCode",
+      "label": "card validation code",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CommercialCreditCardAgreement",
+      "label": "commercial credit card agreement",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ConsumerCreditCardAgreement",
+      "label": "consumer credit card agreement",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/HomeEquityLineOfCredit",
+      "label": "home equity line of credit",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/MotorVehicleLoan",
+      "label": "motor vehicle loan",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/EnvironmentalProgram",
+      "label": "environmental program",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/ObservedIndicatorValueStructure",
+      "label": "observed indicator value structure",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityBusinessStrategy",
+      "label": "sustainability business strategy",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityKeyPerformanceIndicatorIdentifier",
+      "label": "sustainability key performance indicator identifier",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityPerformanceTargetIdentifier",
+      "label": "sustainability performance target identifier",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TargetIndicatorValue",
+      "label": "target indicator value",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionProject",
+      "label": "transition project",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionStrategy",
+      "label": "transition strategy",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ReverseMortgageLoan",
+      "label": "reverse mortgage loan",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/ClosedEndCredit",
+      "label": "closed-end credit",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/IndividualPaymentTransaction",
+      "label": "individual payment transaction",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanPaymentSchedule",
+      "label": "loan payment schedule",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCardAccount",
+      "label": "debit card account",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCardProduct",
+      "label": "debit card product",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/IssuingFinancialInstitution",
+      "label": "issuing financial institution",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ThreeDigitVerificationCodeValue",
+      "label": "three-digit verification code or value",
+      "subtree_size": 5,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/GreenProjectUseOfProceedsProvision",
+      "label": "green project use of proceeds provision",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/ObservedIndicatorValue",
+      "label": "observed indicator value",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityBusinessObjective",
+      "label": "sustainability business objective",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityLinkedLoan",
+      "label": "sustainability-linked loan",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionLoan",
+      "label": "transition loan",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionUseOfProceedsProvision",
+      "label": "transition use of proceeds provision",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanSpecificCustomerAccount",
+      "label": "loan-specific customer account",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardAccount",
+      "label": "credit card account",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PrimaryCardAccountNumber",
+      "label": "primary card account number",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/AssessmentBoundary",
+      "label": "assessment boundary",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Servicer",
+      "label": "servicer",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/UnsecuredConsumerLoan",
+      "label": "unsecured consumer loan",
+      "subtree_size": 2,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LenderLienPosition",
+      "label": "lender lien position",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/UnsecuredLoan",
+      "label": "unsecured loan",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/Cardholder",
+      "label": "cardholder",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardProduct",
+      "label": "credit card product",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/SecuredConsumerLoan",
+      "label": "secured consumer loan",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/LoanSecuredByRealEstate",
+      "label": "loan secured by real estate",
+      "subtree_size": 7,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/Mortgage",
+      "label": "mortgage",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OwnershipInterest",
+      "label": "ownership interest",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/PaymentHistory",
+      "label": "payment history",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/GreenProject",
+      "label": "green project",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityKeyPerformanceIndicator",
+      "label": "sustainability key performance indicator",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/CollateralizedLoan",
+      "label": "collateralized loan",
+      "subtree_size": 9,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationValue",
+      "label": "card verification value",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCard",
+      "label": "debit card",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/StudentLoan",
+      "label": "student loan",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityPerformanceTarget",
+      "label": "sustainability performance target",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardAgreement",
+      "label": "credit card agreement",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/MagneticStripeVerificationCodeValue",
+      "label": "magnetic stripe verification code or value",
+      "subtree_size": 5,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/EnvironmentalProject",
+      "label": "environmental project",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CommercialLoans/CommercialLoan",
+      "label": "commercial loan",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCardAgreement",
+      "label": "payment card agreement",
+      "subtree_size": 4,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardProduct",
+      "label": "card product",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/ConsumerLoan",
+      "label": "consumer loan",
+      "subtree_size": 6,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/GreenLoan",
+      "label": "green loan",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardNetwork",
+      "label": "credit card network",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAccount",
+      "label": "card account",
+      "subtree_size": 3,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCard",
+      "label": "credit card",
+      "subtree_size": 1,
+      "source": "fibo-loan-20261001"
+    },
+    {
+      "ontology": "FIBO",
+      "lobe": "LOAN",
+      "root": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCard",
+      "label": "payment card",
+      "subtree_size": 4,
+      "source": "fibo-loan-20261001"
+    }
+  ],
+  "dropped": [
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Pluviometer",
+      "label": "Pluviometer",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ClusterJoin",
+      "label": "Cluster Join",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/DecimalProperty",
+      "label": "DecimalProperty",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/PlatoonBreakup",
+      "label": "Platoon Breakup",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/TrafficManagementCentre",
+      "label": "TrafficManagementCentre",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Burner",
+      "label": "Burner",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/CommunicationAppliance",
+      "label": "Communication appliance",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/DuctSilencer",
+      "label": "Duct silencer",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ElectricTimeControl",
+      "label": "Electric time control",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/MedicalDevice",
+      "label": "Medical device",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/PublicAdministration",
+      "label": "Public administration",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/FunctionalDevice",
+      "label": "Functional device",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/HealthActuator",
+      "label": "Health actuator",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/LoadControlStateData",
+      "label": "Load control state data",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/AnaerobicDigester",
+      "label": "Anaerobic digester",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/CollectionOfBuildings",
+      "label": "Collection of buildings",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/CompostBin",
+      "label": "Compost bin",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/IncineratorWithoutRecovery",
+      "label": "Incinerator without recovery",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/LandfillWithRecovery",
+      "label": "Landfill with recovery",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/VermicompostBin",
+      "label": "Vermicompost bin",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/GetOperationPropertyInput",
+      "label": "Get Operation Property Input",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/RegularDayProfile",
+      "label": "Regular Day Profile",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SetOperationObisInput",
+      "label": "Set Operation Obis Input",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/AlarmSignal",
+      "label": "Alarm Signal",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/DirectCurrentConnectionPoint",
+      "label": "Direct Current Connection Point",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/FaultSignal",
+      "label": "Fault signal",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/SinglePhaseConnectionPoint",
+      "label": "Single Phase Connection Point",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Aquifer",
+      "label": "Aquifer",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Estuary",
+      "label": "Estuary",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/FireHydrant",
+      "label": "Fire hydrant",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/HydroelectricPowerPlant",
+      "label": "Hydroelectric power plant",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Pit",
+      "label": "Pit",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/StorageInfrastructure",
+      "label": "Storage infrastructure",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/ControllingFunction",
+      "label": "Controlling function",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/ElectricalSafetyProperty",
+      "label": "Electrical safety property",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/NavigatingFunction",
+      "label": "Navigating function",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/District",
+      "label": "District",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Manhole",
+      "label": "Manhole",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Ocean",
+      "label": "Ocean",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Reservoir",
+      "label": "Reservoir",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AGRI",
+      "root": "https://saref.etsi.org/saref4agri/Thermometer",
+      "label": "Thermometer",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Interceptor",
+      "label": "Interceptor",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Controller",
+      "label": "Controller",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/ShieldedLamppost",
+      "label": "Lamppost",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/ElectricalProperty",
+      "label": "Electrical property",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/Policy",
+      "label": "Policy",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/BanHub",
+      "label": "BAN hub",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/AlternativesGroup",
+      "label": "Alternatives group",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FailsafeState",
+      "label": "Fail-safe state",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SpecialDayProfile",
+      "label": "Special Day Profile",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/MaterialCategory",
+      "label": "Material category",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/InBodyWearable",
+      "label": "In-body wearable",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/NearBodyWearable",
+      "label": "Near-body wearable",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/SinkAsset",
+      "label": "Sink asset",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FlexRequest",
+      "label": "Flex request",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/LoadControlEventData",
+      "label": "Load control event data",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteDisposalDevice",
+      "label": "Waste disposal device",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/ProtectiveDevice",
+      "label": "Protective device",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/KeyPerformanceIndicatorAssessment",
+      "label": "Key performance indicator assessment",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerEnvelopeConsequenceType",
+      "label": "Power Envelope Consequence Type",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/OnBodyWearable",
+      "label": "On-body wearable",
+      "subtree_size": 3,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Composter",
+      "label": "Composter",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/Interface",
+      "label": "Interface",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Chiller",
+      "label": "Chiller",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerSequenceElement",
+      "label": "Power sequence element",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4INMA",
+      "root": "https://saref.etsi.org/saref4inma/ProductionEquipmentCategory",
+      "label": "Production equipment category",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Pump",
+      "label": "Pump",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/IntegerProperty",
+      "label": "IntegerProperty",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FillLevelTargetProfileElement",
+      "label": "Fill level target profile element",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/DaySchedule",
+      "label": "Day Scheduled",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/NetworkInterface",
+      "label": "Network Interface",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SingleScheduledAction",
+      "label": "Single Scheduled Action",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/City",
+      "label": "City",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/ElectricalConnectionPoint",
+      "label": "Electrical Conection Point",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/StorageAsset",
+      "label": "Storage asset",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/WasteTreatmentDevice",
+      "label": "Waste treatment device",
+      "subtree_size": 7,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Timer",
+      "label": "Timer",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FlexOffer",
+      "label": "Flex offer",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/Firmware",
+      "label": "Firmware",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/ScriptTable",
+      "label": "Script Table",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4LIFT",
+      "root": "https://saref.etsi.org/saref4lift/Signal",
+      "label": "Signal",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowTreatmentDevice",
+      "label": "Flow treatment device",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ConfidenceValue",
+      "label": "Confidence Value",
+      "subtree_size": 2,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/LeakageBehaviourElement",
+      "label": "Leakage behaviour element",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/AutomotiveDevice",
+      "label": "Automotive Device",
+      "subtree_size": 6,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ScopeType",
+      "label": "Scope Type",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/LightPoint",
+      "label": "Light point",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterUse",
+      "label": "Water use",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerConstraint",
+      "label": "Power constraint",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/WearableProperty",
+      "label": "Wearable property",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerSequenceStatus",
+      "label": "Power sequence status",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/Activity",
+      "label": "Activity",
+      "subtree_size": 3,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerEnvelopeLimitType",
+      "label": "Power Envelope Limit Type",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Role",
+      "label": "Role",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FillLevelTargetProfile",
+      "label": "Fill level target profile",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerRange",
+      "label": "Power range",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ValueSource",
+      "label": "Value source",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/ValueTendency",
+      "label": "Value tendency",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/LeakageBehaviour",
+      "label": "Leakage behaviour",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/AdministrativeArea",
+      "label": "Administrative area",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/InstructionStatus",
+      "label": "Instruction Status",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/OperationModeElement",
+      "label": "Operation Mode Element",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/DigitalRepresentation",
+      "label": "Digital representation",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/EnergyConstraint",
+      "label": "Energy Constraint",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerSequenceContainer",
+      "label": "Power profile container",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/RoleType",
+      "label": "Role Type",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/UnitOfMeasure",
+      "label": "Unit of measure",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/ActivityCalendar",
+      "label": "Activity Calendar",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/Clock",
+      "label": "Clock",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/SeasonProfile",
+      "label": "Season Profile",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Transition",
+      "label": "Transition",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowTerminal",
+      "label": "Flow terminal",
+      "subtree_size": 10,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/IncentiveType",
+      "label": "Incentive Type",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/FlowController",
+      "label": "Flow controller",
+      "subtree_size": 7,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Slot",
+      "label": "Slot",
+      "subtree_size": 2,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4EHAW",
+      "root": "https://saref.etsi.org/saref4ehaw/HealthDevice",
+      "label": "Health Device",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/Sensor",
+      "label": "Sensor",
+      "subtree_size": 1,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/CosemOperationInput",
+      "label": "Cosem Operation Input",
+      "subtree_size": 9,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterDevice",
+      "label": "Water device",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ClusterBreakupReason",
+      "label": "ClusterBreakupReason",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4CITY",
+      "root": "https://saref.etsi.org/saref4city/KeyPerformanceIndicator",
+      "label": "Key Performance Indicator",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/Tariff",
+      "label": "Tariff",
+      "subtree_size": 4,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/TransportAsset",
+      "label": "Transport asset",
+      "subtree_size": 8,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/NumberRange",
+      "label": "Number range",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerSource",
+      "label": "Power source",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/DayProfile",
+      "label": "Day Profile",
+      "subtree_size": 3,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/Usage",
+      "label": "Usage",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/LoadControlEventAction",
+      "label": "Load Control event action",
+      "subtree_size": 3,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4GRID",
+      "root": "https://saref.etsi.org/saref4grid/ProfileGeneric",
+      "label": "Profile Generic",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerEnvelope",
+      "label": "Power Envelope",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WATR",
+      "root": "https://saref.etsi.org/saref4watr/WaterInfrastructure",
+      "label": "Water infrastructure",
+      "subtree_size": 7,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ClusterLeaveReason",
+      "label": "ClusterLeaveReason",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Building",
+      "label": "Building",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/StateOfInterest",
+      "label": "State of Interest",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/ParkingSpot",
+      "label": "ParkingSpot",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Light",
+      "label": "Light",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/CommandOfInterest",
+      "label": "Command Of Interest",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/FunctionOfInterest",
+      "label": "Function of Interest",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/PropertyOfInterest",
+      "label": "Property of Interest",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Service",
+      "label": "Service",
+      "subtree_size": 4,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Task",
+      "label": "Task",
+      "subtree_size": 6,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Commodity",
+      "label": "Commodity",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/FlexibilityInstruction",
+      "label": "Flexibility Instruction",
+      "subtree_size": 10,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENVI",
+      "root": "https://saref.etsi.org/saref4envi/Perimeter",
+      "label": "Perimeter",
+      "subtree_size": 9,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Actuator",
+      "label": "Actuator",
+      "subtree_size": 9,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4WEAR",
+      "root": "https://saref.etsi.org/saref4wear/Occurrence",
+      "label": "Occurrence",
+      "subtree_size": 2,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/TimeSeries",
+      "label": "Time Series",
+      "subtree_size": 3,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4SYST",
+      "root": "https://saref.etsi.org/saref4syst/ConnectionPoint",
+      "label": "Connection Point",
+      "subtree_size": 8,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4BLDG",
+      "root": "https://saref.etsi.org/saref4bldg/DistributionControlDevice",
+      "label": "Distribution control device",
+      "subtree_size": 8,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Operation",
+      "label": "Operation",
+      "subtree_size": 4,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4SYST",
+      "root": "https://saref.etsi.org/saref4syst/Connection",
+      "label": "Connection",
+      "subtree_size": 8,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Command",
+      "label": "Command",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/StateValue",
+      "label": "State Value",
+      "subtree_size": 2,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerLimit",
+      "label": "Power Limit",
+      "subtree_size": 4,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/AllowedLimitRange",
+      "label": "Allowed limit range",
+      "subtree_size": 5,
+      "reason": "subtree contains a pilot or held-out class"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4ENER",
+      "root": "https://saref.etsi.org/saref4ener/PowerSequence",
+      "label": "Power sequence",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "SAREF4AUTO",
+      "root": "https://saref.etsi.org/saref4auto/DangerousGoods",
+      "label": "DangerousGoods",
+      "subtree_size": 1,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/Profile",
+      "label": "Profile",
+      "subtree_size": 9,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/State",
+      "label": "State",
+      "subtree_size": 7,
+      "reason": "no named direct superclass in the original registry"
+    },
+    {
+      "ontology": "SAREF",
+      "lobe": "CORE",
+      "root": "https://saref.etsi.org/core/PropertyValue",
+      "label": "Property Value",
+      "subtree_size": 2,
+      "reason": "no named direct superclass in the original registry"
+    }
+  ],
+  "sha256_roots": "3cd050e88d6a5d8ee18b36191acd660b5d3aaf9988bcee0ead4346aad577563b"
+}

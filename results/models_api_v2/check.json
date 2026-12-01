@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "checked_at": "2026-10-19T21:12:44.855+00:00",
+  "model_requested": "gpt-5.1",
+  "model_returned": "gpt-5.1-2025-11-13",
+  "system_fingerprint": null,
+  "response_id": "chatcmpl-EaowxrwbvqX1xA8UE4AhhyNkg5Kz2",
+  "settings": {
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "seed": 0
+  },
+  "structured_output_valid": true,
+  "parse_error": null,
+  "usage": {
+    "input": 95,
+    "cached": 0,
+    "output": 34,
+    "reasoning": 0
+  },
+  "rejected": {},
+  "not_used_because_rejected": [],
+  "openai_package": "3.35.1"
+}

@@ -1,0 +1,84 @@
+root,lobe,label,has_definition,subtree_size,lobes_spanned,removed_triples,collateral_subjects,residual_literals,residual_identifier,residual_phrase,residual_word,residual_subjects,residual_in_header,score
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Comaker,LOAN,co-maker,True,1,1,112,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/CombinedLoanToValueRatio,LOAN,combined loan-to-value ratio,True,1,1,125,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/GuaranteedLoan,LOAN,guaranteed loan,True,1,1,118,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/PrepaymentTerms,LOAN,pre-payment terms,True,1,1,113,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAuthenticationValue2,LOAN,card authentication value 2,True,1,1,110,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardIdentificationNumber,LOAN,card identification number,True,1,1,110,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardSecurityCode,LOAN,card security code,True,1,1,110,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardValidationCode2,LOAN,card validation code 2,True,1,1,110,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationValue2,LOAN,card verification value 2,True,1,1,110,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/SmartCard,LOAN,smart card,True,1,1,110,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityStructuringAgent,LOAN,sustainability structuring agent,True,1,1,109,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/PrivateStudentLoan,LOAN,private student loan,True,1,1,109,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ClosedEndReverseMortgage,LOAN,closed-end reverse mortgage,True,1,1,111,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/OpenEndReverseMortgage,LOAN,open-end reverse mortgage,True,1,1,111,0,0,0,0,0,0,0,0.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/RegulatedStudentLoan,LOAN,regulated student loan,True,2,1,114,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ClosedEndMortgageLoan,LOAN,closed-end mortgage loan,True,2,1,117,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/OpenEndMortgageLoan,LOAN,open-end mortgage loan,True,2,1,117,0,0,0,0,0,0,0,1.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanToValueRatio,LOAN,loan-to-value ratio,True,1,1,125,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OpenEndCredit,LOAN,open-end credit,True,3,1,131,0,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/TotalOutstandingPrincipal,LOAN,total outstanding principal,True,1,1,112,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAuthenticationValue,LOAN,card authentication value,True,1,1,110,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardExpirationDate,LOAN,card expiration date,True,1,1,113,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardValidationCode,LOAN,card validation code,True,1,1,110,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CommercialCreditCardAgreement,LOAN,commercial credit card agreement,True,1,1,118,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ConsumerCreditCardAgreement,LOAN,consumer credit card agreement,True,1,1,114,0,1,0,1,0,1,1,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/HomeEquityLineOfCredit,LOAN,home equity line of credit,True,1,1,113,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/MotorVehicleLoan,LOAN,motor vehicle loan,True,1,1,116,0,1,0,1,0,1,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/EnvironmentalProgram,LOAN,environmental program,True,1,1,123,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/ObservedIndicatorValueStructure,LOAN,observed indicator value structure,True,1,1,121,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityBusinessStrategy,LOAN,sustainability business strategy,True,1,1,128,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityKeyPerformanceIndicatorIdentifier,LOAN,sustainability key performance indicator identifier,True,1,1,117,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityPerformanceTargetIdentifier,LOAN,sustainability performance target identifier,True,1,1,117,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TargetIndicatorValue,LOAN,target indicator value,True,1,1,116,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionProject,LOAN,transition project,True,1,1,119,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionStrategy,LOAN,transition strategy,True,1,1,125,1,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/ReverseMortgageLoan,LOAN,reverse mortgage loan,True,3,1,127,0,0,0,0,0,0,0,2.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/ClosedEndCredit,LOAN,closed-end credit,True,3,1,123,1,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/IndividualPaymentTransaction,LOAN,individual payment transaction,True,1,1,114,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanPaymentSchedule,LOAN,loan payment schedule,True,1,1,122,1,1,0,1,0,1,1,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCardAccount,LOAN,debit card account,True,1,1,125,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCardProduct,LOAN,debit card product,True,1,1,124,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/IssuingFinancialInstitution,LOAN,issuing financial institution,True,1,1,119,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/ThreeDigitVerificationCodeValue,LOAN,three-digit verification code or value,True,5,1,133,0,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/GreenProjectUseOfProceedsProvision,LOAN,green project use of proceeds provision,True,1,1,122,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/ObservedIndicatorValue,LOAN,observed indicator value,True,1,1,116,1,1,0,1,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityBusinessObjective,LOAN,sustainability business objective,True,1,1,118,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityLinkedLoan,LOAN,sustainability-linked loan,True,1,1,132,0,2,0,2,0,2,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionLoan,LOAN,transition loan,True,1,1,133,0,2,0,2,0,1,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/TransitionUseOfProceedsProvision,LOAN,transition use of proceeds provision,True,1,1,120,2,0,0,0,0,0,0,4.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LoanSpecificCustomerAccount,LOAN,loan-specific customer account,True,1,1,155,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardAccount,LOAN,credit card account,True,1,1,138,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PrimaryCardAccountNumber,LOAN,primary card account number,True,1,1,126,3,0,0,0,0,0,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/AssessmentBoundary,LOAN,assessment boundary,True,1,1,135,2,1,0,1,0,1,0,6.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Servicer,LOAN,servicer,True,1,1,126,3,1,0,0,1,1,0,6.25
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/UnsecuredConsumerLoan,LOAN,unsecured consumer loan,True,2,1,119,0,3,0,3,0,2,2,7.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LenderLienPosition,LOAN,lender lien position,True,1,1,119,4,0,0,0,0,0,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/UnsecuredLoan,LOAN,unsecured loan,True,3,1,124,0,3,0,3,0,2,2,8.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/Cardholder,LOAN,cardholder,True,1,1,139,3,8,0,0,8,6,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardProduct,LOAN,credit card product,True,1,1,129,2,2,0,2,0,2,0,8.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/SecuredConsumerLoan,LOAN,secured consumer loan,True,3,1,130,0,4,0,4,0,2,0,10.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/LoanSecuredByRealEstate,LOAN,loan secured by real estate,True,7,1,179,1,1,0,1,0,1,1,10.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/Mortgage,LOAN,mortgage,True,1,1,113,0,22,2,0,20,15,2,11.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OwnershipInterest,LOAN,ownership interest,True,1,1,119,3,3,0,3,0,2,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/PaymentHistory,LOAN,payment history,True,1,1,123,3,3,0,3,0,2,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/GreenProject,LOAN,green project,True,1,1,123,1,5,0,5,0,3,1,12.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityKeyPerformanceIndicator,LOAN,sustainability key performance indicator,True,1,1,145,5,1,0,1,0,1,0,12.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/CollateralizedLoan,LOAN,collateralized loan,True,9,1,204,1,2,0,2,0,2,1,14.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardVerificationValue,LOAN,card verification value,True,1,1,110,0,7,0,7,0,6,0,14.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/DebitCard,LOAN,debit card,True,1,1,125,2,5,0,5,0,4,1,14.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/StudentLoans/StudentLoan,LOAN,student loan,True,3,1,126,0,6,1,5,0,3,3,15.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/SustainabilityPerformanceTarget,LOAN,sustainability performance target,True,1,1,147,4,4,0,4,0,4,0,16.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardAgreement,LOAN,credit card agreement,True,3,1,153,1,7,0,7,0,3,5,18.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/MagneticStripeVerificationCodeValue,LOAN,magnetic stripe verification code or value,True,5,1,133,0,7,0,7,0,4,0,18.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/EnvironmentalProject,LOAN,environmental project,True,3,1,167,3,5,0,5,0,3,1,18.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CommercialLoans/CommercialLoan,LOAN,commercial loan,True,3,1,185,1,7,1,6,0,3,3,19.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCardAgreement,LOAN,payment card agreement,True,4,1,178,2,7,0,7,0,3,5,21.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardProduct,LOAN,card product,True,3,1,185,6,4,0,4,0,2,0,22.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/ConsumerLoans/ConsumerLoan,LOAN,consumer loan,True,6,1,166,0,9,2,7,0,4,7,25.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/GreenLoans/GreenLoan,LOAN,green loan,True,1,1,129,0,12,1,11,0,5,3,25.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCardNetwork,LOAN,credit card network,True,1,1,133,8,7,0,7,0,6,0,30.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CardAccount,LOAN,card account,True,3,1,223,10,9,7,2,0,2,8,47.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/CreditCard,LOAN,credit card,True,1,1,133,3,29,0,29,0,18,3,64.0
+https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansSpecific/CardAccounts/PaymentCard,LOAN,payment card,True,4,1,200,10,48,0,48,0,34,4,119.0
